@@ -10,6 +10,12 @@ Outil de conduite de séance pour animateurs : le téléphone devient le livre (
 - Une séance unique de 1h30 à 2h (pas de découpage multi-séances).
 - Décision des enfants : vote du groupe, ou un enfant décideur à tour de rôle.
 
+## Principe clé en main
+Aucune préparation avant la séance : des feuilles et des crayons suffisent. Le reste se trouve sur place (vêtements,
+objets de la salle) ou se joue en imaginaire. Les objets de l'histoire sont créés pendant la séance (ex. la lettre
+dessinée par les enfants, puis cachée pendant qu'ils ont les yeux fermés). Filtre « Sans préparation » dans la
+bibliothèque.
+
 ## Public
 Tranches 3-5, 6-8, 9-12 ans (extensibles). Priorité : 3-5 ans (textes courts, choix concrets, rythme varié).
 

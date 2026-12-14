@@ -182,6 +182,8 @@ export const adventure = z
     dynamism,
     participants: z.strictObject({ min: z.number().int().positive(), max: z.number().int().positive() }),
     location: z.enum(LOCATIONS),
+    /** Temps de préparation avant la séance, en minutes (0 = clé en main). */
+    prepMinutes: z.number().min(0).default(0),
     objectives: z.array(z.string()).default([]),
     materials: z.array(z.string()).default([]),
     /** Couleur d'accent de la carte (pas d'illustration). */

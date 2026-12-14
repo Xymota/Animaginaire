@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-14
+- Aventure clé en main : les enfants dessinent la lettre de Bubulix en ouverture ; l'animateur cache les 3 feuilles
+  pendant « Devenir le vent ». Plus d'enveloppes, de cerceaux, de plateau ni de grelot réel.
+- Nouveau champ `prepMinutes`, affichage « Aucune préparation » et filtre « Sans préparation ».
+- Champ `after` : texte affiché après l'activité.
+
 ## 0.1.0 — 2026-12-14
 - Moteur narratif (graphe de scènes, conditions, inventaire, retour arrière, remplacement d'activité, temps).
 - Schéma Zod et validateur (erreurs et alertes), commande `npm run validate`, 21 tests automatisés.

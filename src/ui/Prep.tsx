@@ -63,6 +63,7 @@ export function Prep({ adv }: { adv: Adventure }) {
           <li>{LOCATION_LABEL[adv.location]}</li>
           <li>{DYNAMISM_LABEL[adv.dynamism]}</li>
           <li>Difficulté : {adv.difficulty}</li>
+          <li>{adv.prepMinutes === 0 ? 'Aucune préparation' : `Préparation : ${minutesLabel(adv.prepMinutes)}`}</li>
         </ul>
       </header>
 

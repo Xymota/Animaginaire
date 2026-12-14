@@ -7,6 +7,9 @@ l'activité. Usage personnel du propriétaire (Xymota), sur **smartphone Android
 ## Règles produit (non négociables sans validation)
 - Le site est l'outil de l'animateur, pas un jeu pour enfants. L'animateur garde toujours le contrôle.
 - Chaque activité a une justification narrative. Coopération, inclusion, **aucun jeu à élimination**.
+- **Clé en main, zéro préparation** : l'animateur arrive n'importe où avec des feuilles et des crayons et lance
+  l'aventure. Pas d'enveloppes, d'accessoires ni de matériel spécifique ; on utilise ce qu'on trouve sur place
+  (feuilles, vêtements, objets de la salle) ou l'imaginaire. Tout autre matériel est facultatif.
 - Peu de bricolage : imagination, corps, voix, collectif. Pas d'illustrations (les enfants dessinent s'il le faut).
 - Texte à lire (`read`, `dialogue`) visuellement distinct des consignes animateur (`note`).
 - Mascotte récurrente : **Bubulix**, extraterrestre, tic de langage « Bloup ! ».

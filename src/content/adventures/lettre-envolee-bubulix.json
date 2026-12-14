@@ -3,7 +3,7 @@
   "id": "lettre-envolee-bubulix",
   "title": "La lettre envolée de Bubulix",
   "tagline": "Une aventure de Noël jusqu'au pôle Nord",
-  "summary": "La première lettre au Père Noël de Bubulix, l'extraterrestre, s'est envolée par la fenêtre. Les enfants la poursuivent à travers la forêt de sapins, le lac gelé et le village des lutins pour retrouver ses trois morceaux et la remettre au Père Noël.",
+  "summary": "Avec Bubulix, l'extraterrestre, les enfants dessinent sa toute première lettre au Père Noël. Mais le vent l'emporte vers le pôle Nord ! Ils la poursuivent à travers la forêt de sapins, le lac gelé et le village des lutins pour en retrouver les trois morceaux et la remettre au Père Noël.",
   "ages": [
     "3-5"
   ],
@@ -20,6 +20,7 @@
     "max": 12
   },
   "location": "interieur",
+  "prepMinutes": 0,
   "color": "#C8553D",
   "icon": "✉️",
   "objectives": [
@@ -30,39 +31,24 @@
     "Prendre des décisions collectives"
   ],
   "materials": [
-    "La lettre de Bubulix déchirée en 3 morceaux, dans 3 enveloppes",
-    "Une enceinte ou un téléphone pour la musique",
-    "8 à 10 cerceaux ou feuilles A4 scotchées au sol",
-    "4 à 5 coussins ou ballons",
-    "6 petits objets de Noël, un plateau et un torchon",
-    "Une grande feuille et des feutres",
-    "Un grelot ou une clochette"
+    "3 feuilles de papier et des crayons ou feutres",
+    "Facultatif : de la musique sur le téléphone"
   ],
   "preparation": {
-    "context": "Bubulix, l'extraterrestre que les enfants connaissent, a écrit sa toute première lettre au Père Noël. Le vent l'a emportée vers le pôle Nord. Les enfants l'aident à la rattraper et retrouvent en chemin les trois morceaux de la lettre, cachés pour de vrai dans la salle.",
+    "context": "Bubulix, l'extraterrestre que les enfants connaissent, ne sait pas ce qu'est Noël. Les enfants l'aident à dessiner sa première lettre au Père Noël, puis le vent l'emporte. Pendant que les enfants ont les yeux fermés, l'animateur cache les 3 feuilles dans la salle : ce sont les 3 morceaux de la lettre que l'on retrouvera en chemin. Aucune préparation avant la séance.",
     "setup": [
+      "Aucune préparation : il suffit de 3 feuilles et de crayons.",
+      "Dégager un espace au centre pour bouger et danser.",
       {
-        "text": "Cacher l'enveloppe 1 en hauteur et bien visible, par exemple en haut d'une armoire : c'est « le sapin ».",
+        "text": "Pendant « Devenir le vent » (yeux fermés), cacher les 3 feuilles dessinées : la n°1 en hauteur (sur une armoire, une étagère), la n°2 sous un tapis, un banc ou une chaise, la n°3 dans un coin, sous un manteau ou un objet.",
         "spoiler": true
-      },
-      {
-        "text": "Cacher l'enveloppe 2 sous un tapis ou un banc : c'est « sous la glace ».",
-        "spoiler": true
-      },
-      {
-        "text": "Cacher l'enveloppe 3 sous un coussin dans un coin : c'est « la colline de neige ».",
-        "spoiler": true
-      },
-      "Garder le grelot et les objets du plateau hors de vue.",
-      "Dégager un espace central pour se déplacer et danser.",
-      "Prévoir un coin calme pour le goûter.",
-      "Préparer trois musiques : une douce, une entraînante, « Vive le vent »."
+      }
     ],
     "safety": [
       "Pas de course lors des déplacements de groupe : on marche, on glisse, on saute sur place.",
-      "Feuilles au sol bien scotchées pour qu'elles ne glissent pas, espacées d'un petit pas.",
       "Aucun jeu à élimination : un « flocon » qui bouge fond puis se reforme aussitôt.",
-      "Dans les jeux à deux sans les mains, surveiller les fronts et les têtes."
+      "Dans les jeux à deux sans les mains, surveiller les fronts et les têtes.",
+      "Feuilles ou vêtements au sol : vérifier que rien ne glisse, sinon jouer les blocs en imaginaire."
     ],
     "ageTips": [
       "Phrases courtes, voix expressive : changer de voix pour Bubulix (« Bloup ! »), Grelotin et le Père Noël.",
@@ -74,23 +60,22 @@
       "À 12 enfants : deux files de pingouins, deux tas de cadeaux, prévoir plus de feuilles au sol."
     ],
     "missingMaterial": [
-      "Pas de cerceaux : des feuilles A4 scotchées ou des coussins plats.",
-      "Pas de coussins : des ballons, des peluches ou des pulls roulés en boule.",
-      "Pas d'enceinte : l'animateur chante ou tape un rythme dans les mains, et le silence fige les statues.",
-      "Pas de grelot : un trousseau de clés ou une petite boîte remplie de riz."
+      "Pas de musique : l'animateur chante ou tape un rythme dans les mains, et le silence fige les statues.",
+      "Pas de feuilles pour les blocs de glace : des pulls, des manteaux ou des cartables posés au sol, ou des « blocs » imaginaires.",
+      "Pas d'objets souples pour les cadeaux : des cadeaux imaginaires géants, portés à deux en mime."
     ],
     "notes": [
       "Mode de décision : vote à main levée, ou un enfant décideur à tour de rôle (prévoir l'ordre pour que chacun décide).",
-      "Un enfant qui ne veut pas participer peut devenir « gardien de la lettre » et porter les enveloppes trouvées.",
+      "Un enfant qui ne veut pas participer peut devenir « gardien de la lettre » et porter les feuilles retrouvées.",
       {
-        "text": "Le dernier mot de la lettre est « Pour Noël, je voudrais des amis » : le vœu est réalisé par les enfants eux-mêmes.",
+        "text": "Au moment du dessin, l'animateur écrit en bas d'une feuille, en secret : « Pour Noël, je voudrais des amis. » Ce vœu est révélé chez le Père Noël.",
         "spoiler": true
       }
     ],
     "outline": [
       {
-        "step": "Ouverture : rituel et souffle du vent",
-        "minutes": 10
+        "step": "Ouverture : on dessine la lettre de Bubulix",
+        "minutes": 15
       },
       {
         "step": "Le départ vers le pôle Nord",
@@ -98,7 +83,7 @@
       },
       {
         "step": "La forêt de sapins, temps fort dynamique",
-        "minutes": 20
+        "minutes": 19
       },
       {
         "step": "Le lac gelé",
@@ -110,7 +95,7 @@
       },
       {
         "step": "Le village des lutins",
-        "minutes": 20
+        "minutes": 19
       },
       {
         "step": "La colline de neige",
@@ -118,7 +103,7 @@
       },
       {
         "step": "Chez le Père Noël, bal final",
-        "minutes": 18
+        "minutes": 16
       },
       {
         "step": "Voyage du retour, relaxation",
@@ -156,7 +141,7 @@
     "grelot": {
       "name": "Grelot magique",
       "kind": "objet",
-      "description": "Offert par Grelotin. Quand on le secoue, il réveille la magie de Noël.",
+      "description": "Offert par Grelotin. Il est invisible : on le secoue avec un geste magique et un grand « Ding ! ».",
       "icon": "🔔"
     }
   },
@@ -167,11 +152,12 @@
       "narrativeFunction": "trouver-la-direction",
       "summary": "Les enfants deviennent le vent pour découvrir où la lettre est partie.",
       "instructions": [
-        "Debout, souffler doucement : petite brise, les bras ondulent.",
-        "Souffler fort : tempête, bras grands ouverts, on tourne lentement sur place.",
-        "Revenir à une petite brise et s'accroupir doucement.",
-        "Répéter 2 ou 3 fois.",
-        "Finir en montrant tous ensemble du doigt la direction du pôle Nord (n'importe quel mur)."
+        "Assis, les yeux fermés, on devient le vent.",
+        "Souffler doucement : petite brise, les bras ondulent.",
+        "Souffler fort : tempête, les bras s'agitent au-dessus de la tête.",
+        "Revenir à une petite brise, puis au silence.",
+        "Pendant ce temps, l'animateur cache les 3 feuilles dans la salle.",
+        "On ouvre les yeux… les feuilles ont disparu ! Montrer tous ensemble du doigt la direction du pôle Nord."
       ],
       "duration": {
         "min": 3,
@@ -188,11 +174,12 @@
         "Entrer dans l'imaginaire"
       ],
       "safety": [
-        "Tourner lentement pour éviter les vertiges."
+        "Rester assis pendant que les yeux sont fermés."
       ],
       "variants": {
-        "simple": "Seulement souffle doux et souffle fort, assis."
-      }
+        "simple": "Yeux fermés seulement le temps de cacher les feuilles (environ 1 minute)."
+      },
+      "materials": []
     },
     "traineau-imaginaire": {
       "name": "Le traîneau imaginaire",
@@ -221,7 +208,8 @@
       ],
       "variants": {
         "calmer": "Un seul grand traîneau, tous assis en file."
-      }
+      },
+      "materials": []
     },
     "course-des-rennes": {
       "name": "Les rennes du Nord",
@@ -250,7 +238,8 @@
       ],
       "safety": [
         "Sauts sur place, sans courir."
-      ]
+      ],
+      "materials": []
     },
     "rechauffer-flocon": {
       "name": "Réchauffer Flocon",
@@ -258,7 +247,7 @@
       "narrativeFunction": "aider-un-personnage",
       "summary": "Le groupe réchauffe le petit lapin avec douceur.",
       "instructions": [
-        "Un enfant volontaire joue Flocon, ou bien un coussin.",
+        "Un enfant volontaire joue Flocon, ou bien un pull roulé en boule.",
         "Tout le monde se serre en cercle autour de lui.",
         "On souffle de l'air chaud dans ses mains, puis on frotte doucement le dos de Flocon.",
         "On lui chante tout bas une berceuse ou un « Mmmmm » doux."
@@ -268,9 +257,7 @@
         "recommended": 4,
         "max": 6
       },
-      "materials": [
-        "Un coussin (facultatif)"
-      ],
+      "materials": [],
       "dynamism": "calme",
       "ages": [
         "3-5"
@@ -281,7 +268,7 @@
         "Coopération"
       ],
       "safety": [
-        "Gestes très doux ; si un enfant n'aime pas être touché, utiliser un coussin."
+        "Gestes très doux ; si un enfant n'aime pas être touché, utiliser un pull roulé en boule."
       ]
     },
     "tempete-de-neige": {
@@ -298,12 +285,11 @@
       ],
       "duration": {
         "min": 6,
-        "recommended": 10,
+        "recommended": 9,
         "max": 14
       },
       "materials": [
-        "Musique entraînante et musique douce",
-        "Foulards blancs (facultatif)"
+        "Musique (facultatif)"
       ],
       "space": "Espace central dégagé",
       "dynamism": "dynamique",
@@ -377,7 +363,8 @@
       ],
       "safety": [
         "Glissade sur un sol propre ; on se pose sur le ventre en douceur, jamais en plongeant."
-      ]
+      ],
+      "materials": []
     },
     "blocs-de-glace": {
       "name": "Les blocs de glace",
@@ -385,7 +372,7 @@
       "narrativeFunction": "traverser-le-lac",
       "summary": "Sauter de bloc en bloc sans tomber dans l'eau glacée.",
       "instructions": [
-        "Les cerceaux ou feuilles forment un chemin à travers le lac.",
+        "Poser au sol un chemin de « blocs de glace » : feuilles, pulls, cartables, ce qu'on a.",
         "Sauter pieds joints de bloc en bloc sans toucher « l'eau glacée ».",
         "Si quelqu'un tombe à l'eau, les copains lui tendent la main pour remonter.",
         "Autres passages : à cloche-pied, à deux en se tenant la main."
@@ -396,7 +383,7 @@
         "max": 10
       },
       "materials": [
-        "8 à 10 cerceaux ou feuilles A4 scotchées au sol"
+        "Des feuilles, des pulls ou des cartables posés au sol"
       ],
       "dynamism": "dynamique",
       "ages": [
@@ -409,11 +396,11 @@
         "Entraide"
       ],
       "safety": [
-        "Feuilles scotchées pour ne pas glisser.",
+        "Ce qui est posé au sol ne doit pas glisser.",
         "Un enfant à la fois sur le chemin."
       ],
       "variants": {
-        "noMaterial": "Des coussins plats ou des pulls posés au sol.",
+        "noMaterial": "Blocs imaginaires : l'animateur montre du doigt où sauter.",
         "simple": "Blocs très rapprochés, on peut marcher."
       }
     },
@@ -433,9 +420,7 @@
         "recommended": 8,
         "max": 12
       },
-      "materials": [
-        "« Vive le vent » (facultatif)"
-      ],
+      "materials": [],
       "dynamism": "modere",
       "ages": [
         "3-5",
@@ -453,7 +438,7 @@
       "narrativeFunction": "aider-les-lutins",
       "summary": "Porter les cadeaux jusqu'au traîneau, à deux et sans les mains.",
       "instructions": [
-        "Les coussins ou ballons sont les cadeaux ; le traîneau est un coin de la salle.",
+        "Les cadeaux : des objets souples de la salle (pull, sac, trousse). Le traîneau : un coin de la salle.",
         "Règle des lutins : on porte à deux, sans les mains.",
         "Dos contre dos, puis ventre contre ventre, puis côte à côte épaule contre épaule.",
         "Si le cadeau tombe, on le reprend tranquillement : personne ne perd."
@@ -464,7 +449,7 @@
         "max": 12
       },
       "materials": [
-        "4 à 5 coussins ou ballons"
+        "Des objets souples de la salle (pull, sac, trousse), ou rien"
       ],
       "dynamism": "modere",
       "ages": [
@@ -479,18 +464,19 @@
         "Pas front contre front chez les petits : on garde dos, ventre ou épaules."
       ],
       "variants": {
-        "simple": "Porter à deux avec une seule main chacun."
+        "simple": "Porter à deux avec une seule main chacun.",
+        "noMaterial": "Cadeaux imaginaires énormes : on mime leur poids et leur forme."
       }
     },
     "plateau-des-lutins": {
-      "name": "Le plateau magique",
+      "name": "Le jeu de l'objet disparu",
       "kind": "memoire",
-      "summary": "Retrouver l'objet de Noël qui a disparu du plateau.",
+      "summary": "Retrouver l'objet qui a disparu, avec des objets de la salle.",
       "instructions": [
-        "Montrer les objets de Noël sur le plateau et les nommer ensemble.",
-        "Couvrir avec le torchon et retirer un objet en cachette.",
-        "Découvrir : « Qu'est-ce qui a disparu ? » Tout le groupe cherche ensemble.",
-        "Faire 3 ou 4 tours."
+        "Poser au centre 5 ou 6 objets de la salle ou des poches (trousse, gomme, chaussure, bonnet, crayon…) et les nommer ensemble.",
+        "Tout le monde ferme les yeux ; l'animateur retire un objet.",
+        "On ouvre les yeux : « Qu'est-ce qui a disparu ? » Tout le groupe cherche ensemble.",
+        "Faire 3 ou 4 tours, en changeant l'objet de place pour corser le jeu."
       ],
       "duration": {
         "min": 4,
@@ -498,9 +484,7 @@
         "max": 8
       },
       "materials": [
-        "6 petits objets de Noël",
-        "Un plateau",
-        "Un torchon"
+        "5 ou 6 objets de la salle"
       ],
       "dynamism": "calme",
       "ages": [
@@ -512,8 +496,7 @@
         "Vocabulaire"
       ],
       "variants": {
-        "simple": "Commencer avec 4 objets.",
-        "noMaterial": "Avec des objets de la salle."
+        "simple": "Commencer avec 4 objets."
       }
     },
     "creuser-comme-flocon": {
@@ -538,7 +521,8 @@
       "objectives": [
         "Motricité",
         "Imitation"
-      ]
+      ],
+      "materials": []
     },
     "chaine-de-neige": {
       "name": "La chaîne de neige",
@@ -547,7 +531,7 @@
       "summary": "Les enfants se passent la neige de main en main pour dégager la lettre.",
       "instructions": [
         "Les enfants s'alignent côte à côte.",
-        "Ils se passent une « boule de neige » imaginaire (ou un coussin) de main en main.",
+        "Ils se passent une « boule de neige » imaginaire de main en main.",
         "De plus en plus vite, puis tout doucement."
       ],
       "duration": {
@@ -555,9 +539,7 @@
         "recommended": 4,
         "max": 6
       },
-      "materials": [
-        "Un coussin (facultatif)"
-      ],
+      "materials": [],
       "dynamism": "modere",
       "ages": [
         "3-5",
@@ -566,36 +548,6 @@
       "objectives": [
         "Coopération",
         "Coordination"
-      ]
-    },
-    "dessiner-la-lettre": {
-      "name": "Traduire la lettre en dessins",
-      "kind": "dessin",
-      "narrativeFunction": "traduire-la-lettre",
-      "summary": "Chaque enfant dessine une chose que Bubulix aime ou voudrait pour Noël.",
-      "instructions": [
-        "Bubulix « souffle » à l'oreille de l'animateur ce qu'il a écrit.",
-        "Chaque enfant dessine sur la grande feuille une chose que Bubulix aime ou voudrait pour Noël.",
-        "On invente ensemble ; chacun présente son dessin au Père Noël en une phrase."
-      ],
-      "duration": {
-        "min": 5,
-        "recommended": 8,
-        "max": 12
-      },
-      "materials": [
-        "Une grande feuille ou des feuilles A4",
-        "Des feutres"
-      ],
-      "dynamism": "calme",
-      "ages": [
-        "3-5",
-        "6-8"
-      ],
-      "objectives": [
-        "Expression graphique",
-        "Imagination",
-        "Prise de parole"
       ]
     },
     "mimer-la-lettre": {
@@ -610,8 +562,8 @@
       ],
       "duration": {
         "min": 5,
-        "recommended": 8,
-        "max": 12
+        "recommended": 6,
+        "max": 10
       },
       "dynamism": "modere",
       "ages": [
@@ -624,26 +576,24 @@
       ],
       "variants": {
         "simple": "Mimer à deux ou trois, ou mimer tous ensemble la même chose."
-      }
+      },
+      "materials": []
     },
     "bal-du-grelot": {
       "name": "Le bal du grelot",
       "kind": "danse",
       "summary": "Grand bal de Noël : chaque coup de grelot change de danse.",
       "instructions": [
-        "Un enfant secoue le grelot : musique de Noël, tout le monde danse librement.",
-        "À chaque coup de grelot, annoncer une danse : danse des lutins (petits pas), des rennes (sauts), des flocons (tourner), de Bubulix (danse extraterrestre inventée).",
-        "Faire secouer le grelot par un enfant différent à chaque fois."
+        "L'animateur secoue le grelot invisible avec un grand « Ding ! » : tout le monde danse librement (musique si on en a, sinon on chante).",
+        "À chaque « Ding ! », annoncer une danse : danse des lutins (petits pas), des rennes (sauts), des flocons (tourner), de Bubulix (danse extraterrestre inventée).",
+        "Chaque enfant à son tour fait sonner le grelot invisible et choisit la danse."
       ],
       "duration": {
         "min": 3,
         "recommended": 4,
         "max": 8
       },
-      "materials": [
-        "Le grelot",
-        "Musique de Noël"
-      ],
+      "materials": [],
       "dynamism": "dynamique",
       "ages": [
         "3-5",
@@ -682,6 +632,69 @@
         "Retour au calme",
         "Respiration"
       ]
+    },
+    "dessiner-la-lettre-bubulix": {
+      "name": "La lettre de Bubulix",
+      "kind": "dessin",
+      "summary": "Par petits groupes, les enfants dessinent pour Bubulix ce qu'est Noël.",
+      "instructions": [
+        "Former 3 petits groupes, une feuille par groupe.",
+        "Chaque groupe dessine ce qu'est Noël pour expliquer à Bubulix : un sapin, des cadeaux, de la neige, une fête…",
+        "Passer dans les groupes : chaque enfant dit à voix haute ce qu'il dessine, l'animateur peut l'écrire à côté.",
+        "En secret, écrire en bas d'une feuille : « Pour Noël, je voudrais des amis. »",
+        "Numéroter discrètement les feuilles 1, 2, 3 au dos."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "materials": [
+        "3 feuilles",
+        "Crayons ou feutres"
+      ],
+      "dynamism": "calme",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Expression graphique",
+        "Vocabulaire de Noël",
+        "Travail en petit groupe"
+      ],
+      "variants": {
+        "simple": "Une seule grande feuille pour tous, que l'animateur plie ensuite en 3.",
+        "noMaterial": "Dessiner la lettre dans l'air avec le doigt ; les 3 « morceaux » deviennent 3 objets de la salle."
+      }
+    },
+    "raconter-la-lettre": {
+      "name": "Raconter nos dessins",
+      "kind": "theatre",
+      "narrativeFunction": "traduire-la-lettre",
+      "summary": "Chaque groupe montre sa feuille au Père Noël et explique ce qu'il a dessiné.",
+      "instructions": [
+        "Chaque groupe vient montrer sa feuille au « Père Noël » (l'animateur, ou une chaise vide).",
+        "Chaque enfant explique une chose dessinée, en une phrase.",
+        "Le Père Noël pose une petite question à chacun : « Et ça, c'est quoi ? »"
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 6,
+        "max": 10
+      },
+      "materials": [
+        "Les 3 feuilles retrouvées"
+      ],
+      "dynamism": "calme",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Prise de parole",
+        "Vocabulaire"
+      ]
     }
   },
   "start": "ouverture-rituel",
@@ -706,32 +719,24 @@
     "ouverture-lettre": {
       "type": "dialogue",
       "chapter": "Ouverture",
-      "title": "La lettre s'envole",
-      "minutes": 3,
+      "title": "Bubulix découvre Noël",
+      "minutes": 2,
       "blocks": [
         {
           "kind": "read",
-          "text": "Ce matin, Bubulix était tout excité. Sur sa planète, il n'y a pas de Noël. Alors il a décidé d'écrire sa toute première lettre au Père Noël ! Il a dessiné, il a gribouillé, il a mis tout son cœur dedans."
-        },
-        {
-          "kind": "read",
-          "text": "Et puis… il a ouvert la fenêtre. Et le vent a fait « Fffffouuuu ! » La lettre s'est envolée, très haut, très loin, vers le pôle Nord !"
+          "text": "Ce matin, Bubulix est venu me voir, tout excité. Il a entendu parler d'une fête qui s'appelle Noël… Mais sur sa planète, il n'y a pas de Noël ! Il ne sait pas du tout ce que c'est."
         },
         {
           "kind": "dialogue",
-          "speaker": "Bubulix (voix triste)",
-          "text": "Bloup… ma lettre… Vous voulez bien m'aider à la rattraper ?"
+          "speaker": "Bubulix",
+          "text": "Bloup ! On m'a dit qu'à Noël, on écrit une lettre au Père Noël. Mais moi, je ne sais pas écrire en langue de la Terre… Vous voulez bien m'aider à faire ma lettre ?"
         },
         {
           "kind": "note",
-          "text": "Laisser les enfants répondre."
-        },
-        {
-          "kind": "read",
-          "text": "Pour savoir où elle est partie, il faut demander au vent. Et pour parler au vent… il faut devenir le vent !"
+          "text": "Laisser les enfants répondre, puis distribuer les feuilles et les crayons."
         }
       ],
-      "next": "ouverture-vent"
+      "next": "ouverture-ecrire"
     },
     "ouverture-vent": {
       "type": "activite",
@@ -742,14 +747,14 @@
       "blocks": [
         {
           "kind": "read",
-          "text": "Levez-vous, tout doucement. Maintenant, vous êtes le vent."
+          "text": "Les yeux bien fermés… vous êtes le vent. Soufflez tout doucement…"
         }
       ],
       "next": "depart",
       "after": [
         {
           "kind": "read",
-          "text": "Le vent nous a montré le chemin : la lettre est partie par là, vers le pôle Nord. En route !"
+          "text": "Ouvrez les yeux ! Oh… la lettre a disparu ! Le vent l'a emportée par là, vers le pôle Nord. En route !"
         }
       ]
     },
@@ -921,7 +926,7 @@
         }
       ],
       "materials": [
-        "Enveloppe 1"
+        "Feuille n°1 (cachée en hauteur)"
       ],
       "blocks": [
         {
@@ -930,7 +935,7 @@
         },
         {
           "kind": "note",
-          "text": "Les enfants cherchent l'enveloppe 1 cachée en hauteur. L'animateur la décroche et on l'ouvre ensemble."
+          "text": "Les enfants cherchent la feuille n°1, cachée en hauteur. L'animateur la décroche."
         }
       ],
       "next": "foret-tempete"
@@ -1023,7 +1028,7 @@
         }
       ],
       "materials": [
-        "Enveloppe 2"
+        "Feuille n°2 (cachée sous quelque chose)"
       ],
       "blocks": [
         {
@@ -1032,7 +1037,7 @@
         },
         {
           "kind": "note",
-          "text": "Les enfants cherchent l'enveloppe 2 cachée sous un tapis ou un banc."
+          "text": "Les enfants cherchent la feuille n°2, cachée sous un tapis, un banc ou une chaise."
         },
         {
           "kind": "read",
@@ -1151,7 +1156,7 @@
     "village-merci": {
       "type": "activite",
       "chapter": "Le village des lutins",
-      "title": "Le plateau magique",
+      "title": "L'objet disparu",
       "minutes": 1,
       "activity": "plateau-des-lutins",
       "blocks": [
@@ -1162,7 +1167,7 @@
         {
           "kind": "dialogue",
           "speaker": "Grelotin",
-          "text": "Pour vous remercier, j'ai un petit jeu. Regardez bien mon plateau magique…"
+          "text": "Pour vous remercier, j'ai un petit jeu. Regardez bien tous ces objets…"
         }
       ],
       "next": "village-grelot"
@@ -1177,18 +1182,16 @@
           "give": "grelot"
         }
       ],
-      "materials": [
-        "Le grelot"
-      ],
+      "materials": [],
       "blocks": [
         {
           "kind": "dialogue",
           "speaker": "Grelotin",
-          "text": "Bravo ! Voici un cadeau pour vous : un grelot magique. Quand on le secoue, il réveille la magie de Noël. Gardez-le bien !"
+          "text": "Bravo ! Voici un cadeau pour vous : un grelot magique. Il est invisible, mais quand on le secoue en faisant « Ding ! », il réveille la magie de Noël. Gardez-le bien !"
         },
         {
           "kind": "note",
-          "text": "Donner le vrai grelot au groupe (au « gardien de la lettre » par exemple)."
+          "text": "Faire semblant de donner un grelot invisible à un enfant. Tout le monde essaie : on le secoue et on crie « Ding ! »."
         }
       ],
       "next": "colline"
@@ -1261,12 +1264,12 @@
         }
       ],
       "materials": [
-        "Enveloppe 3"
+        "Feuille n°3 (cachée dans un coin)"
       ],
       "blocks": [
         {
           "kind": "note",
-          "text": "Les enfants cherchent l'enveloppe 3 sous un coussin. On assemble les 3 morceaux au sol."
+          "text": "Les enfants cherchent la feuille n°3, cachée dans un coin. On pose les 3 feuilles côte à côte au sol."
         },
         {
           "kind": "read",
@@ -1292,12 +1295,12 @@
         },
         {
           "kind": "read",
-          "text": "Bubulix lui tend sa lettre, tout intimidé. Le Père Noël met ses lunettes… il regarde… il tourne la lettre dans tous les sens."
+          "text": "Bubulix lui tend sa lettre, tout intimidé. Le Père Noël met ses lunettes… il regarde… il tourne les feuilles dans tous les sens."
         },
         {
           "kind": "dialogue",
           "speaker": "Le Père Noël",
-          "text": "Hum… Je ne comprends rien ! C'est écrit en extraterrestre !"
+          "text": "Hum… Ces dessins sont magnifiques, mais il y a aussi des mots en extraterrestre. Je ne comprends pas tout !"
         },
         {
           "kind": "dialogue",
@@ -1307,10 +1310,10 @@
       ],
       "choices": [
         {
-          "id": "dessiner",
-          "label": "Dessiner la lettre",
-          "hint": "Chacun dessine une chose que Bubulix aime",
-          "to": "pere-noel-dessin"
+          "id": "raconter",
+          "label": "Lui raconter nos dessins",
+          "hint": "Chaque groupe explique sa feuille",
+          "to": "pere-noel-raconter"
         },
         {
           "id": "mimer",
@@ -1320,17 +1323,6 @@
         }
       ]
     },
-    "pere-noel-dessin": {
-      "type": "activite",
-      "chapter": "Chez le Père Noël",
-      "title": "Traduire en dessins",
-      "minutes": 0,
-      "activity": "dessiner-la-lettre",
-      "alternatives": [
-        "mimer-la-lettre"
-      ],
-      "next": "pere-noel-voeu"
-    },
     "pere-noel-mime": {
       "type": "activite",
       "chapter": "Chez le Père Noël",
@@ -1338,7 +1330,7 @@
       "minutes": 0,
       "activity": "mimer-la-lettre",
       "alternatives": [
-        "dessiner-la-lettre"
+        "raconter-la-lettre"
       ],
       "next": "pere-noel-voeu"
     },
@@ -1389,7 +1381,7 @@
       "blocks": [
         {
           "kind": "read",
-          "text": "Pour fêter ça, le Père Noël organise un grand bal de Noël. Secouez le grelot magique !"
+          "text": "Pour fêter ça, le Père Noël organise un grand bal de Noël. Sortez le grelot magique… et secouez-le : « Ding ! »"
         }
       ],
       "next": "retour"
@@ -1429,9 +1421,67 @@
         },
         {
           "kind": "note",
-          "text": "Si les enfants ont dessiné la lettre, l'afficher dans la salle."
+          "text": "Afficher la lettre de Bubulix dans la salle."
         }
       ]
+    },
+    "ouverture-ecrire": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "On dessine la lettre",
+      "minutes": 0,
+      "activity": "dessiner-la-lettre-bubulix",
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "On va expliquer Noël à Bubulix avec des dessins. Qu'est-ce qu'il y a à Noël ? Dessinez tout ce que vous voulez !"
+        }
+      ],
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup bloup ! C'est la plus belle lettre de l'univers !"
+        }
+      ],
+      "next": "ouverture-envol"
+    },
+    "ouverture-envol": {
+      "type": "evenement",
+      "chapter": "Ouverture",
+      "title": "La lettre s'envole",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Bubulix est si content qu'il ouvre grand la fenêtre pour montrer sa lettre au ciel. Et là… le vent fait « Fffffouuuu ! » La lettre s'envole, très haut, très loin, vers le pôle Nord !"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix (voix triste)",
+          "text": "Bloup… ma lettre… Vous voulez bien m'aider à la rattraper ?"
+        },
+        {
+          "kind": "read",
+          "text": "Pour savoir où elle est partie, il faut demander au vent. Et pour parler au vent… il faut devenir le vent. Asseyez-vous et fermez bien les yeux."
+        },
+        {
+          "kind": "note",
+          "text": "Ramasser les 3 feuilles. Pendant l'activité suivante, les enfants ont les yeux fermés : en profiter pour les cacher."
+        }
+      ],
+      "next": "ouverture-vent"
+    },
+    "pere-noel-raconter": {
+      "type": "activite",
+      "chapter": "Chez le Père Noël",
+      "title": "Raconter nos dessins",
+      "minutes": 0,
+      "activity": "raconter-la-lettre",
+      "alternatives": [
+        "mimer-la-lettre"
+      ],
+      "next": "pere-noel-voeu"
     }
   }
 }

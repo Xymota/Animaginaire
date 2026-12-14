@@ -28,6 +28,7 @@ export function Library() {
   const [duration, setDuration] = useState<string | null>(null)
   const [theme, setTheme] = useState<string | null>(null)
   const [onlyFav, setOnlyFav] = useState(false)
+  const [noPrep, setNoPrep] = useState(false)
   const [favorites, setFavorites] = useState(loadFavorites)
 
   const ages = useMemo(() => [...new Set(adventures.flatMap((a) => a.ages))].sort(), [])
@@ -40,7 +41,8 @@ export function Library() {
       (!age || a.ages.includes(age)) &&
       (!theme || a.themes.includes(theme)) &&
       (!duration || DURATIONS.find((d) => d.id === duration)!.test(a.durationMinutes)) &&
-      (!onlyFav || favorites.includes(a.id)),
+      (!onlyFav || favorites.includes(a.id)) &&
+      (!noPrep || a.prepMinutes === 0),
   )
 
   const toggleFav = (id: string) => {
@@ -76,6 +78,9 @@ export function Library() {
               {d.label}
             </button>
           ))}
+          <button className="chip" aria-pressed={noPrep} onClick={() => setNoPrep(!noPrep)}>
+            Sans préparation
+          </button>
           <button className="chip" aria-pressed={onlyFav} onClick={() => setOnlyFav(!onlyFav)}>
             ♥ Favoris
           </button>
@@ -114,6 +119,7 @@ export function Library() {
                     </li>
                     <li>{LOCATION_LABEL[a.location]}</li>
                     <li>{DYNAMISM_LABEL[a.dynamism]}</li>
+                    {a.prepMinutes === 0 && <li>Sans préparation</li>}
                   </ul>
                 </div>
               </a>
