@@ -1,0 +1,1437 @@
+{
+  "schemaVersion": 1,
+  "id": "lettre-envolee-bubulix",
+  "title": "La lettre envolée de Bubulix",
+  "tagline": "Une aventure de Noël jusqu'au pôle Nord",
+  "summary": "La première lettre au Père Noël de Bubulix, l'extraterrestre, s'est envolée par la fenêtre. Les enfants la poursuivent à travers la forêt de sapins, le lac gelé et le village des lutins pour retrouver ses trois morceaux et la remettre au Père Noël.",
+  "ages": [
+    "3-5"
+  ],
+  "durationMinutes": 110,
+  "themes": [
+    "Noël",
+    "Fêtes et événements saisonniers",
+    "Exploration"
+  ],
+  "difficulty": "facile",
+  "dynamism": "modere",
+  "participants": {
+    "min": 6,
+    "max": 12
+  },
+  "location": "interieur",
+  "color": "#C8553D",
+  "icon": "✉️",
+  "objectives": [
+    "Coopérer pour atteindre un but commun",
+    "Développer la motricité globale (sauter, glisser, ramper, danser)",
+    "S'exprimer par le corps, le chant et le dessin",
+    "Exercer la mémoire visuelle et l'écoute",
+    "Prendre des décisions collectives"
+  ],
+  "materials": [
+    "La lettre de Bubulix déchirée en 3 morceaux, dans 3 enveloppes",
+    "Une enceinte ou un téléphone pour la musique",
+    "8 à 10 cerceaux ou feuilles A4 scotchées au sol",
+    "4 à 5 coussins ou ballons",
+    "6 petits objets de Noël, un plateau et un torchon",
+    "Une grande feuille et des feutres",
+    "Un grelot ou une clochette"
+  ],
+  "preparation": {
+    "context": "Bubulix, l'extraterrestre que les enfants connaissent, a écrit sa toute première lettre au Père Noël. Le vent l'a emportée vers le pôle Nord. Les enfants l'aident à la rattraper et retrouvent en chemin les trois morceaux de la lettre, cachés pour de vrai dans la salle.",
+    "setup": [
+      {
+        "text": "Cacher l'enveloppe 1 en hauteur et bien visible, par exemple en haut d'une armoire : c'est « le sapin ».",
+        "spoiler": true
+      },
+      {
+        "text": "Cacher l'enveloppe 2 sous un tapis ou un banc : c'est « sous la glace ».",
+        "spoiler": true
+      },
+      {
+        "text": "Cacher l'enveloppe 3 sous un coussin dans un coin : c'est « la colline de neige ».",
+        "spoiler": true
+      },
+      "Garder le grelot et les objets du plateau hors de vue.",
+      "Dégager un espace central pour se déplacer et danser.",
+      "Prévoir un coin calme pour le goûter.",
+      "Préparer trois musiques : une douce, une entraînante, « Vive le vent »."
+    ],
+    "safety": [
+      "Pas de course lors des déplacements de groupe : on marche, on glisse, on saute sur place.",
+      "Feuilles au sol bien scotchées pour qu'elles ne glissent pas, espacées d'un petit pas.",
+      "Aucun jeu à élimination : un « flocon » qui bouge fond puis se reforme aussitôt.",
+      "Dans les jeux à deux sans les mains, surveiller les fronts et les têtes."
+    ],
+    "ageTips": [
+      "Phrases courtes, voix expressive : changer de voix pour Bubulix (« Bloup ! »), Grelotin et le Père Noël.",
+      "Changer de rythme souvent : une activité calme suit toujours une activité dynamique.",
+      "Pour les plus petits, réduire le jeu de mémoire à 4 objets."
+    ],
+    "groupSize": [
+      "À 6 enfants : jeux à deux en trinômes si besoin, une seule file de pingouins.",
+      "À 12 enfants : deux files de pingouins, deux tas de cadeaux, prévoir plus de feuilles au sol."
+    ],
+    "missingMaterial": [
+      "Pas de cerceaux : des feuilles A4 scotchées ou des coussins plats.",
+      "Pas de coussins : des ballons, des peluches ou des pulls roulés en boule.",
+      "Pas d'enceinte : l'animateur chante ou tape un rythme dans les mains, et le silence fige les statues.",
+      "Pas de grelot : un trousseau de clés ou une petite boîte remplie de riz."
+    ],
+    "notes": [
+      "Mode de décision : vote à main levée, ou un enfant décideur à tour de rôle (prévoir l'ordre pour que chacun décide).",
+      "Un enfant qui ne veut pas participer peut devenir « gardien de la lettre » et porter les enveloppes trouvées.",
+      {
+        "text": "Le dernier mot de la lettre est « Pour Noël, je voudrais des amis » : le vœu est réalisé par les enfants eux-mêmes.",
+        "spoiler": true
+      }
+    ],
+    "outline": [
+      {
+        "step": "Ouverture : rituel et souffle du vent",
+        "minutes": 10
+      },
+      {
+        "step": "Le départ vers le pôle Nord",
+        "minutes": 7
+      },
+      {
+        "step": "La forêt de sapins, temps fort dynamique",
+        "minutes": 20
+      },
+      {
+        "step": "Le lac gelé",
+        "minutes": 12
+      },
+      {
+        "step": "Goûter chez les ours polaires",
+        "minutes": 10
+      },
+      {
+        "step": "Le village des lutins",
+        "minutes": 20
+      },
+      {
+        "step": "La colline de neige",
+        "minutes": 8
+      },
+      {
+        "step": "Chez le Père Noël, bal final",
+        "minutes": 18
+      },
+      {
+        "step": "Voyage du retour, relaxation",
+        "minutes": 8
+      }
+    ]
+  },
+  "flags": {},
+  "counters": {},
+  "items": {
+    "flocon": {
+      "name": "Flocon le lapin",
+      "kind": "compagnon",
+      "description": "Un petit lapin blanc réchauffé par les enfants. Il sait très bien creuser.",
+      "icon": "🐇"
+    },
+    "morceau-1": {
+      "name": "Morceau de lettre n°1",
+      "kind": "objet",
+      "description": "Trouvé en haut du grand sapin.",
+      "icon": "📜"
+    },
+    "morceau-2": {
+      "name": "Morceau de lettre n°2",
+      "kind": "objet",
+      "description": "Trouvé sous la glace du lac.",
+      "icon": "📜"
+    },
+    "morceau-3": {
+      "name": "Morceau de lettre n°3",
+      "kind": "objet",
+      "description": "Trouvé dans la colline de neige.",
+      "icon": "📜"
+    },
+    "grelot": {
+      "name": "Grelot magique",
+      "kind": "objet",
+      "description": "Offert par Grelotin. Quand on le secoue, il réveille la magie de Noël.",
+      "icon": "🔔"
+    }
+  },
+  "activities": {
+    "souffle-du-vent": {
+      "name": "Devenir le vent",
+      "kind": "relaxation",
+      "narrativeFunction": "trouver-la-direction",
+      "summary": "Les enfants deviennent le vent pour découvrir où la lettre est partie.",
+      "instructions": [
+        "Debout, souffler doucement : petite brise, les bras ondulent.",
+        "Souffler fort : tempête, bras grands ouverts, on tourne lentement sur place.",
+        "Revenir à une petite brise et s'accroupir doucement.",
+        "Répéter 2 ou 3 fois.",
+        "Finir en montrant tous ensemble du doigt la direction du pôle Nord (n'importe quel mur)."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 7
+      },
+      "dynamism": "calme",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Maîtrise du souffle",
+        "Entrer dans l'imaginaire"
+      ],
+      "safety": [
+        "Tourner lentement pour éviter les vertiges."
+      ],
+      "variants": {
+        "simple": "Seulement souffle doux et souffle fort, assis."
+      }
+    },
+    "traineau-imaginaire": {
+      "name": "Le traîneau imaginaire",
+      "kind": "motricite",
+      "narrativeFunction": "voyager-vers-le-nord",
+      "summary": "Par deux, les enfants pilotent un traîneau à travers la neige.",
+      "instructions": [
+        "Les enfants s'assoient par deux, l'un derrière l'autre.",
+        "Ils « rament » avec les bras pour avancer.",
+        "Virage à gauche, virage à droite : on se penche ensemble.",
+        "Grande descente : bras en l'air, « Waouh ! ».",
+        "Freinage : on se penche en arrière."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 8
+      },
+      "dynamism": "modere",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Coordination à deux",
+        "Écoute des consignes"
+      ],
+      "variants": {
+        "calmer": "Un seul grand traîneau, tous assis en file."
+      }
+    },
+    "course-des-rennes": {
+      "name": "Les rennes du Nord",
+      "kind": "motricite",
+      "narrativeFunction": "voyager-vers-le-nord",
+      "summary": "Les enfants deviennent des rennes qui galopent puis s'envolent.",
+      "instructions": [
+        "Petit trot de renne sur place.",
+        "Grands sauts de rennes.",
+        "On secoue ses bois : mains sur la tête, doigts écartés.",
+        "On s'envole : bras écartés, sur la pointe des pieds, on avance doucement."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 8
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Motricité globale",
+        "Expression corporelle"
+      ],
+      "safety": [
+        "Sauts sur place, sans courir."
+      ]
+    },
+    "rechauffer-flocon": {
+      "name": "Réchauffer Flocon",
+      "kind": "cooperation",
+      "narrativeFunction": "aider-un-personnage",
+      "summary": "Le groupe réchauffe le petit lapin avec douceur.",
+      "instructions": [
+        "Un enfant volontaire joue Flocon, ou bien un coussin.",
+        "Tout le monde se serre en cercle autour de lui.",
+        "On souffle de l'air chaud dans ses mains, puis on frotte doucement le dos de Flocon.",
+        "On lui chante tout bas une berceuse ou un « Mmmmm » doux."
+      ],
+      "duration": {
+        "min": 2,
+        "recommended": 4,
+        "max": 6
+      },
+      "materials": [
+        "Un coussin (facultatif)"
+      ],
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Empathie",
+        "Douceur",
+        "Coopération"
+      ],
+      "safety": [
+        "Gestes très doux ; si un enfant n'aime pas être touché, utiliser un coussin."
+      ]
+    },
+    "tempete-de-neige": {
+      "name": "La tempête de neige",
+      "kind": "danse",
+      "narrativeFunction": "traverser-la-tempete",
+      "summary": "Les flocons dansent tant que la musique joue et se figent quand le vent s'arrête.",
+      "instructions": [
+        "Musique entraînante : les enfants dansent comme des flocons (tourner, voler, tomber doucement).",
+        "Musique coupée : tout le monde se fige en statue.",
+        "Un flocon qui bouge « fond » (il s'allonge au sol) puis se reforme en se relevant tout de suite : personne n'est éliminé.",
+        "Varier : flocons géants, minuscules, flocons qui se tiennent par deux.",
+        "Finir sur une musique douce : les flocons tombent très lentement et se posent au sol."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 10,
+        "max": 14
+      },
+      "materials": [
+        "Musique entraînante et musique douce",
+        "Foulards blancs (facultatif)"
+      ],
+      "space": "Espace central dégagé",
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Écoute",
+        "Contrôle du corps",
+        "Expression corporelle"
+      ],
+      "safety": [
+        "Pas de course : on danse sur place ou en marchant."
+      ],
+      "variants": {
+        "noMaterial": "L'animateur chante, le silence fige les statues.",
+        "calmer": "Voir « Les flocons en douceur »."
+      }
+    },
+    "flocons-en-douceur": {
+      "name": "Les flocons en douceur",
+      "kind": "relaxation",
+      "narrativeFunction": "traverser-la-tempete",
+      "summary": "Version calme : une tempête lente où les flocons se posent un par un.",
+      "instructions": [
+        "Musique douce : les enfants sont des flocons qui flottent lentement, bras légers.",
+        "L'animateur touche doucement l'épaule d'un flocon : il se pose au sol, tout léger.",
+        "Continuer jusqu'à ce que tous les flocons soient posés, puis on écoute le silence de la neige."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 10
+      },
+      "materials": [
+        "Musique douce"
+      ],
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Retour au calme",
+        "Écoute"
+      ]
+    },
+    "marche-des-pingouins": {
+      "name": "La marche des pingouins",
+      "kind": "motricite",
+      "narrativeFunction": "traverser-le-lac",
+      "summary": "Les enfants traversent le lac gelé en pingouins.",
+      "instructions": [
+        "Marcher en pingouin : pieds collés, bras le long du corps, on se dandine d'un bout à l'autre de la salle.",
+        "En file : chaque pingouin tient les épaules de celui de devant.",
+        "Glissade : on se laisse tomber doucement sur le ventre et on avance en rampant."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 7,
+        "max": 10
+      },
+      "dynamism": "modere",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Équilibre",
+        "Coordination",
+        "Coopération"
+      ],
+      "safety": [
+        "Glissade sur un sol propre ; on se pose sur le ventre en douceur, jamais en plongeant."
+      ]
+    },
+    "blocs-de-glace": {
+      "name": "Les blocs de glace",
+      "kind": "adresse",
+      "narrativeFunction": "traverser-le-lac",
+      "summary": "Sauter de bloc en bloc sans tomber dans l'eau glacée.",
+      "instructions": [
+        "Les cerceaux ou feuilles forment un chemin à travers le lac.",
+        "Sauter pieds joints de bloc en bloc sans toucher « l'eau glacée ».",
+        "Si quelqu'un tombe à l'eau, les copains lui tendent la main pour remonter.",
+        "Autres passages : à cloche-pied, à deux en se tenant la main."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 7,
+        "max": 10
+      },
+      "materials": [
+        "8 à 10 cerceaux ou feuilles A4 scotchées au sol"
+      ],
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Équilibre",
+        "Sauts",
+        "Entraide"
+      ],
+      "safety": [
+        "Feuilles scotchées pour ne pas glisser.",
+        "Un enfant à la fois sur le chemin."
+      ],
+      "variants": {
+        "noMaterial": "Des coussins plats ou des pulls posés au sol.",
+        "simple": "Blocs très rapprochés, on peut marcher."
+      }
+    },
+    "machine-chantante": {
+      "name": "La machine chantante",
+      "kind": "chant",
+      "narrativeFunction": "aider-les-lutins",
+      "summary": "On répare la machine à cadeaux avec la musique de Noël et une grande machine humaine.",
+      "instructions": [
+        "Chanter « Vive le vent » tous ensemble.",
+        "Ajouter des gestes : taper des mains, taper des pieds, taper sur les cuisses.",
+        "Chaque enfant invente un bruit de machine avec un geste (« Pouet », « Tchic »).",
+        "Enchaîner tous les bruits les uns après les autres pour former une grande machine humaine, de plus en plus vite."
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 8,
+        "max": 12
+      },
+      "materials": [
+        "« Vive le vent » (facultatif)"
+      ],
+      "dynamism": "modere",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Chant collectif",
+        "Rythme",
+        "Imagination"
+      ]
+    },
+    "cadeaux-a-deux": {
+      "name": "Les cadeaux sans les mains",
+      "kind": "cooperation",
+      "narrativeFunction": "aider-les-lutins",
+      "summary": "Porter les cadeaux jusqu'au traîneau, à deux et sans les mains.",
+      "instructions": [
+        "Les coussins ou ballons sont les cadeaux ; le traîneau est un coin de la salle.",
+        "Règle des lutins : on porte à deux, sans les mains.",
+        "Dos contre dos, puis ventre contre ventre, puis côte à côte épaule contre épaule.",
+        "Si le cadeau tombe, on le reprend tranquillement : personne ne perd."
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 8,
+        "max": 12
+      },
+      "materials": [
+        "4 à 5 coussins ou ballons"
+      ],
+      "dynamism": "modere",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Coopération",
+        "Ajustement à l'autre"
+      ],
+      "safety": [
+        "Pas front contre front chez les petits : on garde dos, ventre ou épaules."
+      ],
+      "variants": {
+        "simple": "Porter à deux avec une seule main chacun."
+      }
+    },
+    "plateau-des-lutins": {
+      "name": "Le plateau magique",
+      "kind": "memoire",
+      "summary": "Retrouver l'objet de Noël qui a disparu du plateau.",
+      "instructions": [
+        "Montrer les objets de Noël sur le plateau et les nommer ensemble.",
+        "Couvrir avec le torchon et retirer un objet en cachette.",
+        "Découvrir : « Qu'est-ce qui a disparu ? » Tout le groupe cherche ensemble.",
+        "Faire 3 ou 4 tours."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "materials": [
+        "6 petits objets de Noël",
+        "Un plateau",
+        "Un torchon"
+      ],
+      "dynamism": "calme",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Mémoire visuelle",
+        "Vocabulaire"
+      ],
+      "variants": {
+        "simple": "Commencer avec 4 objets.",
+        "noMaterial": "Avec des objets de la salle."
+      }
+    },
+    "creuser-comme-flocon": {
+      "name": "Creuser comme des lapins",
+      "kind": "motricite",
+      "narrativeFunction": "degager-la-neige",
+      "summary": "Flocon apprend aux enfants à creuser comme des lapins.",
+      "instructions": [
+        "Accroupis, creuser très vite avec les deux mains.",
+        "Petits sauts de lapin pour avancer.",
+        "On renifle avec le nez pour sentir où est la lettre."
+      ],
+      "duration": {
+        "min": 2,
+        "recommended": 4,
+        "max": 6
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Motricité",
+        "Imitation"
+      ]
+    },
+    "chaine-de-neige": {
+      "name": "La chaîne de neige",
+      "kind": "cooperation",
+      "narrativeFunction": "degager-la-neige",
+      "summary": "Les enfants se passent la neige de main en main pour dégager la lettre.",
+      "instructions": [
+        "Les enfants s'alignent côte à côte.",
+        "Ils se passent une « boule de neige » imaginaire (ou un coussin) de main en main.",
+        "De plus en plus vite, puis tout doucement."
+      ],
+      "duration": {
+        "min": 2,
+        "recommended": 4,
+        "max": 6
+      },
+      "materials": [
+        "Un coussin (facultatif)"
+      ],
+      "dynamism": "modere",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Coopération",
+        "Coordination"
+      ]
+    },
+    "dessiner-la-lettre": {
+      "name": "Traduire la lettre en dessins",
+      "kind": "dessin",
+      "narrativeFunction": "traduire-la-lettre",
+      "summary": "Chaque enfant dessine une chose que Bubulix aime ou voudrait pour Noël.",
+      "instructions": [
+        "Bubulix « souffle » à l'oreille de l'animateur ce qu'il a écrit.",
+        "Chaque enfant dessine sur la grande feuille une chose que Bubulix aime ou voudrait pour Noël.",
+        "On invente ensemble ; chacun présente son dessin au Père Noël en une phrase."
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 8,
+        "max": 12
+      },
+      "materials": [
+        "Une grande feuille ou des feuilles A4",
+        "Des feutres"
+      ],
+      "dynamism": "calme",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Expression graphique",
+        "Imagination",
+        "Prise de parole"
+      ]
+    },
+    "mimer-la-lettre": {
+      "name": "Traduire la lettre en mimes",
+      "kind": "mime",
+      "narrativeFunction": "traduire-la-lettre",
+      "summary": "Chacun son tour mime une chose que Bubulix aime ou voudrait, les autres devinent.",
+      "instructions": [
+        "Chacun son tour, un enfant mime une chose que Bubulix aime ou voudrait.",
+        "Les autres devinent.",
+        "Idées pour aider : une étoile, un bonhomme de neige, un câlin, une fête, un sapin."
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "modere",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Expression corporelle",
+        "Imagination"
+      ],
+      "variants": {
+        "simple": "Mimer à deux ou trois, ou mimer tous ensemble la même chose."
+      }
+    },
+    "bal-du-grelot": {
+      "name": "Le bal du grelot",
+      "kind": "danse",
+      "summary": "Grand bal de Noël : chaque coup de grelot change de danse.",
+      "instructions": [
+        "Un enfant secoue le grelot : musique de Noël, tout le monde danse librement.",
+        "À chaque coup de grelot, annoncer une danse : danse des lutins (petits pas), des rennes (sauts), des flocons (tourner), de Bubulix (danse extraterrestre inventée).",
+        "Faire secouer le grelot par un enfant différent à chaque fois."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 4,
+        "max": 8
+      },
+      "materials": [
+        "Le grelot",
+        "Musique de Noël"
+      ],
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5",
+        "6-8"
+      ],
+      "objectives": [
+        "Expression corporelle",
+        "Plaisir partagé"
+      ]
+    },
+    "voyage-du-retour": {
+      "name": "Le voyage du retour",
+      "kind": "relaxation",
+      "summary": "Relaxation guidée dans le traîneau du Père Noël.",
+      "instructions": [
+        "Les enfants s'assoient ou s'allongent, les yeux fermés s'ils le veulent.",
+        "Musique très douce, voix lente.",
+        "Lire le texte du voyage en laissant des silences.",
+        "Respirer lentement ensemble avant l'atterrissage."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "materials": [
+        "Musique très douce"
+      ],
+      "dynamism": "calme",
+      "ages": [
+        "3-5",
+        "6-8",
+        "9-12"
+      ],
+      "objectives": [
+        "Retour au calme",
+        "Respiration"
+      ]
+    }
+  },
+  "start": "ouverture-rituel",
+  "scenes": {
+    "ouverture-rituel": {
+      "type": "narration",
+      "chapter": "Ouverture",
+      "title": "Le rituel d'entrée",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Les enfants sont assis en cercle. Lancer le rituel d'entrée, toujours le même d'une aventure à l'autre."
+        },
+        {
+          "kind": "read",
+          "text": "On se frotte les mains très fort… on souffle dedans… et on dit tous ensemble : « Anima… ginaire ! » Ouvrez grand vos oreilles : l'aventure commence."
+        }
+      ],
+      "next": "ouverture-lettre"
+    },
+    "ouverture-lettre": {
+      "type": "dialogue",
+      "chapter": "Ouverture",
+      "title": "La lettre s'envole",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Ce matin, Bubulix était tout excité. Sur sa planète, il n'y a pas de Noël. Alors il a décidé d'écrire sa toute première lettre au Père Noël ! Il a dessiné, il a gribouillé, il a mis tout son cœur dedans."
+        },
+        {
+          "kind": "read",
+          "text": "Et puis… il a ouvert la fenêtre. Et le vent a fait « Fffffouuuu ! » La lettre s'est envolée, très haut, très loin, vers le pôle Nord !"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix (voix triste)",
+          "text": "Bloup… ma lettre… Vous voulez bien m'aider à la rattraper ?"
+        },
+        {
+          "kind": "note",
+          "text": "Laisser les enfants répondre."
+        },
+        {
+          "kind": "read",
+          "text": "Pour savoir où elle est partie, il faut demander au vent. Et pour parler au vent… il faut devenir le vent !"
+        }
+      ],
+      "next": "ouverture-vent"
+    },
+    "ouverture-vent": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "Devenir le vent",
+      "minutes": 0,
+      "activity": "souffle-du-vent",
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Levez-vous, tout doucement. Maintenant, vous êtes le vent."
+        }
+      ],
+      "next": "depart",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Le vent nous a montré le chemin : la lettre est partie par là, vers le pôle Nord. En route !"
+        }
+      ]
+    },
+    "depart": {
+      "type": "decision",
+      "chapter": "Le départ",
+      "title": "Comment partir ?",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Le pôle Nord, c'est très loin. Il fait très froid et il y a de la neige partout. Comment voulez-vous y aller ?"
+        },
+        {
+          "kind": "note",
+          "text": "Faire voter, ou donner la décision au premier enfant décideur."
+        }
+      ],
+      "choices": [
+        {
+          "id": "traineau",
+          "label": "En traîneau",
+          "hint": "Par deux, on rame et on se penche dans les virages",
+          "to": "depart-traineau"
+        },
+        {
+          "id": "rennes",
+          "label": "Sur le dos des rennes",
+          "hint": "On trotte, on saute et on s'envole",
+          "to": "depart-rennes"
+        }
+      ]
+    },
+    "depart-traineau": {
+      "type": "activite",
+      "chapter": "Le départ",
+      "title": "En traîneau",
+      "minutes": 0,
+      "activity": "traineau-imaginaire",
+      "alternatives": [
+        "course-des-rennes"
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Tout le monde dans le traîneau ! Asseyez-vous par deux, bien serrés. Prêts ? On rame !"
+        }
+      ],
+      "next": "foret-lapin"
+    },
+    "depart-rennes": {
+      "type": "activite",
+      "chapter": "Le départ",
+      "title": "Sur le dos des rennes",
+      "minutes": 0,
+      "activity": "course-des-rennes",
+      "alternatives": [
+        "traineau-imaginaire"
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Et hop ! Vous voilà transformés en rennes du Nord. Mettez vos bois sur la tête. Prêts ? On trotte !"
+        }
+      ],
+      "next": "foret-lapin"
+    },
+    "foret-lapin": {
+      "type": "decision",
+      "chapter": "La forêt de sapins",
+      "title": "Le petit lapin",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Après un long voyage, vous arrivez au bord d'une grande forêt de sapins, tout blancs de neige."
+        },
+        {
+          "kind": "read",
+          "text": "Dans la forêt, il fait tout calme. Chut… vous entendez ? Un tout petit bruit… « Atchoum ! » Sous un sapin, il y a un petit lapin blanc. Il tremble. Il s'appelle Flocon. Il a tellement froid qu'il n'arrive plus à bouger."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ! On n'a pas beaucoup de temps… ma lettre s'envole toujours plus loin. Qu'est-ce qu'on fait ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "aider",
+          "label": "On aide Flocon",
+          "hint": "On le réchauffe tous ensemble",
+          "to": "foret-aider"
+        },
+        {
+          "id": "continuer",
+          "label": "On continue vite",
+          "hint": "On lui laisse une écharpe magique",
+          "to": "foret-continuer"
+        }
+      ]
+    },
+    "foret-aider": {
+      "type": "activite",
+      "chapter": "La forêt de sapins",
+      "title": "Réchauffer Flocon",
+      "minutes": 0,
+      "activity": "rechauffer-flocon",
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vite, approchez-vous de Flocon. Il faut le réchauffer tout doucement."
+        }
+      ],
+      "next": "foret-flocon-ami"
+    },
+    "foret-flocon-ami": {
+      "type": "recompense",
+      "chapter": "La forêt de sapins",
+      "title": "Un nouveau compagnon",
+      "minutes": 1,
+      "effects": [
+        {
+          "give": "flocon"
+        }
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Flocon éternue une dernière fois, puis il sourit."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Flocon",
+          "text": "Merci ! Moi aussi je vais vous aider. Je viens avec vous !"
+        },
+        {
+          "kind": "read",
+          "text": "Flocon est maintenant votre compagnon."
+        }
+      ],
+      "next": "foret-morceau"
+    },
+    "foret-continuer": {
+      "type": "narration",
+      "chapter": "La forêt de sapins",
+      "title": "L'écharpe magique",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Les enfants font le geste d'enrouler une écharpe imaginaire autour de Flocon, puis repartent sur la pointe des pieds."
+        },
+        {
+          "kind": "read",
+          "text": "Flocon reste bien au chaud sous son sapin. « Merci, et bonne chance ! »"
+        }
+      ],
+      "next": "foret-morceau"
+    },
+    "foret-morceau": {
+      "type": "evenement",
+      "chapter": "La forêt de sapins",
+      "title": "Le premier morceau",
+      "minutes": 3,
+      "effects": [
+        {
+          "give": "morceau-1"
+        }
+      ],
+      "materials": [
+        "Enveloppe 1"
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Tout à coup, là-haut, accroché tout en haut du plus grand sapin… un morceau de papier ! C'est un morceau de la lettre de Bubulix !"
+        },
+        {
+          "kind": "note",
+          "text": "Les enfants cherchent l'enveloppe 1 cachée en hauteur. L'animateur la décroche et on l'ouvre ensemble."
+        }
+      ],
+      "next": "foret-tempete"
+    },
+    "foret-tempete": {
+      "type": "activite",
+      "chapter": "La forêt de sapins",
+      "title": "La tempête de neige",
+      "minutes": 0,
+      "activity": "tempete-de-neige",
+      "alternatives": [
+        "flocons-en-douceur"
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Oh non ! Le ciel devient tout gris… une tempête de neige arrive ! Quand la neige tombe, on devient des flocons qui dansent. Quand le vent s'arrête, les flocons se figent."
+        }
+      ],
+      "next": "lac-choix"
+    },
+    "lac-choix": {
+      "type": "decision",
+      "chapter": "Le lac gelé",
+      "title": "Traverser le lac",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "La tempête s'arrête. Tout est calme. Devant vous, un immense lac. L'eau est devenue de la glace, toute lisse et toute brillante. Attention : ça glisse ! Comment allez-vous traverser ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "pingouins",
+          "label": "Glisser comme des pingouins",
+          "hint": "On se dandine, puis on glisse sur le ventre",
+          "to": "lac-pingouins"
+        },
+        {
+          "id": "blocs",
+          "label": "Sauter de bloc en bloc",
+          "hint": "On saute sans tomber dans l'eau glacée",
+          "to": "lac-blocs"
+        }
+      ]
+    },
+    "lac-pingouins": {
+      "type": "activite",
+      "chapter": "Le lac gelé",
+      "title": "La marche des pingouins",
+      "minutes": 0,
+      "activity": "marche-des-pingouins",
+      "alternatives": [
+        "blocs-de-glace"
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Pieds collés, bras le long du corps : vous voilà transformés en pingouins !"
+        }
+      ],
+      "next": "lac-morceau"
+    },
+    "lac-blocs": {
+      "type": "activite",
+      "chapter": "Le lac gelé",
+      "title": "Les blocs de glace",
+      "minutes": 0,
+      "activity": "blocs-de-glace",
+      "alternatives": [
+        "marche-des-pingouins"
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Regardez ces gros blocs de glace qui flottent. Si on saute de l'un à l'autre, on peut traverser. Mais attention à ne pas tomber dans l'eau glacée !"
+        }
+      ],
+      "next": "lac-morceau"
+    },
+    "lac-morceau": {
+      "type": "evenement",
+      "chapter": "Le lac gelé",
+      "title": "Le deuxième morceau",
+      "minutes": 3,
+      "effects": [
+        {
+          "give": "morceau-2"
+        }
+      ],
+      "materials": [
+        "Enveloppe 2"
+      ],
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Au milieu du lac, sous la glace, quelque chose brille… Un deuxième morceau de la lettre !"
+        },
+        {
+          "kind": "note",
+          "text": "Les enfants cherchent l'enveloppe 2 cachée sous un tapis ou un banc."
+        },
+        {
+          "kind": "read",
+          "text": "De l'autre côté du lac, il y a une petite maison en glace. De la fumée sort de la cheminée. Toc, toc, toc…"
+        }
+      ],
+      "next": "pause-ours"
+    },
+    "pause-ours": {
+      "type": "pause",
+      "chapter": "Chez les ours polaires",
+      "title": "Chocolat chaud",
+      "minutes": 10,
+      "materials": [
+        "Le goûter"
+      ],
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Mamie Ourse",
+          "text": "Entrez, petits voyageurs ! Vous devez avoir froid. Voulez-vous un bon chocolat chaud ?"
+        },
+        {
+          "kind": "note",
+          "text": "Moment du goûter dans le coin calme. On fait semblant de souffler sur son chocolat trop chaud. Lire la suite pendant le goûter."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Mamie Ourse",
+          "text": "Vous savez, au pôle Nord, les lutins travaillent toute l'année pour préparer les cadeaux. Mais cette année, ils sont tout tristes : leur grande machine à cadeaux fait des bruits bizarres. Peut-être que vous pourrez les aider… Leur village est juste derrière la colline."
+        },
+        {
+          "kind": "read",
+          "text": "Merci les ours ! Le ventre bien chaud, vous reprenez la route vers le village des lutins."
+        }
+      ],
+      "next": "village-choix"
+    },
+    "village-choix": {
+      "type": "decision",
+      "chapter": "Le village des lutins",
+      "title": "La machine en panne",
+      "minutes": 4,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Voici le village des lutins ! Des petites maisons rouges et vertes, des guirlandes partout… Mais au milieu, la grande machine à cadeaux fait : « Bong… Bing… Crrrr… »"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Grelotin, le chef des lutins",
+          "text": "Bonjour ! Notre machine est en panne, et Noël arrive bientôt ! Vous pouvez nous aider ?"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ? C'est quoi, des cadeaux ?"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Grelotin",
+          "text": "Tu vas voir ! Alors, les amis : on essaie de réparer la machine, ou on porte les cadeaux nous-mêmes ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "chanter",
+          "label": "Réparer la machine en chantant",
+          "hint": "La machine marche à la musique de Noël",
+          "to": "village-chant"
+        },
+        {
+          "id": "porter",
+          "label": "Porter les cadeaux à la main",
+          "hint": "À deux et sans les mains, comme les lutins",
+          "to": "village-cadeaux"
+        }
+      ]
+    },
+    "village-chant": {
+      "type": "activite",
+      "chapter": "Le village des lutins",
+      "title": "La machine chantante",
+      "minutes": 0,
+      "activity": "machine-chantante",
+      "alternatives": [
+        "cadeaux-a-deux"
+      ],
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Grelotin",
+          "text": "Notre machine marche à la musique de Noël. Plus on chante fort et joyeux, mieux elle tourne !"
+        }
+      ],
+      "next": "village-merci"
+    },
+    "village-cadeaux": {
+      "type": "activite",
+      "chapter": "Le village des lutins",
+      "title": "Les cadeaux sans les mains",
+      "minutes": 0,
+      "activity": "cadeaux-a-deux",
+      "alternatives": [
+        "machine-chantante"
+      ],
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Grelotin",
+          "text": "Il faut porter tous les cadeaux jusqu'au traîneau. Mais attention, la règle des lutins : on porte à deux, et sans les mains !"
+        }
+      ],
+      "next": "village-merci"
+    },
+    "village-merci": {
+      "type": "activite",
+      "chapter": "Le village des lutins",
+      "title": "Le plateau magique",
+      "minutes": 1,
+      "activity": "plateau-des-lutins",
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Ça y est, tout est prêt pour Noël ! Les lutins applaudissent."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Grelotin",
+          "text": "Pour vous remercier, j'ai un petit jeu. Regardez bien mon plateau magique…"
+        }
+      ],
+      "next": "village-grelot"
+    },
+    "village-grelot": {
+      "type": "recompense",
+      "chapter": "Le village des lutins",
+      "title": "Le grelot magique",
+      "minutes": 1,
+      "effects": [
+        {
+          "give": "grelot"
+        }
+      ],
+      "materials": [
+        "Le grelot"
+      ],
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Grelotin",
+          "text": "Bravo ! Voici un cadeau pour vous : un grelot magique. Quand on le secoue, il réveille la magie de Noël. Gardez-le bien !"
+        },
+        {
+          "kind": "note",
+          "text": "Donner le vrai grelot au groupe (au « gardien de la lettre » par exemple)."
+        }
+      ],
+      "next": "colline"
+    },
+    "colline": {
+      "type": "evenement",
+      "chapter": "La colline de neige",
+      "title": "Le tas de neige",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Pour aller chez le Père Noël, il faut passer la grande colline. Et là… le dernier morceau de la lettre ! Mais il est coincé tout au fond d'un gros tas de neige."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Flocon",
+          "text": "Les lapins, c'est les champions pour creuser ! Creusez avec moi !",
+          "when": {
+            "has": "flocon"
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Il faut creuser tous ensemble ! On fait une chaîne pour passer la neige.",
+          "when": {
+            "not": {
+              "has": "flocon"
+            }
+          }
+        }
+      ],
+      "branches": [
+        {
+          "when": {
+            "has": "flocon"
+          },
+          "to": "colline-flocon"
+        }
+      ],
+      "next": "colline-chaine"
+    },
+    "colline-flocon": {
+      "type": "activite",
+      "chapter": "La colline de neige",
+      "title": "Creuser comme des lapins",
+      "minutes": 0,
+      "activity": "creuser-comme-flocon",
+      "alternatives": [
+        "chaine-de-neige"
+      ],
+      "next": "colline-morceau"
+    },
+    "colline-chaine": {
+      "type": "activite",
+      "chapter": "La colline de neige",
+      "title": "La chaîne de neige",
+      "minutes": 0,
+      "activity": "chaine-de-neige",
+      "next": "colline-morceau"
+    },
+    "colline-morceau": {
+      "type": "evenement",
+      "chapter": "La colline de neige",
+      "title": "La lettre entière",
+      "minutes": 2,
+      "effects": [
+        {
+          "give": "morceau-3"
+        }
+      ],
+      "materials": [
+        "Enveloppe 3"
+      ],
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Les enfants cherchent l'enveloppe 3 sous un coussin. On assemble les 3 morceaux au sol."
+        },
+        {
+          "kind": "read",
+          "text": "La lettre est entière ! Et là-bas, au bout du chemin, une grande maison toute illuminée : c'est la maison du Père Noël !"
+        }
+      ],
+      "next": "pere-noel"
+    },
+    "pere-noel": {
+      "type": "decision",
+      "chapter": "Chez le Père Noël",
+      "title": "Une lettre en extraterrestre",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Toc, toc, toc. La porte s'ouvre… C'est le Père Noël !"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Le Père Noël",
+          "text": "Ho, ho, ho ! Des visiteurs ! Qu'est-ce qui vous amène si loin ?"
+        },
+        {
+          "kind": "read",
+          "text": "Bubulix lui tend sa lettre, tout intimidé. Le Père Noël met ses lunettes… il regarde… il tourne la lettre dans tous les sens."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Le Père Noël",
+          "text": "Hum… Je ne comprends rien ! C'est écrit en extraterrestre !"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ! Vous pouvez l'aider à comprendre ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "dessiner",
+          "label": "Dessiner la lettre",
+          "hint": "Chacun dessine une chose que Bubulix aime",
+          "to": "pere-noel-dessin"
+        },
+        {
+          "id": "mimer",
+          "label": "Mimer la lettre",
+          "hint": "Chacun son tour mime, les autres devinent",
+          "to": "pere-noel-mime"
+        }
+      ]
+    },
+    "pere-noel-dessin": {
+      "type": "activite",
+      "chapter": "Chez le Père Noël",
+      "title": "Traduire en dessins",
+      "minutes": 0,
+      "activity": "dessiner-la-lettre",
+      "alternatives": [
+        "mimer-la-lettre"
+      ],
+      "next": "pere-noel-voeu"
+    },
+    "pere-noel-mime": {
+      "type": "activite",
+      "chapter": "Chez le Père Noël",
+      "title": "Traduire en mimes",
+      "minutes": 0,
+      "activity": "mimer-la-lettre",
+      "alternatives": [
+        "dessiner-la-lettre"
+      ],
+      "next": "pere-noel-voeu"
+    },
+    "pere-noel-voeu": {
+      "type": "narration",
+      "chapter": "Chez le Père Noël",
+      "title": "Le vœu de Bubulix",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Le Père Noël",
+          "text": "Maintenant, je comprends ! Et je vois aussi le dernier mot, tout en bas, le plus important. Bubulix a écrit : « Pour Noël, je voudrais des amis. »"
+        },
+        {
+          "kind": "read",
+          "text": "Le Père Noël regarde les enfants et sourit très fort."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Le Père Noël",
+          "text": "Mais Bubulix… ton vœu est déjà réalisé. Regarde tous ces amis qui ont traversé la forêt, le lac et la colline pour toi !"
+        },
+        {
+          "kind": "read",
+          "text": "Flocon saute dans les bras du Père Noël.",
+          "when": {
+            "has": "flocon"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Le Père Noël",
+          "text": "Ho, ho, ho ! Un lapin si courageux mérite de devenir l'assistant de mes rennes !",
+          "when": {
+            "has": "flocon"
+          }
+        }
+      ],
+      "next": "bal"
+    },
+    "bal": {
+      "type": "activite",
+      "chapter": "Chez le Père Noël",
+      "title": "Le grand bal de Noël",
+      "minutes": 0,
+      "activity": "bal-du-grelot",
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Pour fêter ça, le Père Noël organise un grand bal de Noël. Secouez le grelot magique !"
+        }
+      ],
+      "next": "retour"
+    },
+    "retour": {
+      "type": "activite",
+      "chapter": "Le voyage du retour",
+      "title": "Dans le traîneau du Père Noël",
+      "minutes": 0,
+      "activity": "voyage-du-retour",
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Il est temps de rentrer. Le Père Noël vous prête son traîneau magique. Asseyez-vous, ou allongez-vous, et fermez les yeux si vous voulez."
+        },
+        {
+          "kind": "note",
+          "text": "Musique très douce. Voix lente, avec des silences."
+        },
+        {
+          "kind": "read",
+          "text": "Le traîneau s'envole doucement… On passe au-dessus de la colline de neige… du village des lutins, qui vous font coucou… de la maison des ours… du lac gelé qui brille… de la forêt de sapins. Le vent souffle tout doucement sur vos joues. Respirez lentement… On se pose tout en douceur. Bienvenue à la maison."
+        }
+      ],
+      "next": "fin"
+    },
+    "fin": {
+      "type": "conclusion",
+      "chapter": "Le voyage du retour",
+      "title": "Fin de l'aventure",
+      "ending": "Le vœu de Bubulix",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "On se frotte les mains… on souffle dedans… et on dit tout doucement : « Anima… ginaire. » L'aventure est terminée. Bubulix vous dit merci, mes amis."
+        },
+        {
+          "kind": "note",
+          "text": "Si les enfants ont dessiné la lettre, l'afficher dans la salle."
+        }
+      ]
+    }
+  }
+}
