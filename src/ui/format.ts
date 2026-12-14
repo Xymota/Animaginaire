@@ -5,7 +5,7 @@ export const LOCATION_LABEL: Record<string, string> = { interieur: 'Intérieur',
 export const KIND_LABEL: Record<string, string> = {
   motricite: 'Motricité', danse: 'Danse', chant: 'Chant', mime: 'Mime', dessin: 'Dessin', relaxation: 'Relaxation',
   cooperation: 'Coopération', memoire: 'Mémoire', adresse: 'Adresse', theatre: 'Théâtre', enigme: 'Énigme',
-  observation: 'Observation', musique: 'Musique', sport: 'Jeu sportif', construction: 'Construction', recherche: "Recherche d'objets",
+  observation: 'Observation', expression: 'Expression', musique: 'Musique', sport: 'Jeu sportif', construction: 'Construction', recherche: "Recherche d'objets",
 }
 export const ITEM_KIND_LABEL: Record<string, string> = { objet: 'Objet', pouvoir: 'Pouvoir', compagnon: 'Compagnon', evenement: 'Événement', personnage: 'Personnage' }
 

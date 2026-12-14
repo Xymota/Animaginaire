@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 1,
+  "id": "aurores-perdues",
+  "title": "Bubulix et les aurores perdues",
+  "tagline": "Une nuit étoilée dans le Grand Nord",
+  "summary": "Le vaisseau de Bubulix se pose dans un village du Grand Nord où les aurores boréales ont disparu. Les villageois se disputent, chacun accuse l'autre. Avec les enfants, Bubulix découvre ce que veut dire vivre ensemble : écouter, réparer, s'entraider et décider ensemble.",
+  "ages": ["3-5"],
+  "durationMinutes": 90,
+  "themes": ["Citoyenneté", "Nature", "Exploration"],
+  "difficulty": "facile",
+  "dynamism": "modere",
+  "participants": { "min": 6, "max": 12 },
+  "location": "interieur",
+  "prepMinutes": 0,
+  "color": "#2F6F8F",
+  "icon": "🌌",
+  "objectives": [
+    "Écouter chacun avant de juger",
+    "Prendre soin de ce qui appartient à tous",
+    "Prendre la parole à son tour et décider ensemble",
+    "S'entraider et coopérer",
+    "Reconnaître et exprimer des émotions"
+  ],
+  "materials": ["Quelques feuilles de papier", "Facultatif : de la musique douce sur le téléphone"],
+  "preparation": {
+    "context": "Bubulix, l'extraterrestre qui apprend la vie sur Terre, découvre cette année la citoyenneté. Son vaisseau se pose de nuit dans un village du Grand Nord. Les aurores boréales ont disparu et les villageois se disputent. Les enfants découvrent que c'est Grimolf, un petit troll des montagnes, qui les a cachées : personne ne l'écoutait, et le village laissait ses déchets sur sa montagne. Ensemble, ils écoutent, réparent, et votent une règle au grand conseil du village.",
+    "setup": [
+      "Aucune préparation : quelques feuilles suffisent.",
+      "Dégager un espace au centre pour bouger.",
+      "Si possible, baisser un peu la lumière : c'est la nuit dans le Grand Nord.",
+      { "text": "Au chapitre de la montagne, les enfants froissent eux-mêmes des feuilles en boules : ce sont les déchets à ramasser.", "spoiler": true }
+    ],
+    "safety": [
+      "Le petit train dans la nuit : on marche, jamais on ne court, et seul le premier garde les yeux ouverts.",
+      "Les yeux fermés ne sont jamais obligatoires : un enfant peut les garder ouverts.",
+      "Aucun jeu à élimination : on rate, on recommence."
+    ],
+    "ageTips": [
+      "Faire des voix différentes : Bubulix (« Bloup ! »), Olga la boulangère, Sven le pêcheur, Grimolf (voix grave et grognon, jamais effrayante).",
+      "Grimolf doit rester un personnage qu'on comprend : bougon, pas terrifiant.",
+      "Au conseil, aider chaque enfant à formuler une idée en une phrase."
+    ],
+    "groupSize": [
+      "À 6 enfants : un seul petit train, chacun prend la parole deux fois au conseil.",
+      "À 12 enfants : deux petits trains, et au conseil on passe le bâton de parole vite (une phrase chacun)."
+    ],
+    "missingMaterial": [
+      "Pas de feuilles pour les déchets : on ramasse des déchets imaginaires, en mime.",
+      "Pas de musique : l'animateur fredonne ou tout le monde fait « Ouuuuh » comme le vent du Nord."
+    ],
+    "notes": [
+      "Décisions : vote à main levée, ou un enfant décideur à tour de rôle.",
+      "Le bâton de parole du conseil peut être n'importe quel objet : un crayon, une chaussure, une boule de papier.",
+      { "text": "La règle votée au conseil change la fin de l'histoire : il y a 3 fins possibles.", "spoiler": true },
+      { "text": "Si les enfants ont aidé la chouette Hulotte, elle leur raconte l'histoire de Grimolf avant d'entrer dans la grotte.", "spoiler": true }
+    ],
+    "outline": [
+      { "step": "Ouverture : le voyage en vaisseau", "minutes": 9 },
+      { "step": "Le village sans lumière", "minutes": 13 },
+      { "step": "La nuit glacée", "minutes": 13 },
+      { "step": "La montagne aux déchets", "minutes": 12 },
+      { "step": "Soupe chaude au refuge", "minutes": 8 },
+      { "step": "La grotte de Grimolf", "minutes": 12 },
+      { "step": "Le grand conseil du village", "minutes": 11 },
+      { "step": "Le retour des aurores, retour au calme", "minutes": 12 }
+    ]
+  },
+  "flags": {
+    "accuse-sven": { "label": "Les enfants ont accusé Sven trop vite" },
+    "regle-proprete": { "label": "Règle votée : on garde la montagne propre" },
+    "regle-parole": { "label": "Règle votée : tout le monde a le droit de parler au conseil" },
+    "regle-fete": { "label": "Règle votée : une fête des lumières tous ensemble" }
+  },
+  "counters": {},
+  "items": {
+    "hulotte": { "name": "Hulotte la chouette", "kind": "compagnon", "description": "Une chouette des neiges libérée par les enfants. Elle connaît tous les secrets de la montagne.", "icon": "🦉" },
+    "lanterne": { "name": "La lanterne d'Olga", "kind": "objet", "description": "Une petite lanterne pour traverser la nuit. Elle est invisible, mais elle éclaire très bien.", "icon": "🏮" },
+    "baton-parole": { "name": "Le bâton de parole", "kind": "objet", "description": "Celui qui le tient parle, les autres écoutent.", "icon": "🪄" }
+  },
+  "activities": {
+    "voyage-vaisseau": {
+      "name": "Le voyage en vaisseau",
+      "kind": "motricite",
+      "summary": "Les enfants embarquent dans le vaisseau de Bubulix et voyagent jusqu'au Grand Nord.",
+      "instructions": [
+        "Tout le monde s'assoit, on attache sa ceinture imaginaire (clic !).",
+        "Compte à rebours ensemble : 10, 9, 8… 0 ! On tremble, on décolle les bras vers le ciel.",
+        "Dans l'espace, on flotte : mouvements très lents, comme dans l'eau.",
+        "Une pluie d'étoiles filantes : on se baisse, on se penche à gauche, à droite.",
+        "Atterrissage tout doux : on se pose sans bruit, chut, c'est la nuit."
+      ],
+      "duration": { "min": 3, "recommended": 5, "max": 7 },
+      "dynamism": "modere",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Contrôle du corps", "Écoute des consignes", "Entrer dans l'imaginaire"]
+    },
+    "bruits-du-village": {
+      "name": "Les bruits du village",
+      "kind": "observation",
+      "narrativeFunction": "ecouter",
+      "summary": "Yeux fermés, les enfants écoutent et devinent les bruits du village.",
+      "instructions": [
+        "Tout le monde ferme les yeux (ou se cache les yeux avec les mains).",
+        "L'animateur fait un bruit : le vent, un chien de traîneau, la porte qui grince, la neige qui crisse, le four de la boulangerie.",
+        "Les enfants devinent ensemble.",
+        "Ensuite, un enfant fait un bruit à son tour et les autres devinent.",
+        "Finir par un silence complet : on écoute la nuit."
+      ],
+      "duration": { "min": 4, "recommended": 6, "max": 8 },
+      "dynamism": "calme",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Écoute", "Attention", "Patience"],
+      "variants": { "simple": "Bruits très connus : un chien, un chat, la pluie." }
+    },
+    "excuses-a-sven": {
+      "name": "Les excuses à Sven",
+      "kind": "expression",
+      "narrativeFunction": "ecouter",
+      "summary": "Les enfants inventent ensemble une façon de demander pardon à Sven.",
+      "instructions": [
+        "Expliquer : on a accusé Sven sans l'écouter, il est triste.",
+        "Chacun montre avec son visage comment Sven se sent.",
+        "Ensemble, on invente une façon de dire pardon : un mot, un geste, une petite chanson.",
+        "On le fait tous ensemble, puis on écoute vraiment ce que Sven a à dire."
+      ],
+      "duration": { "min": 3, "recommended": 5, "max": 7 },
+      "dynamism": "calme",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Empathie", "Réparer une erreur", "Émotions"]
+    },
+    "petit-train-nuit": {
+      "name": "Le petit train dans la nuit",
+      "kind": "cooperation",
+      "narrativeFunction": "traverser-la-nuit",
+      "summary": "En file, une main sur l'épaule du copain, on traverse la nuit sans perdre personne.",
+      "instructions": [
+        "Les enfants se mettent en file, une main sur l'épaule de celui de devant.",
+        "Le premier tient la lanterne (invisible) et garde les yeux ouverts ; les autres peuvent fermer les yeux s'ils veulent.",
+        "Le train avance doucement autour de la salle : virages, on se baisse sous une branche, on enjambe un tronc.",
+        "Toutes les minutes, on change de conducteur : le premier passe à la fin.",
+        "Règle d'or : on ne lâche jamais l'épaule du copain."
+      ],
+      "duration": { "min": 5, "recommended": 7, "max": 10 },
+      "dynamism": "modere",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Confiance", "Coopération", "Responsabilité envers le groupe"],
+      "safety": ["On marche lentement.", "Yeux fermés facultatifs."],
+      "variants": { "simple": "Tout le monde garde les yeux ouverts." }
+    },
+    "suivre-etoile": {
+      "name": "Suivre l'étoile du Nord",
+      "kind": "motricite",
+      "narrativeFunction": "traverser-la-nuit",
+      "summary": "L'étoile du Nord (le bras de l'animateur) guide le groupe ; quand elle s'éteint, on se fige.",
+      "instructions": [
+        "L'animateur lève la main bien haut, doigts écartés : c'est l'étoile du Nord.",
+        "Quand l'étoile brille (main ouverte), le groupe avance vers elle sur la pointe des pieds.",
+        "Quand l'étoile s'éteint (poing fermé), tout le monde se fige comme un bonhomme de neige.",
+        "L'animateur se déplace dans la salle pour emmener le groupe dans des virages.",
+        "Ensuite, un enfant devient l'étoile."
+      ],
+      "duration": { "min": 5, "recommended": 7, "max": 10 },
+      "dynamism": "dynamique",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Observation", "Contrôle du corps"],
+      "safety": ["Pas de course."]
+    },
+    "liberer-hulotte": {
+      "name": "Libérer Hulotte",
+      "kind": "cooperation",
+      "summary": "Les enfants libèrent doucement une chouette coincée dans un vieux filet.",
+      "instructions": [
+        "Hulotte est coincée dans un filet jeté sur la montagne.",
+        "Chacun défait un nœud imaginaire, très délicatement, avec le bout des doigts.",
+        "On compte ensemble les nœuds : 1, 2, 3… jusqu'au nombre d'enfants.",
+        "Quand tous les nœuds sont défaits, on ouvre les mains en même temps : Hulotte s'envole !",
+        "Tout le monde fait la chouette : bras en ailes, « Hou-hou ! »."
+      ],
+      "duration": { "min": 2, "recommended": 3, "max": 5 },
+      "dynamism": "calme",
+      "ages": ["3-5"],
+      "objectives": ["Motricité fine", "Douceur", "Prendre soin des animaux"]
+    },
+    "grand-nettoyage": {
+      "name": "Le grand nettoyage de la montagne",
+      "kind": "cooperation",
+      "narrativeFunction": "reparer",
+      "summary": "On froisse des feuilles en déchets, puis on nettoie et on trie la montagne ensemble.",
+      "instructions": [
+        "Chaque enfant froisse une demi-feuille en boule : ce sont les déchets laissés par le village. On les lance partout dans la salle.",
+        "Deux coins de la salle deviennent les poubelles : le coin « papier » et le coin « tout le reste ».",
+        "Au signal, tout le monde ramasse les déchets et les apporte au bon coin, en marchant.",
+        "Variante : ramasser à deux, en portant la boule entre deux doigts chacun.",
+        "Quand la montagne est propre, on la regarde briller : on applaudit tous ensemble."
+      ],
+      "duration": { "min": 5, "recommended": 7, "max": 10 },
+      "materials": ["Quelques feuilles de papier"],
+      "dynamism": "dynamique",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Prendre soin du bien commun", "Trier", "Coopération"],
+      "safety": ["On marche pour ramasser."],
+      "variants": { "noMaterial": "Déchets imaginaires ramassés en mime, en les nommant : une bouteille, un papier, une chaussette…" }
+    },
+    "emotions-grimolf": {
+      "name": "Les émotions de Grimolf",
+      "kind": "mime",
+      "narrativeFunction": "comprendre",
+      "summary": "Les enfants imitent les émotions de Grimolf, puis l'aident à se calmer.",
+      "instructions": [
+        "L'animateur joue Grimolf et annonce : « Je suis en colère ! » Tout le monde fait la colère : poings serrés, gros sourcils, on tape du pied.",
+        "« Je suis triste… » : on baisse la tête, on fait de petits sanglots.",
+        "« J'ai peur… » : on se fait tout petit.",
+        "Puis les enfants aident Grimolf : grande respiration ensemble (on gonfle le ventre, on souffle lentement), trois fois.",
+        "Grimolf sourit enfin : tout le monde fait son plus beau sourire."
+      ],
+      "duration": { "min": 4, "recommended": 6, "max": 8 },
+      "dynamism": "calme",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Reconnaître les émotions", "Se calmer", "Empathie"]
+    },
+    "conseil-du-village": {
+      "name": "Le grand conseil",
+      "kind": "theatre",
+      "summary": "En cercle, avec le bâton de parole, chacun propose une idée pour bien vivre ensemble.",
+      "instructions": [
+        "Tout le monde s'assoit en cercle. N'importe quel objet devient le bâton de parole.",
+        "Règle du conseil : seul celui qui tient le bâton parle, les autres écoutent.",
+        "Le bâton fait le tour : chacun dit une idée pour que le village et Grimolf vivent bien ensemble. On a le droit de dire « je passe ».",
+        "L'animateur répète chaque idée à voix haute pour que tout le monde l'entende.",
+        "Puis on passe au vote."
+      ],
+      "duration": { "min": 5, "recommended": 7, "max": 10 },
+      "dynamism": "calme",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Prendre la parole", "Écouter les autres", "Débattre"],
+      "variants": { "simple": "L'animateur propose deux ou trois idées et chacun dit laquelle il préfère." }
+    },
+    "danse-aurores": {
+      "name": "La danse des aurores",
+      "kind": "danse",
+      "summary": "Les enfants deviennent les lumières du ciel et dansent leurs couleurs.",
+      "instructions": [
+        "Chaque enfant est une lumière du ciel. Les bras ondulent très haut au-dessus de la tête.",
+        "L'animateur annonce une couleur : vert (on ondule lentement), violet (on tourne doucement), rose (on saute en petits sautillements), bleu (on glisse sur le sol).",
+        "Puis on danse à deux : une lumière suit l'autre comme un miroir.",
+        "Pour finir, toutes les lumières se rejoignent au centre en se tenant par la main, et on lève les bras ensemble."
+      ],
+      "duration": { "min": 4, "recommended": 6, "max": 8 },
+      "materials": ["Musique douce (facultatif)"],
+      "dynamism": "dynamique",
+      "ages": ["3-5", "6-8"],
+      "objectives": ["Expression corporelle", "Imagination", "Plaisir partagé"]
+    },
+    "nuit-sous-aurores": {
+      "name": "Sous les aurores",
+      "kind": "relaxation",
+      "summary": "Allongés, les enfants regardent les aurores dans leur tête et respirent lentement.",
+      "instructions": [
+        "Les enfants s'allongent sur le dos (ou s'assoient), les yeux fermés s'ils le veulent.",
+        "Lire le texte lentement, avec des silences.",
+        "Respirer ensemble : on inspire en gonflant le ventre comme un ballon, on souffle tout doucement.",
+        "Se réveiller en douceur : on bouge les doigts, les pieds, on s'étire comme un ours."
+      ],
+      "duration": { "min": 3, "recommended": 5, "max": 7 },
+      "materials": ["Musique très douce (facultatif)"],
+      "dynamism": "calme",
+      "ages": ["3-5", "6-8", "9-12"],
+      "objectives": ["Retour au calme", "Respiration"]
+    }
+  },
+  "start": "ouverture-rituel",
+  "scenes": {
+    "ouverture-rituel": {
+      "type": "narration",
+      "chapter": "Ouverture",
+      "title": "Le rituel d'entrée",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "note", "text": "Les enfants sont assis en cercle. Si possible, baisser un peu la lumière." },
+        { "kind": "read", "text": "On se frotte les mains très fort… on souffle dedans… et on dit tous ensemble : « Anima… ginaire ! » Ouvrez grand vos oreilles : l'aventure commence." }
+      ],
+      "next": "ouverture-bubulix"
+    },
+    "ouverture-bubulix": {
+      "type": "dialogue",
+      "chapter": "Ouverture",
+      "title": "Un message de Bubulix",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Ce soir, Bubulix est tout excité. Son vaisseau a capté un message venu de très loin, du Grand Nord, là où il y a des montagnes pleines de neige et des étoiles partout." },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! On dit que là-bas, la nuit, le ciel danse avec des lumières de toutes les couleurs. Ça s'appelle des aurores boréales ! Je veux les voir. Vous venez avec moi ?" },
+        { "kind": "note", "text": "Laisser les enfants répondre." }
+      ],
+      "next": "ouverture-vaisseau"
+    },
+    "ouverture-vaisseau": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "Le voyage en vaisseau",
+      "minutes": 0,
+      "activity": "voyage-vaisseau",
+      "blocks": [
+        { "kind": "read", "text": "Tout le monde dans le vaisseau de Bubulix ! Asseyez-vous et attachez bien votre ceinture." }
+      ],
+      "after": [
+        { "kind": "read", "text": "Le vaisseau se pose tout doucement dans la neige. Chut… Il fait nuit. Il fait froid. Le ciel est plein d'étoiles… mais il n'y a aucune lumière qui danse." }
+      ],
+      "next": "village-dispute"
+    },
+    "village-dispute": {
+      "type": "decision",
+      "chapter": "Le village sans lumière",
+      "title": "La dispute",
+      "minutes": 3,
+      "blocks": [
+        { "kind": "read", "text": "Au pied de la montagne, il y a un petit village avec des maisons en bois. Mais au milieu du village, les habitants se disputent très fort." },
+        { "kind": "dialogue", "speaker": "Olga, la boulangère", "text": "C'est toi, Sven, qui as fait disparaître les aurores ! Tu pars toujours pêcher la nuit !" },
+        { "kind": "dialogue", "speaker": "Sven, le pêcheur", "text": "Ce n'est pas moi ! C'est sûrement toi, avec la fumée de ton four !" },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup… Sur Terre, quand quelque chose disparaît, on crie sur quelqu'un ? Qu'est-ce qu'on fait, nous ?" }
+      ],
+      "choices": [
+        { "id": "accuser", "label": "C'est Sven, c'est sûr !", "hint": "On croit Olga tout de suite", "to": "village-accuse", "effects": [{ "set": "accuse-sven", "value": true }] },
+        { "id": "ecouter", "label": "On écoute tout le monde d'abord", "hint": "On ouvre grand nos oreilles", "to": "village-ecouter" }
+      ]
+    },
+    "village-accuse": {
+      "type": "activite",
+      "chapter": "Le village sans lumière",
+      "title": "Sven est triste",
+      "minutes": 2,
+      "activity": "excuses-a-sven",
+      "alternatives": ["bruits-du-village"],
+      "blocks": [
+        { "kind": "read", "text": "Tout le monde montre Sven du doigt. Sven baisse la tête. Une grosse larme coule sur sa barbe." },
+        { "kind": "dialogue", "speaker": "Sven", "text": "Vous ne m'avez même pas écouté… Cette nuit, j'étais au port. Mais j'ai vu quelque chose : des grosses traces de pas qui montaient vers la montagne." },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup… Alors on s'est trompés. Comment on fait, sur Terre, quand on a fait de la peine à quelqu'un ?" }
+      ],
+      "after": [
+        { "kind": "read", "text": "Sven sourit. « Merci. Tout le monde peut se tromper. Le plus important, c'est de réparer. »" },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! J'ai appris un truc : avant d'accuser, on écoute." }
+      ],
+      "next": "village-depart"
+    },
+    "village-ecouter": {
+      "type": "activite",
+      "chapter": "Le village sans lumière",
+      "title": "Les bruits du village",
+      "minutes": 2,
+      "activity": "bruits-du-village",
+      "blocks": [
+        { "kind": "read", "text": "Bubulix lève ses antennes. « Chuuut ! Pour bien écouter, il faut faire silence. Écoutons d'abord les bruits du village. »" }
+      ],
+      "after": [
+        { "kind": "read", "text": "Maintenant que tout le monde est calme, chacun peut parler à son tour." },
+        { "kind": "dialogue", "speaker": "Sven", "text": "Cette nuit, j'étais au port. Mais j'ai vu de grosses traces de pas qui montaient vers la montagne." },
+        { "kind": "dialogue", "speaker": "Olga", "text": "Oh… Pardon, Sven. Je t'ai accusé trop vite." },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! Quand on écoute tout le monde, on découvre la vérité !" }
+      ],
+      "next": "village-depart"
+    },
+    "village-depart": {
+      "type": "recompense",
+      "chapter": "Le village sans lumière",
+      "title": "La lanterne d'Olga",
+      "minutes": 1,
+      "effects": [{ "give": "lanterne" }],
+      "blocks": [
+        { "kind": "dialogue", "speaker": "Olga", "text": "Vous allez suivre les traces dans la montagne ? Prenez ma lanterne. La nuit est très noire, là-haut." },
+        { "kind": "note", "text": "Faire semblant de recevoir une lanterne invisible. Un enfant la porte." }
+      ],
+      "next": "nuit-choix"
+    },
+    "nuit-choix": {
+      "type": "decision",
+      "chapter": "La nuit glacée",
+      "title": "Comment ne perdre personne ?",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Le chemin monte dans la forêt de sapins. Il fait si noir qu'on voit à peine ses mains. Il faut avancer sans perdre personne. Comment fait-on ?" }
+      ],
+      "choices": [
+        { "id": "train", "label": "On se tient tous en petit train", "hint": "Une main sur l'épaule du copain", "to": "nuit-train" },
+        { "id": "etoile", "label": "On suit l'étoile du Nord", "hint": "Quand elle s'éteint, on se fige", "to": "nuit-etoile" }
+      ]
+    },
+    "nuit-train": {
+      "type": "activite",
+      "chapter": "La nuit glacée",
+      "title": "Le petit train dans la nuit",
+      "minutes": 0,
+      "activity": "petit-train-nuit",
+      "alternatives": ["suivre-etoile"],
+      "blocks": [{ "kind": "read", "text": "Mettez-vous en file. Une main sur l'épaule de celui de devant. Celui qui porte la lanterne passe devant. On y va, tout doucement." }],
+      "next": "nuit-hulotte"
+    },
+    "nuit-etoile": {
+      "type": "activite",
+      "chapter": "La nuit glacée",
+      "title": "Suivre l'étoile du Nord",
+      "minutes": 0,
+      "activity": "suivre-etoile",
+      "alternatives": ["petit-train-nuit"],
+      "blocks": [{ "kind": "read", "text": "Regardez là-haut : c'est l'étoile du Nord, la plus brillante du ciel. Elle montre toujours le chemin. Quand elle brille, on avance. Quand elle s'éteint, on se fige !" }],
+      "next": "nuit-hulotte"
+    },
+    "nuit-hulotte": {
+      "type": "decision",
+      "chapter": "La nuit glacée",
+      "title": "La chouette coincée",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Soudain, un petit bruit : « Hou… hou… » Une chouette toute blanche est coincée dans un vieux filet, jeté au milieu du chemin." },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! Les traces continuent par là… On s'arrête ou on continue ?" }
+      ],
+      "choices": [
+        { "id": "aider", "label": "On libère la chouette", "hint": "Tout doucement, nœud par nœud", "to": "nuit-liberer" },
+        { "id": "continuer", "label": "On suit les traces", "hint": "On promet de revenir l'aider", "to": "montagne-arrivee" }
+      ]
+    },
+    "nuit-liberer": {
+      "type": "activite",
+      "chapter": "La nuit glacée",
+      "title": "Libérer Hulotte",
+      "minutes": 0,
+      "activity": "liberer-hulotte",
+      "blocks": [{ "kind": "read", "text": "Approchez-vous doucement pour ne pas lui faire peur. Le filet a plein de petits nœuds. Chacun va en défaire un." }],
+      "after": [{ "kind": "dialogue", "speaker": "Hulotte la chouette", "text": "Hou-hou, merci ! Je m'appelle Hulotte. Je connais tous les secrets de la montagne. Je viens avec vous !" }],
+      "effects": [{ "give": "hulotte" }],
+      "next": "montagne-arrivee"
+    },
+    "montagne-arrivee": {
+      "type": "evenement",
+      "chapter": "La montagne aux déchets",
+      "title": "Une montagne toute sale",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "En haut de la forêt, la montagne apparaît sous les étoiles. Mais… beurk ! Partout dans la neige, il y a des déchets : des papiers, des bouteilles, des vieilles chaussettes, des filets." },
+        { "kind": "dialogue", "speaker": "Hulotte", "text": "Ce sont les déchets du village. Les gens les jettent ici depuis des années. Moi, je me suis coincée dedans.", "when": { "has": "hulotte" } },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! Mais cette montagne, elle est à tout le monde… Si on la laisse sale, personne ne peut en profiter !" }
+      ],
+      "next": "montagne-nettoyage"
+    },
+    "montagne-nettoyage": {
+      "type": "activite",
+      "chapter": "La montagne aux déchets",
+      "title": "Le grand nettoyage",
+      "minutes": 1,
+      "activity": "grand-nettoyage",
+      "blocks": [
+        { "kind": "read", "text": "On ne peut pas laisser la montagne comme ça. Les déchets, ce n'est pas nous qui les avons jetés… mais on peut quand même réparer, tous ensemble." },
+        { "kind": "note", "text": "Distribuer une demi-feuille par enfant pour fabriquer les déchets." }
+      ],
+      "after": [{ "kind": "read", "text": "La montagne brille de nouveau sous les étoiles. Et là, juste devant vous, les grosses traces de pas entrent dans une grotte…" }],
+      "next": "refuge"
+    },
+    "refuge": {
+      "type": "pause",
+      "chapter": "Le refuge",
+      "title": "Une soupe bien chaude",
+      "minutes": 8,
+      "materials": ["Le goûter"],
+      "blocks": [
+        { "kind": "read", "text": "Avant d'entrer dans la grotte, on s'arrête dans un petit refuge en bois, pour se réchauffer." },
+        { "kind": "note", "text": "Moment du goûter. On fait semblant de souffler sur une soupe trop chaude." },
+        { "kind": "dialogue", "speaker": "Hulotte", "text": "Je vais vous dire un secret. Dans la grotte vit Grimolf, un petit troll. Il est grognon, mais il n'est pas méchant. Il a essayé de parler aux gens du village… mais personne ne l'a jamais écouté.", "when": { "has": "hulotte" } },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup… J'ai un peu peur. Mais avec vous, je suis courageux !" }
+      ],
+      "next": "grotte-grimolf"
+    },
+    "grotte-grimolf": {
+      "type": "decision",
+      "chapter": "La grotte de Grimolf",
+      "title": "Grimolf",
+      "minutes": 3,
+      "blocks": [
+        { "kind": "read", "text": "Au fond de la grotte, il y a une lumière de toutes les couleurs : ce sont les aurores, enfermées dans un grand sac ! Et devant, assis sur un rocher, un petit troll aux gros sourcils grogne." },
+        { "kind": "dialogue", "speaker": "Grimolf", "text": "Grrr ! Qui êtes-vous ? Ce sont MES lumières maintenant ! Allez-vous-en !" },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup… Il a l'air très fâché. Qu'est-ce qu'on fait ?" }
+      ],
+      "choices": [
+        { "id": "demander", "label": "On lui demande pourquoi", "hint": "Gentiment, en écoutant sa réponse", "to": "grotte-pourquoi" },
+        { "id": "montrer", "label": "On lui dit qu'on a nettoyé sa montagne", "hint": "Pour lui montrer qu'on est des amis", "to": "grotte-montagne" }
+      ]
+    },
+    "grotte-pourquoi": {
+      "type": "dialogue",
+      "chapter": "La grotte de Grimolf",
+      "title": "Pourquoi, Grimolf ?",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Les enfants s'approchent doucement et demandent : « Grimolf, pourquoi as-tu pris les aurores ? »" },
+        { "kind": "dialogue", "speaker": "Grimolf", "text": "Personne ne m'a jamais posé cette question… Grrr… Les gens du village jettent leurs déchets sur ma montagne. Je suis allé leur dire, mais personne ne m'a écouté. Alors j'ai pris leurs lumières. Comme ça, ils sont tristes, comme moi." }
+      ],
+      "next": "grotte-emotions"
+    },
+    "grotte-montagne": {
+      "type": "dialogue",
+      "chapter": "La grotte de Grimolf",
+      "title": "La montagne propre",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Les enfants expliquent : « Grimolf, on a nettoyé ta montagne. Elle est toute propre ! »" },
+        { "kind": "dialogue", "speaker": "Grimolf", "text": "Quoi ? C'est… c'est vrai ? Grrr… Depuis des années, le village jette ses déchets chez moi. J'ai essayé de leur dire, mais personne ne m'écoutait. Alors j'ai pris leurs lumières, pour qu'ils soient tristes comme moi." }
+      ],
+      "next": "grotte-emotions"
+    },
+    "grotte-emotions": {
+      "type": "activite",
+      "chapter": "La grotte de Grimolf",
+      "title": "Les émotions de Grimolf",
+      "minutes": 1,
+      "activity": "emotions-grimolf",
+      "blocks": [
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! Je connais ça ! L'an dernier, j'ai appris les émotions. Grimolf a de la colère, de la tristesse… Montrons-lui qu'on comprend ce qu'il ressent." },
+        { "kind": "dialogue", "speaker": "Hulotte", "text": "Hou-hou… Grimolf, ce sont mes amis. Tu peux leur faire confiance.", "when": { "has": "hulotte" } }
+      ],
+      "after": [
+        { "kind": "dialogue", "speaker": "Grimolf", "text": "Personne n'avait jamais compris ce que je ressentais… Merci. J'ai eu tort de prendre les lumières. Mais si je les rends, est-ce que le village va m'écouter, cette fois ?" },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! On va faire un grand conseil du village. Et tu viens avec nous !" }
+      ],
+      "next": "conseil"
+    },
+    "conseil": {
+      "type": "activite",
+      "chapter": "Le grand conseil",
+      "title": "Le conseil du village",
+      "minutes": 2,
+      "activity": "conseil-du-village",
+      "effects": [{ "give": "baton-parole" }],
+      "blocks": [
+        { "kind": "read", "text": "Tout le monde redescend au village : les enfants, Bubulix, Grimolf, qui porte le grand sac de lumières. Les villageois se rassemblent sur la place." },
+        { "kind": "dialogue", "speaker": "Sven", "text": "Ouvrons le grand conseil du village ! Ici, chacun a le droit de donner son idée.", "when": { "not": { "flag": "accuse-sven" } } },
+        { "kind": "dialogue", "speaker": "Sven", "text": "Ouvrons le grand conseil du village ! Et cette fois, on écoute tout le monde avant de décider.", "when": { "flag": "accuse-sven" } },
+        { "kind": "dialogue", "speaker": "Grimolf", "text": "Je… je m'excuse d'avoir pris les lumières. Je voudrais qu'on trouve une règle pour bien vivre ensemble." }
+      ],
+      "next": "vote"
+    },
+    "vote": {
+      "type": "decision",
+      "chapter": "Le grand conseil",
+      "title": "Le vote",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Après toutes ces idées, le conseil doit choisir une règle pour le village. Chacun vote en levant la main. Quelle règle choisissez-vous ?" },
+        { "kind": "note", "text": "Ici, toujours un vote à main levée : c'est le sens du conseil. Compter les mains à voix haute." }
+      ],
+      "choices": [
+        { "id": "proprete", "label": "Personne ne jette de déchets sur la montagne", "hint": "On prend soin de ce qui est à tout le monde", "to": "aurores", "effects": [{ "set": "regle-proprete", "value": true }] },
+        { "id": "parole", "label": "Tout le monde peut parler au conseil, même Grimolf", "hint": "Chacun a le droit d'être écouté", "to": "aurores", "effects": [{ "set": "regle-parole", "value": true }] },
+        { "id": "fete", "label": "Chaque année, une fête des lumières tous ensemble", "hint": "Le village et Grimolf font la fête ensemble", "to": "aurores", "effects": [{ "set": "regle-fete", "value": true }] }
+      ]
+    },
+    "aurores": {
+      "type": "activite",
+      "chapter": "Le retour des aurores",
+      "title": "La danse des aurores",
+      "minutes": 1,
+      "activity": "danse-aurores",
+      "blocks": [
+        { "kind": "read", "text": "La règle est votée ! Tout le village applaudit. Grimolf ouvre le grand sac… et les lumières s'envolent dans le ciel : vertes, violettes, roses, bleues !" },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup bloup bloup ! C'est encore plus beau que dans mes rêves ! Venez, on danse avec les lumières !" }
+      ],
+      "next": "sous-les-aurores"
+    },
+    "sous-les-aurores": {
+      "type": "activite",
+      "chapter": "Le retour des aurores",
+      "title": "Sous les aurores",
+      "minutes": 0,
+      "activity": "nuit-sous-aurores",
+      "blocks": [
+        { "kind": "read", "text": "Après la danse, tout le monde s'allonge dans la neige toute douce pour regarder le ciel." },
+        { "kind": "read", "text": "Au-dessus de vous, les aurores ondulent tout doucement… vertes… violettes… Les étoiles clignent des yeux. Hulotte vole en silence. Respirez lentement, comme le vent du Nord… Vous êtes bien. Vous êtes fiers. Vous avez aidé tout un village." }
+      ],
+      "branches": [
+        { "when": { "flag": "regle-proprete" }, "to": "fin-montagne" },
+        { "when": { "flag": "regle-parole" }, "to": "fin-conseil" }
+      ],
+      "next": "fin-fete"
+    },
+    "fin-montagne": {
+      "type": "conclusion",
+      "chapter": "Le retour des aurores",
+      "title": "La montagne qui brille",
+      "ending": "La montagne qui brille",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Depuis ce jour, plus personne ne jette de déchets sur la montagne. Elle brille si fort sous les aurores que Grimolf dit que c'est la plus belle montagne du monde." },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! J'ai appris que ce qui est à tout le monde, il faut en prendre soin tous ensemble." },
+        { "kind": "read", "text": "Il est temps de rentrer. On se frotte les mains… on souffle dedans… et on dit tout doucement : « Anima… ginaire. » L'aventure est terminée." }
+      ]
+    },
+    "fin-conseil": {
+      "type": "conclusion",
+      "chapter": "Le retour des aurores",
+      "title": "La voix de Grimolf",
+      "ending": "La voix de Grimolf",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Depuis ce jour, Grimolf vient à chaque conseil du village. Quand il tient le bâton de parole, tout le monde l'écoute. Et ses idées sont souvent très bonnes !" },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! J'ai appris que chacun a le droit d'être écouté, même quand il est différent." },
+        { "kind": "read", "text": "Il est temps de rentrer. On se frotte les mains… on souffle dedans… et on dit tout doucement : « Anima… ginaire. » L'aventure est terminée." }
+      ]
+    },
+    "fin-fete": {
+      "type": "conclusion",
+      "chapter": "Le retour des aurores",
+      "title": "La fête des lumières",
+      "ending": "La fête des lumières",
+      "minutes": 2,
+      "blocks": [
+        { "kind": "read", "text": "Depuis ce jour, chaque année, le village et Grimolf font ensemble la grande fête des lumières. Olga fait des gâteaux, Sven raconte des histoires, et Grimolf danse… très mal, mais avec un grand sourire." },
+        { "kind": "dialogue", "speaker": "Bubulix", "text": "Bloup ! J'ai appris que pour bien vivre ensemble, il faut aussi partager des moments heureux." },
+        { "kind": "read", "text": "Il est temps de rentrer. On se frotte les mains… on souffle dedans… et on dit tout doucement : « Anima… ginaire. » L'aventure est terminée." }
+      ]
+    }
+  }
+}

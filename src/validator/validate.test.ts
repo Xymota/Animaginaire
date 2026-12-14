@@ -70,3 +70,14 @@ describe('validateur', () => {
     expect(codes(e)).toContain('dead-end')
   })
 })
+
+describe('catalogue', () => {
+  const files = import.meta.glob('../content/adventures/*.json', { eager: true, import: 'default' })
+  for (const [file, d] of Object.entries(files)) {
+    it(`${file} : valide, sans alerte, et clé en main`, () => {
+      const r = validate(d)
+      expect(r.issues).toEqual([])
+      expect(r.adventure?.prepMinutes).toBe(0)
+    })
+  }
+})

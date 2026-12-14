@@ -12,6 +12,7 @@
 | 2026-12-14 | Tout dans l'application pour le 16 décembre | Choix du propriétaire (risque assumé, plan B : impression) |
 | 2026-12-14 | Aventures clé en main : zéro préparation, feuilles et crayons seulement | Retour de Xymota : pouvoir lancer une aventure n'importe où |
 | 2026-12-14 | Bubulix apprend la Terre ; thème de l'année : citoyenneté | Projet pédagogique de la structure |
+| 2026-12-14 | Priorité aux 3-5 ans, puis 6-7 ans ; 8-10 ans plus tard et seulement si l'histoire est forte | Public idéal selon Xymota |
 | 2026-12-14 | Routage par ancre, chemins relatifs | Compatible Pages sans configuration |
 | 2026-12-14 | Conditions déclaratives sans langage de script | Simplicité, validation possible, éditeur accessible |
 | 2026-12-14 | Retour arrière par instantanés complets de l'état | Inventaire et décisions restaurés exactement |

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-12-14
+- Nouvelle aventure « Bubulix et les aurores perdues » (3-5 ans, 1h30, citoyenneté, 3 fins selon le vote du conseil).
+- Tests : toutes les aventures du catalogue doivent être valides, sans alerte et clé en main.
+
 ## 0.1.1 — 2026-12-14
 - Aventure clé en main : les enfants dessinent la lettre de Bubulix en ouverture ; l'animateur cache les 3 feuilles
   pendant « Devenir le vent ». Plus d'enveloppes, de cerceaux, de plateau ni de grelot réel.
