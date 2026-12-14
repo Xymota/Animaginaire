@@ -12,7 +12,11 @@ l'activité. Usage personnel du propriétaire (Xymota), sur **smartphone Android
   (feuilles, vêtements, objets de la salle) ou l'imaginaire. Tout autre matériel est facultatif.
 - Peu de bricolage : imagination, corps, voix, collectif. Pas d'illustrations (les enfants dessinent s'il le faut).
 - Texte à lire (`read`, `dialogue`) visuellement distinct des consignes animateur (`note`).
-- Mascotte récurrente : **Bubulix**, extraterrestre, tic de langage « Bloup ! ».
+- Mascotte récurrente : **Bubulix**, extraterrestre, tic de langage « Bloup ! ». Il ne connaît rien à la Terre et apprend,
+  comme un enfant apprend les codes sociaux. Thème de l'an dernier : les émotions. **Thème de l'année : la citoyenneté**
+  (règles communes, respect, entraide, vivre ensemble, décider ensemble).
+- Fin réussie = des enfants heureux et fiers d'eux. Méchants pour enfants : quelqu'un qui a fait quelque chose de mal,
+  rédemption possible.
 - Décisions importantes (produit, identité, philosophie) : à valider avec Xymota. Détails techniques : autonomie.
 
 ## Règles techniques
