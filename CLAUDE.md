@@ -10,6 +10,7 @@ l'activité. Usage personnel du propriétaire (Xymota), sur **smartphone Android
 - **Clé en main, zéro préparation** : l'animateur arrive n'importe où avec des feuilles et des crayons et lance
   l'aventure. Pas d'enveloppes, d'accessoires ni de matériel spécifique ; on utilise ce qu'on trouve sur place
   (feuilles, vêtements, objets de la salle) ou l'imaginaire. Tout autre matériel est facultatif.
+  Une **pochette PDF à imprimer** (cartes, affiches, accessoires) peut enrichir une aventure, sans jamais être obligatoire.
 - Peu de bricolage : imagination, corps, voix, collectif. Pas d'illustrations (les enfants dessinent s'il le faut).
 - Texte à lire (`read`, `dialogue`) visuellement distinct des consignes animateur (`note`).
 - Mascotte récurrente : **Bubulix**, extraterrestre, tic de langage « Bloup ! ». Il ne connaît rien à la Terre et apprend,

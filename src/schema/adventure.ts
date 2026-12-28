@@ -128,6 +128,8 @@ export const scene = z.strictObject({
   materials: z.array(z.string()).default([]),
   effects: z.array(effect).default([]),
   choices: z.array(choice).default([]),
+  /** Titre affiché au-dessus des choix (défaut : « Que décident les enfants ? »). */
+  choicesLabel: z.string().min(1).optional(),
   /** Suite conditionnelle : la première branche vraie l'emporte, sinon `next`. */
   branches: z.array(z.strictObject({ when: condition, to: id })).default([]),
   next: id.optional(),
@@ -186,6 +188,10 @@ export const adventure = z
     prepMinutes: z.number().min(0).default(0),
     objectives: z.array(z.string()).default([]),
     materials: z.array(z.string()).default([]),
+    /** Fichiers facultatifs à imprimer, rangés dans `public/` (chemin relatif au site). */
+    printables: z
+      .array(z.strictObject({ label: z.string().min(1), file: z.string().regex(/^[a-z0-9][a-z0-9/-]*\.pdf$/, 'chemin relatif vers un PDF') }))
+      .default([]),
     /** Couleur d'accent de la carte (pas d'illustration). */
     color: z.string().optional(),
     icon: z.string().optional(),

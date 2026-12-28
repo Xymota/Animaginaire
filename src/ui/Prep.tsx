@@ -114,6 +114,20 @@ export function Prep({ adv }: { adv: Adventure }) {
           ))}
         </ul>
       </section>
+      {adv.printables.length > 0 && (
+        <section className="prep-section">
+          <h3>À imprimer (facultatif)</h3>
+          <ul>
+            {adv.printables.map((f) => (
+              <li key={f.file}>
+                <a href={`./${f.file}`} download>
+                  {f.label} (PDF)
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <PrepList title="Aménagement de l'espace" items={p.setup} reveal={reveal} />
       <PrepList title="Sécurité" items={p.safety} reveal={reveal} />
       <PrepList title="Conseils selon l'âge" items={p.ageTips} reveal={reveal} />
@@ -138,7 +152,10 @@ export function Prep({ adv }: { adv: Adventure }) {
           {activities.map((a, i) => (
             <li key={i}>
               <span className="badge">{KIND_LABEL[a.kind] ?? a.kind}</span> {a.name}{' '}
-              <span className="mins">{a.duration.recommended} min</span>
+              <span className="mins">
+                {adv.ages.length > 1 && `${a.ages.join(', ')} ans · `}
+                {a.duration.recommended} min
+              </span>
             </li>
           ))}
         </ul>

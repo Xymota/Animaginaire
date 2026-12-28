@@ -27,7 +27,11 @@ export default defineConfig({
           { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'] },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
+        // Les pochettes à imprimer s'ouvrent comme des fichiers, pas comme une page du site.
+        navigateFallbackDenylist: [/\.pdf$/],
+      },
     }),
   ],
   test: { include: ['src/**/*.test.ts'] },

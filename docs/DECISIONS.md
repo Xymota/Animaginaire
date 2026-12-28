@@ -16,3 +16,5 @@
 | 2026-12-14 | Routage par ancre, chemins relatifs | Compatible Pages sans configuration |
 | 2026-12-14 | Conditions déclaratives sans langage de script | Simplicité, validation possible, éditeur accessible |
 | 2026-12-14 | Retour arrière par instantanés complets de l'état | Inventaire et décisions restaurés exactement |
+| 2026-12-28 | Même histoire, trois parcours (3-5, 6-7, 8-10 ans) choisis au lancement | Xymota ne connaît pas son groupe à l'avance ; chaque âge doit se sentir impliqué |
+| 2026-12-28 | Pochettes à imprimer en complément, jamais obligatoires | Xymota a maintenant le temps de préparer ; l'aventure reste jouable avec des feuilles et des crayons |
