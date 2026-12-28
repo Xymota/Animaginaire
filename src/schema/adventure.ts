@@ -188,6 +188,10 @@ export const adventure = z
     prepMinutes: z.number().min(0).default(0),
     objectives: z.array(z.string()).default([]),
     materials: z.array(z.string()).default([]),
+    /** Fichiers facultatifs à imprimer, rangés dans `public/` (chemin relatif au site). */
+    printables: z
+      .array(z.strictObject({ label: z.string().min(1), file: z.string().regex(/^[a-z0-9][a-z0-9/-]*\.pdf$/, 'chemin relatif vers un PDF') }))
+      .default([]),
     /** Couleur d'accent de la carte (pas d'illustration). */
     color: z.string().optional(),
     icon: z.string().optional(),

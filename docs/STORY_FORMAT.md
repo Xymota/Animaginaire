@@ -16,6 +16,7 @@ Une aventure = un fichier JSON dans `src/content/adventures/<id>.json`. Le sché
 | `location` | `interieur`, `exterieur`, `les-deux` |
 | `prepMinutes` | Temps de préparation avant séance ; `0` = clé en main (attendu par défaut) |
 | `objectives`, `materials` | Listes de textes |
+| `printables` | Pochettes PDF facultatives : `[{ "label", "file" }]`, fichiers dans `public/pochettes/` |
 | `color`, `icon` | Couleur d'accent et emoji de la carte |
 | `preparation` | Fiche de préparation (voir plus bas) |
 | `flags`, `counters` | Variables : `{ "id": { "label": "…", "initial": false } }` |

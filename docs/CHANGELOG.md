@@ -3,6 +3,8 @@
 ## 0.1.3 — 2026-12-28
 - Nouvelle aventure « Le carnaval des Bloups » (respect des différences, 1h30) avec trois parcours au choix au
   lancement : 3-5, 6-7 et 8-10 ans.
+- Une pochette PDF à imprimer par âge, téléchargeable depuis la fiche (champ `printables`), fabriquée par
+  `scripts/pochettes/carnaval-des-bloups.cjs`.
 - Champ de scène `choicesLabel` ; âge affiché sur les activités quand une aventure vise plusieurs tranches.
 
 ## 0.1.2 — 2026-12-14

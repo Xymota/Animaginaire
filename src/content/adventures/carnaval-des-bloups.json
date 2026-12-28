@@ -34,12 +34,14 @@
   ],
   "materials": [
     "Quelques feuilles et des crayons",
-    "Facultatif : de la musique sur le téléphone"
+    "Facultatif : de la musique sur le téléphone",
+    "Facultatif : la pochette imprimée de l'âge choisi"
   ],
   "preparation": {
     "context": "Deuxième rendez-vous de « Bubulix : mission citoyen », jouable aussi seul. La Grande Roue de la planète Bloup est cassée, et chaque aventure en rallume un morceau. Ici, Bubulix apprend à respecter les différences. L'âge se choisit sur le premier écran : l'histoire est commune, mais les enfants sont les amis de Bubulix (3-5 ans), des agents secrets (6-7 ans) ou une équipe de crise (8-10 ans).",
     "setup": [
-      "Aucune préparation : quelques feuilles et des crayons suffisent.",
+      "Aucune préparation obligatoire : quelques feuilles et des crayons suffisent.",
+      "Facultatif : une pochette à imprimer par âge (cartes, affiches, accessoires). Les consignes « Avec la pochette » disent quand sortir chaque feuille.",
       "Dégager un espace au centre pour bouger.",
       "Si vous avez déjà des morceaux de la Grande Roue, les poser au sol au début et lire le message du groupe précédent."
     ],
@@ -1488,6 +1490,10 @@
       "blocks": [
         {
           "kind": "note",
+          "text": "Avec la pochette : poser les six cartes émotions au milieu. Un enfant peut montrer une carte au lieu de mimer."
+        },
+        {
+          "kind": "note",
           "text": "Les enfants sont assis en cercle."
         },
         {
@@ -1560,6 +1566,10 @@
       "minutes": 1,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : accrocher l'affiche « Ici, tout le monde marche pareil »."
+        },
+        {
           "kind": "read",
           "text": "Dans la rue, les Bloups marchent. Un pas, un pas. Tête droite. Bras collés. Personne ne sourit. Ils marchent tous exactement pareil."
         },
@@ -1629,6 +1639,10 @@
       "minutes": 1,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : fixer les flaques au sol avec du ruban adhésif sur tous les bords."
+        },
+        {
           "kind": "read",
           "text": "Boing est de l'autre côté d'une rivière de flaques. Pour le rejoindre, il faut faire comme lui."
         }
@@ -1695,6 +1709,10 @@
       "minutes": 2,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : garder les cartes marches dans la main. En proposer deux à l'enfant qui n'a pas d'idée."
+        },
+        {
           "kind": "dialogue",
           "speaker": "Boing",
           "text": "Et vous, les enfants ? Vous avez une marche à vous ?",
@@ -1731,6 +1749,10 @@
       "title": "Stop !",
       "minutes": 3,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : mettre la cravate de Monsieur Pareil."
+        },
         {
           "kind": "read",
           "text": "Tout à coup, un grand Bloup tout gris se met au milieu de la route. Il a un sifflet, une cravate grise et des sourcils très froncés."
@@ -1885,6 +1907,10 @@
       "minutes": 1,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : retourner l'affiche et laisser les enfants y dessiner. Distribuer les badges."
+        },
+        {
           "kind": "read",
           "text": "Monsieur Pareil enlève sa cravate grise et la met sur sa tête. Il prend son sifflet, et cette fois, il ne siffle pas « stop »."
         },
@@ -1929,6 +1955,10 @@
       "title": "Un morceau se rallume",
       "minutes": 1,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : utiliser la feuille du morceau de roue."
+        },
         {
           "kind": "read",
           "text": "Dans le ciel, quelque chose brille. C'est un morceau de la Grande Roue ! Il est encore tout blanc. Il attend que vous lui donniez ses couleurs."
@@ -2031,6 +2061,10 @@
       "blocks": [
         {
           "kind": "note",
+          "text": "Avec la pochette : chacun remplit sa carte d'agent."
+        },
+        {
+          "kind": "note",
           "text": "Parler bas, comme si quelqu'un écoutait. Regarder derrière soi de temps en temps."
         },
         {
@@ -2056,6 +2090,10 @@
       "title": "La mission",
       "minutes": 2,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : sortir l'ordre de mission de son enveloppe et le faire ouvrir par un agent."
+        },
         {
           "kind": "dialogue",
           "speaker": "Bubulix",
@@ -2084,6 +2122,10 @@
       "title": "L'infiltration",
       "minutes": 1,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : tenir l'affiche du radar devant soi, et la tourner vers le groupe à « POUET ! »."
+        },
         {
           "kind": "read",
           "text": "Le vaisseau se pose derrière une poubelle grise. Au bout de la rue, le radar tourne lentement la tête. Quand il regarde, il ne faut plus bouger un cil."
@@ -2135,6 +2177,10 @@
       "minutes": 2,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : chaque équipe tire ses messages parmi les cartes."
+        },
+        {
           "kind": "read",
           "text": "Derrière un mur, vous trouvez trois Bloups cachés. Ils ont été écartés parce qu'ils ne parlent pas comme les autres. L'un parle avec les mains, un autre avec le dos, le dernier avec des bruits de casserole."
         },
@@ -2159,6 +2205,10 @@
       "title": "Le mot de passe",
       "minutes": 1,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : les trois bandes codées sont cachées dans la salle depuis le début. Trois équipes les cherchent, puis les décodent avec l'alphabet bloup. Compter 3 à 5 minutes de plus."
+        },
         {
           "kind": "note",
           "text": "Écrire en grand les trois syllabes sur trois feuilles : ZAR, RE, BI. Les poser dans le désordre."
@@ -2231,6 +2281,10 @@
       "minutes": 0,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : tirer les cartes créatures."
+        },
+        {
           "kind": "read",
           "text": "Le radar vise une personne à la fois. Et si vous n'étiez plus une personne, mais une créature à dix pieds ?"
         }
@@ -2264,6 +2318,10 @@
       "title": "L'interrogatoire",
       "minutes": 2,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : mettre la cravate de Monsieur Pareil."
+        },
         {
           "kind": "read",
           "text": "Vous criez le mot de passe : « BIZARRE ! » Le radar fait pouet, puis prout, puis plus rien. Une petite porte s'ouvre à l'arrière, et quelqu'un en sort, furieux, avec une cravate grise."
@@ -2399,6 +2457,10 @@
       "minutes": 1,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : distribuer les badges."
+        },
+        {
           "kind": "dialogue",
           "speaker": "Monsieur Pareil",
           "text": "Agents, j'annule le règlement ! Enfin, j'en garde une règle : ici, on rit ensemble, jamais de quelqu'un. Et maintenant… hip-bloup… CARNAVAL !"
@@ -2444,6 +2506,10 @@
       "title": "La preuve de la mission",
       "minutes": 1,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : utiliser la feuille du morceau de roue et écrire le message en alphabet bloup."
+        },
         {
           "kind": "read",
           "text": "Sur le tableau de bord, une lumière clignote. C'est un morceau de la Grande Roue de Bloup ! Il est vide : il attend votre rapport de mission."
@@ -2554,6 +2620,10 @@
       "blocks": [
         {
           "kind": "note",
+          "text": "Avec la pochette : distribuer les quatre cartes rôles."
+        },
+        {
+          "kind": "note",
           "text": "Ton sérieux, presque comme un film. Ne pas en faire trop : à cet âge, c'est le sérieux qui accroche. Bubulix, lui, reste drôle malgré lui."
         },
         {
@@ -2582,6 +2652,10 @@
       "title": "Le témoin",
       "minutes": 1,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : donner une déposition par équipe, à annoter."
+        },
         {
           "kind": "read",
           "text": "Votre seul témoin s'appelle Bubulix. Il vient de rentrer de sa planète. Le problème, c'est que son histoire ne tient pas debout."
@@ -2612,6 +2686,10 @@
       "title": "La frontière",
       "minutes": 2,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : mettre la cravate de Monsieur Pareil. Les gardiens tirent une carte critère."
+        },
         {
           "kind": "read",
           "text": "Vous arrivez sur Bloup. Une seule entrée. Devant, un homme en gris, impeccable, très poli. Il s'appelle Monsieur Pareil. Il laisse passer certaines personnes et en refuse d'autres. Il n'explique jamais pourquoi."
@@ -2665,6 +2743,10 @@
       "title": "Le marché",
       "minutes": 3,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : poser le marché écrit sur la table. Le groupe peut le signer, le modifier ou le déchirer."
+        },
         {
           "kind": "read",
           "text": "Monsieur Pareil vous fait signe d'approcher. Il parle à voix basse."
@@ -2797,6 +2879,10 @@
       "minutes": 1,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : chaque équipe tire une carte point de départ."
+        },
+        {
           "kind": "read",
           "text": "Vous êtes maintenant sur la grande place, face à Monsieur Pareil et à tous les Bloups.",
           "when": {
@@ -2888,6 +2974,10 @@
       "minutes": 1,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : accrocher les affiches « D'accord » et « Pas d'accord » sur deux murs opposés."
+        },
+        {
           "kind": "read",
           "text": "Les Bloups se tournent vers vous. Avant de décider quoi que ce soit, il faut savoir ce que vous pensez vraiment."
         }
@@ -2901,6 +2991,10 @@
       "title": "Que devient la règle ?",
       "minutes": 3,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : distribuer les bulletins de vote et les dépouiller à voix haute."
+        },
         {
           "kind": "read",
           "text": "La règle de Monsieur Pareil est affichée au milieu de la place : « Que tout le monde soit pareil. » C'est à vous de décider ce qu'elle devient."
@@ -2978,6 +3072,10 @@
       "minutes": 1,
       "blocks": [
         {
+          "kind": "note",
+          "text": "Avec la pochette : utiliser la feuille du morceau de roue."
+        },
+        {
           "kind": "read",
           "text": "Le morceau de roue est vide. Pour qu'il tienne, il faut y inscrire ce que cette mission a changé."
         },
@@ -3007,6 +3105,10 @@
       "title": "Zip.",
       "minutes": 3,
       "blocks": [
+        {
+          "kind": "note",
+          "text": "Avec la pochette : glisser discrètement le message de Z. sous la porte pendant l'étape précédente, et le laisser découvrir."
+        },
         {
           "kind": "note",
           "text": "Baisser la voix. Laisser un vrai silence avant de lire."
@@ -3111,5 +3213,19 @@
       ],
       "ending": "La porte est ouverte"
     }
-  }
+  },
+  "printables": [
+    {
+      "label": "Pochette 3-5 ans",
+      "file": "pochettes/carnaval-des-bloups-3-5-ans.pdf"
+    },
+    {
+      "label": "Pochette 6-7 ans",
+      "file": "pochettes/carnaval-des-bloups-6-7-ans.pdf"
+    },
+    {
+      "label": "Pochette 8-10 ans",
+      "file": "pochettes/carnaval-des-bloups-8-10-ans.pdf"
+    }
+  ]
 }

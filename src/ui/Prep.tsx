@@ -114,6 +114,20 @@ export function Prep({ adv }: { adv: Adventure }) {
           ))}
         </ul>
       </section>
+      {adv.printables.length > 0 && (
+        <section className="prep-section">
+          <h3>À imprimer (facultatif)</h3>
+          <ul>
+            {adv.printables.map((f) => (
+              <li key={f.file}>
+                <a href={`./${f.file}`} download>
+                  {f.label} (PDF)
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <PrepList title="Aménagement de l'espace" items={p.setup} reveal={reveal} />
       <PrepList title="Sécurité" items={p.safety} reveal={reveal} />
       <PrepList title="Conseils selon l'âge" items={p.ageTips} reveal={reveal} />
