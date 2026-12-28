@@ -36,11 +36,18 @@ Une aventure = un fichier JSON dans `src/content/adventures/<id>.json`. Le sché
 | `materials` | Matériel de l'étape |
 | `effects` | Effets à l'entrée de la scène |
 | `choices` | `{ "id", "label", "hint"?, "to", "when"?, "effects"? }` (2 à 4 en général) |
+| `choicesLabel` | Titre au-dessus des choix (défaut : « Que décident les enfants ? ») |
 | `branches` + `next` | Suite conditionnelle (`[{ "when", "to" }]`, la première vraie) sinon `next` |
 | `intentionalLoop` | Boucle voulue (évite l'alerte) |
 | `ending` | Titre de la fin (scènes `conclusion`) |
 
 `read` = à lire aux enfants · `dialogue` = réplique d'un personnage · `note` = consigne pour l'animateur.
+
+## Une aventure, plusieurs âges
+Pour adapter l'histoire et pas seulement la difficulté : la première scène est une décision de 0 minute
+(`choicesLabel` : « Quel âge ont les enfants ? ») qui mène à un parcours par âge. Préfixer les scènes et activités
+(`p-`, `m-`, `g-`), indiquer l'âge visé dans `ages` de chaque activité, et garder des durées proches entre parcours.
+L'âge s'affiche alors dans la fiche et dans les activités de remplacement. Exemple : `carnaval-des-bloups.json`.
 
 ## Conditions et effets
 Conditions : `{ "has": "objet" }`, `{ "flag": "x" }`, `{ "counter": "x", "gte": 2, "lte": 5 }`, `{ "not": … }`,

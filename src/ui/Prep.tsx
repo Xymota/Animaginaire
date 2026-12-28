@@ -138,7 +138,10 @@ export function Prep({ adv }: { adv: Adventure }) {
           {activities.map((a, i) => (
             <li key={i}>
               <span className="badge">{KIND_LABEL[a.kind] ?? a.kind}</span> {a.name}{' '}
-              <span className="mins">{a.duration.recommended} min</span>
+              <span className="mins">
+                {adv.ages.length > 1 && `${a.ages.join(', ')} ans · `}
+                {a.duration.recommended} min
+              </span>
             </li>
           ))}
         </ul>

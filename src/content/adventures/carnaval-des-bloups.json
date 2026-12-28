@@ -1,0 +1,3115 @@
+{
+  "schemaVersion": 1,
+  "id": "carnaval-des-bloups",
+  "title": "Le carnaval des Bloups",
+  "tagline": "Une planète où tout le monde doit être pareil",
+  "summary": "Bubulix veut offrir un carnaval à sa planète. Mais sur Bloup, Monsieur Pareil refuse tous ceux qui sont différents. Les enfants vont chercher ceux qu'on a laissés au bord de la route et découvrent ce que cache le gardien. Trois versions au lancement : 3-5, 6-7 ou 8-10 ans.",
+  "ages": [
+    "3-5",
+    "6-7",
+    "8-10"
+  ],
+  "durationMinutes": 90,
+  "themes": [
+    "Citoyenneté",
+    "Carnaval",
+    "Espace"
+  ],
+  "difficulty": "facile",
+  "dynamism": "modere",
+  "participants": {
+    "min": 6,
+    "max": 12
+  },
+  "location": "interieur",
+  "prepMinutes": 0,
+  "color": "#8A4FA3",
+  "icon": "🎭",
+  "objectives": [
+    "Respecter les différences",
+    "Comprendre ce que ressent une personne mise à l'écart",
+    "Rire avec quelqu'un, pas de quelqu'un",
+    "Reconnaître une règle injuste et la changer ensemble",
+    "S'exprimer par le corps, le jeu et la parole"
+  ],
+  "materials": [
+    "Quelques feuilles et des crayons",
+    "Facultatif : de la musique sur le téléphone"
+  ],
+  "preparation": {
+    "context": "Deuxième rendez-vous de « Bubulix : mission citoyen », jouable aussi seul. La Grande Roue de la planète Bloup est cassée, et chaque aventure en rallume un morceau. Ici, Bubulix apprend à respecter les différences. L'âge se choisit sur le premier écran : l'histoire est commune, mais les enfants sont les amis de Bubulix (3-5 ans), des agents secrets (6-7 ans) ou une équipe de crise (8-10 ans).",
+    "setup": [
+      "Aucune préparation : quelques feuilles et des crayons suffisent.",
+      "Dégager un espace au centre pour bouger.",
+      "Si vous avez déjà des morceaux de la Grande Roue, les poser au sol au début et lire le message du groupe précédent."
+    ],
+    "safety": [
+      "Aucun jeu à élimination : on rate, on recommence.",
+      "Le thème touche à la moquerie et à la mise à l'écart. Arrêter tout de suite une moquerie, sans désigner d'enfant en exemple.",
+      {
+        "text": "8-10 ans, « Le critère secret » : le critère est toujours un geste ou une façon de parler, jamais le physique, les vêtements, le prénom ou l'origine. Tout le monde entre à la fin de chaque manche.",
+        "spoiler": true
+      },
+      "Si un enfant évoque une vraie situation de rejet ou de harcèlement, en reparler avec lui après la séance et prévenir l'équipe."
+    ],
+    "ageTips": [
+      "3-5 ans : phrases courtes, voix très différentes, Monsieur Pareil grognon mais ridicule.",
+      "6-7 ans : chuchoter, jouer l'espion, laisser Bubulix se tromper et les enfants le corriger.",
+      "8-10 ans : garder un ton sérieux, laisser de vrais silences et ne pas donner son avis pendant les débats.",
+      "Groupe mélangé : prendre l'âge le plus représenté. Les grands jouent un personnage ou gardent le temps, et les petits forment un duo avec un grand."
+    ],
+    "groupSize": [
+      "À 6 enfants : deux équipes au lieu de trois, et un deuxième tour pour ceux qui le veulent.",
+      "À 12 enfants : pour « La marche de chacun » (3-5 ans), passer deux enfants à la fois. Pour les scènes (8-10 ans), rester à trois équipes de quatre."
+    ],
+    "missingMaterial": [
+      "Pas de feuilles : dessiner le morceau de roue avec le doigt dans l'air, et retenir une phrase à transmettre.",
+      "Pas de musique : on tape dans les mains ou sur les cuisses."
+    ],
+    "notes": [
+      "Décisions : vote à main levée, ou un enfant décideur à tour de rôle.",
+      "Si le temps manque, passer d'abord : « Se fondre dans la foule » (6-7 ans), « Un mot, pas plus » ou la troisième manche du « Critère secret » (8-10 ans), « Les confettis » (3-5 ans).",
+      {
+        "text": "Monsieur Pareil fait « hip-bloup » quand il est content. On s'est moqué de lui enfant, et il a voulu que tout le monde soit pareil pour que cela n'arrive plus à personne.",
+        "spoiler": true
+      },
+      {
+        "text": "Le « Zip ! » de la fin est Zirglou, un ami de Bubulix. Les enfants le découvriront dans une prochaine aventure : ne pas donner la réponse.",
+        "spoiler": true
+      }
+    ],
+    "outline": [
+      {
+        "step": "Ouverture",
+        "minutes": 13
+      },
+      {
+        "step": "L'arrivée sur Bloup",
+        "minutes": 14
+      },
+      {
+        "step": "Ceux du bord de la route",
+        "minutes": 12
+      },
+      {
+        "step": "Monsieur Pareil",
+        "minutes": 18
+      },
+      {
+        "step": "Le secret de Monsieur Pareil",
+        "minutes": 10,
+        "spoiler": true
+      },
+      {
+        "step": "Le grand carnaval",
+        "minutes": 13
+      },
+      {
+        "step": "Le morceau de roue",
+        "minutes": 15
+      }
+    ]
+  },
+  "flags": {
+    "pareil-parler": {
+      "label": "3-5 ans : on a expliqué à Monsieur Pareil"
+    },
+    "pareil-montrer": {
+      "label": "3-5 ans : on a joué avec Monsieur Pareil"
+    },
+    "pareil-inviter": {
+      "label": "3-5 ans : on a invité Monsieur Pareil"
+    },
+    "plan-monstres": {
+      "label": "6-7 ans : plan Monstres"
+    },
+    "secret-crie": {
+      "label": "6-7 ans : le secret a été répété"
+    },
+    "marche-accepte": {
+      "label": "8-10 ans : marché accepté"
+    },
+    "marche-refuse": {
+      "label": "8-10 ans : marché refusé"
+    },
+    "regle-supprimee": {
+      "label": "8-10 ans : règle supprimée"
+    },
+    "regle-remplacee": {
+      "label": "8-10 ans : règle remplacée"
+    },
+    "secret-z": {
+      "label": "8-10 ans : le message de Z. est gardé secret"
+    }
+  },
+  "counters": {},
+  "items": {
+    "boing": {
+      "name": "Boing",
+      "kind": "compagnon",
+      "description": "Un petit Bloup qui ne marche pas : il saute.",
+      "icon": "🐸"
+    },
+    "limou": {
+      "name": "Limou",
+      "kind": "compagnon",
+      "description": "Une petite Bloup qui glisse tout doucement.",
+      "icon": "🐌"
+    },
+    "mot-bizarre": {
+      "name": "Le mot de passe",
+      "kind": "objet",
+      "description": "BIZARRE : le mot qui détraque le radar.",
+      "icon": "🔑"
+    },
+    "morceau-roue": {
+      "name": "Un morceau de la Grande Roue",
+      "kind": "objet",
+      "description": "Il s'est rallumé parce que Bubulix a appris à respecter les différences.",
+      "icon": "🎡"
+    }
+  },
+  "activities": {
+    "p-meteo": {
+      "name": "La météo des émotions",
+      "kind": "expression",
+      "narrativeFunction": "meteo",
+      "summary": "Chacun montre avec son visage comment il se sent, et Bubulix devine de travers.",
+      "instructions": [
+        "Un enfant montre son humeur avec son visage ou son corps, sans parler.",
+        "L'animateur, en Bubulix, se trompe exprès : « Bloup ! Tu es… une pomme de terre ? »",
+        "Les enfants corrigent Bubulix et disent l'émotion.",
+        "Tout le groupe imite cette tête, puis on passe au suivant.",
+        "Un enfant qui ne veut pas montrer peut simplement faire coucou."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 5,
+        "max": 7
+      },
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Reconnaître et nommer une émotion",
+        "Oser se montrer devant le groupe"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Tout le monde montre son humeur en même temps, et Bubulix en devine trois ou quatre."
+      },
+      "materials": []
+    },
+    "p-vaisseau": {
+      "name": "Le vaisseau en gelée",
+      "kind": "motricite",
+      "narrativeFunction": "voyage",
+      "summary": "Les enfants deviennent un vaisseau tout mou qui s'envole vers Bloup.",
+      "instructions": [
+        "Debout, chacun trouve sa place dans le vaisseau. On devient tout mou, de la tête aux pieds.",
+        "Compte à rebours : 5, 4, 3, 2, 1… On tremblote de plus en plus fort et on s'étire vers le ciel.",
+        "Virage à gauche, virage à droite : tout le corps penche lentement.",
+        "« Vaisseau gelé ! » : on ne bouge plus du tout. « Vaisseau mou ! » : on retremblote. Recommencer plusieurs fois.",
+        "Atterrissage : on fond doucement jusqu'au sol. Splotch !"
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 7
+      },
+      "dynamism": "modere",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Alterner mouvement et immobilité",
+        "Entrer dans l'imaginaire"
+      ],
+      "safety": [
+        "Garder un bras de distance entre les enfants."
+      ],
+      "variants": {
+        "calmer": "Faire le voyage assis."
+      },
+      "materials": []
+    },
+    "p-marche-pareil": {
+      "name": "La marche des Bloups",
+      "kind": "motricite",
+      "narrativeFunction": "decouvrir-bloup",
+      "summary": "On copie exactement la marche de l'animateur, qui finit par se détraquer.",
+      "instructions": [
+        "Les enfants suivent l'animateur en file et copient sa marche : raide, lente, bras collés.",
+        "Changer la consigne : sur la pointe des pieds, en canard, à tout petits pas. Tout le monde copie.",
+        "Glisser une bizarrerie : un éternuement, une fesse qui gigote. Prendre un air très sérieux.",
+        "Laisser deux ou trois enfants devenir le modèle à leur tour.",
+        "Finir par la marche grise du début, de plus en plus lente, jusqu'à l'arrêt."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "modere",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Observer et imiter",
+        "Se déplacer en groupe"
+      ],
+      "safety": [
+        "On marche, on ne court pas."
+      ],
+      "variants": {},
+      "materials": []
+    },
+    "p-sauts": {
+      "name": "Les flaques de Boing",
+      "kind": "motricite",
+      "narrativeFunction": "rejoindre",
+      "summary": "On traverse les flaques en sautant, puis on aide les autres à traverser.",
+      "instructions": [
+        "Poser quelques feuilles au sol, ou montrer des flaques imaginaires : on saute par-dessus, jamais dessus.",
+        "On saute à deux pieds, puis comme une grenouille, puis comme un tout petit caillou.",
+        "Plouf ! Celui qui touche une flaque fait « splash » avec les bras, et on rit.",
+        "Pour finir, on traverse par deux, en se donnant la main."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Sauter et garder l'équilibre",
+        "Aider un copain"
+      ],
+      "safety": [
+        "Sauter par-dessus les feuilles, jamais dessus : elles glissent."
+      ],
+      "variants": {
+        "noMaterial": "Jouer avec des flaques imaginaires.",
+        "calmer": "Les flaques sont imaginaires, et on fait de très grands pas au lieu de sauter."
+      },
+      "materials": [
+        "Quelques feuilles (facultatif)"
+      ]
+    },
+    "p-glisse": {
+      "name": "La course la plus lente",
+      "kind": "motricite",
+      "narrativeFunction": "rejoindre",
+      "summary": "Une course où l'on avance le plus lentement possible, tous ensemble.",
+      "instructions": [
+        "Tout le monde se met sur une ligne.",
+        "Au signal, on avance le plus lentement possible, sans s'arrêter : comme un escargot, comme du miel, comme un nuage.",
+        "Si quelqu'un va trop vite, tout le groupe chuchote « dooouucement… ».",
+        "On arrive tous ensemble : on s'attend et on se donne la main sur la ligne d'arrivée."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Contrôler son corps",
+        "Attendre les autres"
+      ],
+      "safety": [],
+      "variants": {
+        "moreDynamic": "Alterner escargot et fusée au ralenti."
+      },
+      "materials": []
+    },
+    "p-demarches": {
+      "name": "La marche de chacun",
+      "kind": "expression",
+      "narrativeFunction": "inventer-sa-difference",
+      "summary": "Chaque enfant invente sa marche, et tout le groupe l'essaie avec lui.",
+      "instructions": [
+        "Un enfant invente une façon d'avancer : en crabe, en robot, en tournant, comme il veut.",
+        "Tout le monde dit : « Oh, la belle marche de… » avec son prénom.",
+        "Tout le groupe l'essaie avec lui sur une traversée de la salle.",
+        "On passe au suivant jusqu'à ce que chacun ait eu son tour.",
+        "Un enfant qui hésite peut la faire avec un copain, ou choisir un animal."
+      ],
+      "duration": {
+        "min": 8,
+        "recommended": 10,
+        "max": 14
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Inventer un mouvement",
+        "Accueillir l'idée de chacun",
+        "Prendre confiance"
+      ],
+      "safety": [
+        "On marche tous dans le même sens."
+      ],
+      "variants": {
+        "simple": "Proposer deux animaux au choix à l'enfant qui n'a pas d'idée."
+      },
+      "materials": []
+    },
+    "p-dire": {
+      "name": "Dire sans crier",
+      "kind": "expression",
+      "narrativeFunction": "convaincre-pareil",
+      "summary": "On montre à Monsieur Pareil ce que ressentent ceux qui restent au bord.",
+      "instructions": [
+        "L'animateur joue Monsieur Pareil : bras croisés, il ne comprend pas.",
+        "« C'est quoi, être triste ? » : les enfants lui montrent avec leur visage et leur corps.",
+        "« C'est quoi, être tout seul ? » : on se recroqueville. « Et être avec des copains ? » : on se rapproche, on se tient la main.",
+        "Chacun peut lui dire une phrase : « Quand on me laisse tout seul, je… ».",
+        "Petit à petit, Monsieur Pareil décroise les bras."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Mettre des mots sur ce qu'on ressent",
+        "Expliquer sans crier"
+      ],
+      "safety": [],
+      "variants": {},
+      "materials": []
+    },
+    "p-miroir": {
+      "name": "Le miroir de Monsieur Pareil",
+      "kind": "mime",
+      "narrativeFunction": "convaincre-pareil",
+      "summary": "Face à face, on devient le reflet l'un de l'autre.",
+      "instructions": [
+        "L'animateur joue Monsieur Pareil : « J'aime quand c'est pareil. » Les enfants imitent tous ses gestes.",
+        "Il commence sérieux, puis il se gratte le nez, puis il gigote malgré lui.",
+        "Par deux, l'un bouge lentement et l'autre est son miroir. On échange.",
+        "Pour finir, c'est Monsieur Pareil qui imite les enfants. Il se trompe, et il aime ça."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "modere",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Observer finement",
+        "Jouer à deux"
+      ],
+      "safety": [],
+      "variants": {},
+      "materials": []
+    },
+    "p-invitation": {
+      "name": "La chaîne des invités",
+      "kind": "cooperation",
+      "narrativeFunction": "convaincre-pareil",
+      "summary": "Une chaîne qui grandit chaque fois qu'on invite quelqu'un.",
+      "instructions": [
+        "Un enfant marche seul, puis tend la main à un autre : « Tu viens avec nous ? »",
+        "L'invité prend la main et invite quelqu'un à son tour.",
+        "La chaîne avance et serpente doucement jusqu'à ce que tout le monde soit dedans.",
+        "En dernier, on tend la main à Monsieur Pareil (l'animateur). Il hésite… et il dit oui."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "modere",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Inviter et accueillir",
+        "Avancer ensemble"
+      ],
+      "safety": [
+        "Marcher doucement, sans tirer sur les bras."
+      ],
+      "variants": {},
+      "materials": []
+    },
+    "p-hoquet": {
+      "name": "Hip-bloup !",
+      "kind": "musique",
+      "narrativeFunction": "decouvrir-le-secret",
+      "summary": "Un hoquet très contagieux se promène dans le cercle.",
+      "instructions": [
+        "En cercle, on chuchote « hip… hip… hip… » en pliant les genoux.",
+        "À « BLOUP ! », tout le monde fait un petit saut et secoue les pieds.",
+        "Changer la vitesse : très lent, très rapide, tout doux.",
+        "Le hoquet voyage : chacun son tour dit « Hip-bloup ! » et le passe à son voisin.",
+        "Finir par un énorme hip-bloup tous ensemble."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Écouter et réagir ensemble",
+        "Rire avec quelqu'un, pas de quelqu'un"
+      ],
+      "safety": [
+        "Petits sauts sur place."
+      ],
+      "variants": {
+        "calmer": "Faire hip-bloup assis, avec les épaules."
+      },
+      "materials": []
+    },
+    "p-grand-defile": {
+      "name": "Le grand défilé",
+      "kind": "danse",
+      "narrativeFunction": "grand-defile",
+      "summary": "Un défilé où toutes les marches inventées se suivent, en musique ou en chantant.",
+      "instructions": [
+        "On forme un long défilé qui serpente dans la salle.",
+        "L'animateur appelle une marche : « La marche de… » avec un prénom. Tout le défilé la fait.",
+        "Entre deux marches, on chante sur l'air de son choix : « Carna-bloup, carna-bloup, chacun marche comme il veut ! »",
+        "Au coup de sifflet (« Tuuut ! »), tout le monde fait une statue de carnaval.",
+        "Dernier tour : chacun fait sa propre marche, tous en même temps."
+      ],
+      "duration": {
+        "min": 7,
+        "recommended": 10,
+        "max": 14
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Danser et bouger librement",
+        "Se souvenir des idées des autres"
+      ],
+      "safety": [
+        "Tous dans le même sens, on ne double pas."
+      ],
+      "variants": {
+        "noMaterial": "Chanter, taper dans les mains ou sur les cuisses.",
+        "calmer": "Raccourcir et finir le défilé au ralenti."
+      },
+      "materials": [
+        "Musique (facultatif)"
+      ]
+    },
+    "p-confettis": {
+      "name": "Les confettis",
+      "kind": "relaxation",
+      "narrativeFunction": "retour-au-calme",
+      "summary": "Les enfants deviennent des confettis qui se posent.",
+      "instructions": [
+        "On est un confetti dans le ciel : on tourne lentement, les bras légers.",
+        "Le vent se calme. On descend petit à petit, jusqu'à s'allonger ou s'asseoir.",
+        "L'animateur passe en soufflant très doucement près de chacun, comme une petite brise.",
+        "On respire lentement : le ventre monte, le ventre descend.",
+        "On rouvre les yeux quand on veut."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 6
+      },
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Se détendre",
+        "Respirer calmement"
+      ],
+      "safety": [
+        "Fermer les yeux n'est jamais obligatoire."
+      ],
+      "variants": {},
+      "materials": []
+    },
+    "p-dessin-roue": {
+      "name": "Le morceau de roue",
+      "kind": "dessin",
+      "narrativeFunction": "morceau-de-roue",
+      "summary": "Tout le groupe dessine sur une même grande feuille.",
+      "instructions": [
+        "Poser une feuille au milieu. Si le groupe est grand, en rapprocher deux.",
+        "Chacun y dessine sa marche, son ami Bloup ou simplement sa couleur préférée.",
+        "On regarde le résultat : aucun dessin n'est pareil, et ils sont tous sur la même roue.",
+        "Demander : « Qu'est-ce qu'on dit au prochain groupe qui aidera Bubulix ? » Écrire leur phrase au dos."
+      ],
+      "duration": {
+        "min": 7,
+        "recommended": 10,
+        "max": 14
+      },
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Dessiner ensemble sur un même support",
+        "Laisser une trace pour les autres"
+      ],
+      "safety": [],
+      "variants": {},
+      "materials": [
+        "1 ou 2 feuilles et des crayons"
+      ]
+    },
+    "p-objet-zip": {
+      "name": "Zip ! Qui a bougé ?",
+      "kind": "observation",
+      "narrativeFunction": "zip",
+      "summary": "Un objet a changé de place pendant que les yeux étaient fermés.",
+      "instructions": [
+        "On regarde bien toute la salle pendant quelques secondes.",
+        "On ferme les yeux ou on se cache derrière ses mains.",
+        "L'animateur dit « Zip ! » et déplace un objet bien visible : une chaise, un manteau, une chaussure.",
+        "On ouvre les yeux et on cherche ensemble ce qui a changé.",
+        "Recommencer une ou deux fois avec un enfant qui fait « Zip ! »."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 4,
+        "max": 6
+      },
+      "dynamism": "calme",
+      "ages": [
+        "3-5"
+      ],
+      "objectives": [
+        "Observer et se souvenir"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Déplacer un objet au milieu du cercle."
+      },
+      "materials": []
+    },
+    "m-noms-code": {
+      "name": "Noms de code",
+      "kind": "expression",
+      "narrativeFunction": "meteo",
+      "summary": "Chaque agent se présente avec un nom de code qui dit son humeur, et un geste secret.",
+      "instructions": [
+        "Chacun choisit un nom de code selon son humeur du jour : « Agent Tornade », « Agent Sieste », « Agent Volcan ».",
+        "Il l'annonce avec un geste, et tout le groupe répond en refaisant le geste.",
+        "L'animateur, en Bubulix, mélange tout : « Bienvenue, Agent Saucisse ! » Les agents le corrigent.",
+        "Pour finir, l'animateur fait un geste sans rien dire, et le groupe retrouve à qui il appartient."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 8
+      },
+      "dynamism": "modere",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Dire son humeur autrement",
+        "Écouter et retenir les autres"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "S'arrêter après les noms, sans le jeu de mémoire."
+      },
+      "materials": []
+    },
+    "m-radar-soleil": {
+      "name": "Le radar tourne",
+      "kind": "motricite",
+      "narrativeFunction": "voyage",
+      "summary": "Un « 1, 2, 3, soleil » d'espions, sans élimination.",
+      "instructions": [
+        "L'animateur est le radar, dos au groupe au bout de la salle.",
+        "Pendant qu'il compte « Bip… bip… bip… », les agents avancent sans bruit.",
+        "À « POUET ! », il se retourne : tout le monde se fige en objet de la rue (lampadaire, poubelle, pigeon).",
+        "Un agent qui bouge fait trois pas en arrière et continue. Personne ne sort du jeu.",
+        "La mission est réussie quand tout le groupe a franchi la ligne : les premiers arrivés soufflent des conseils aux autres."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 6,
+        "max": 9
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Contrôler son corps",
+        "Réussir en groupe"
+      ],
+      "safety": [
+        "On marche, on ne court pas."
+      ],
+      "variants": {
+        "moreDynamic": "Avancer par deux en portant ensemble un objet léger, sans le faire tomber."
+      },
+      "materials": []
+    },
+    "m-chef-secret": {
+      "name": "Le chef secret",
+      "kind": "observation",
+      "narrativeFunction": "decouvrir-bloup",
+      "summary": "Tout le groupe bouge à l'identique, et quelqu'un doit deviner qui lance les gestes.",
+      "instructions": [
+        "Un enfant joue Bubulix et sort du cercle, ou se retourne.",
+        "Le groupe désigne en silence un chef secret.",
+        "Le chef fait des gestes et en change souvent. Tous le copient aussitôt, sans le fixer du regard.",
+        "Bubulix revient au centre et a trois essais pour trouver le chef.",
+        "Changer de Bubulix et de chef à chaque manche, 4 ou 5 fois."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "modere",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Observer",
+        "Garder un secret ensemble"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Deux enfants jouent Bubulix ensemble.",
+        "moreDynamic": "Jouer debout, en se déplaçant en cercle."
+      },
+      "materials": []
+    },
+    "m-messages": {
+      "name": "Messages sans paroles",
+      "kind": "mime",
+      "narrativeFunction": "rejoindre",
+      "summary": "Par petites équipes, on fait passer un message sans utiliser de mots.",
+      "instructions": [
+        "Former trois équipes. Chacune représente un Bloup : les mains, le dos (on ne montre pas son visage) ou les bruits.",
+        "L'animateur chuchote un message à chaque équipe : « J'ai faim », « Attention, danger », « Viens danser ».",
+        "Chaque équipe a deux minutes pour trouver comment le dire à sa façon.",
+        "Elle le joue, et les autres devinent.",
+        "S'il reste du temps, chaque équipe invente son propre message."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 11
+      },
+      "dynamism": "modere",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Se faire comprendre autrement",
+        "Faire un effort pour comprendre l'autre"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Tout le monde utilise seulement les mains."
+      },
+      "materials": []
+    },
+    "m-syllabes": {
+      "name": "Le mot en morceaux",
+      "kind": "enigme",
+      "narrativeFunction": "code",
+      "summary": "Remettre les syllabes dans l'ordre, puis dire le mot de toutes les façons.",
+      "instructions": [
+        "Le groupe cherche l'ordre des trois feuilles : BI, ZAR, RE.",
+        "Si ça bloque : « C'est ce qu'on dit d'une chose pas comme les autres. »",
+        "Une fois le mot trouvé, chacun le dit à sa façon : en chuchotant, en robot, en pleurant, à l'envers.",
+        "Le dernier le dit le plus bizarrement possible, et tout le monde répète."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 6
+      },
+      "dynamism": "calme",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Réfléchir ensemble",
+        "Jouer avec sa voix"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Donner la première syllabe.",
+        "noMaterial": "Dire les syllabes dans le désordre à voix haute."
+      },
+      "materials": [
+        "3 feuilles et un crayon"
+      ]
+    },
+    "m-creatures": {
+      "name": "Les créatures impossibles",
+      "kind": "cooperation",
+      "narrativeFunction": "detraquer-radar",
+      "summary": "Les équipes forment une seule créature avec un nombre imposé de pieds et de mains au sol.",
+      "instructions": [
+        "Former des équipes de 3 ou 4.",
+        "L'animateur, en radar, annonce : « Créature à cinq pieds et deux mains au sol ! »",
+        "Chaque équipe invente sa position, puis donne un nom et un cri à sa créature.",
+        "Faire 4 ou 5 créatures. À la fin, une créature unique avec tout le groupe.",
+        "À chaque créature, le radar s'affole un peu plus : « Pouet ? Poueeet ?! »"
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 7,
+        "max": 10
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Chercher une solution à plusieurs",
+        "Trouver une place à chacun"
+      ],
+      "safety": [
+        "Personne ne monte sur le dos d'un autre.",
+        "Demander avant de s'appuyer sur quelqu'un."
+      ],
+      "variants": {
+        "simple": "Donner seulement le nombre de pieds.",
+        "calmer": "Former des lettres ou des objets au lieu de créatures."
+      },
+      "materials": []
+    },
+    "m-geste-chaine": {
+      "name": "Boule de neige",
+      "kind": "memoire",
+      "narrativeFunction": "detraquer-radar",
+      "summary": "Une chaîne de gestes qui s'allonge à chaque enfant.",
+      "instructions": [
+        "En cercle, le premier fait un geste bizarre avec un bruit.",
+        "Le suivant refait le premier geste et ajoute le sien, et ainsi de suite.",
+        "Tout le groupe a le droit de souffler : c'est une mission d'équipe.",
+        "À chaque geste ajouté, le radar s'affole : « Pouet ? Poueeet ?! »",
+        "Au dernier geste, tout le monde refait la chaîne entière, de plus en plus vite."
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 7,
+        "max": 10
+      },
+      "dynamism": "modere",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Mémoriser",
+        "S'entraider"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Se limiter à cinq gestes, puis recommencer une nouvelle chaîne."
+      },
+      "materials": []
+    },
+    "m-interrogatoire": {
+      "name": "Que cache Monsieur Pareil ?",
+      "kind": "enigme",
+      "narrativeFunction": "decouvrir-le-secret",
+      "summary": "Les agents posent des questions et cherchent ce qui déclenche le hoquet.",
+      "instructions": [
+        "L'animateur joue Monsieur Pareil. Les agents lui posent des questions chacun leur tour.",
+        "Il répond toujours sérieusement. Mais à chaque gentillesse ou à chaque blague, il laisse échapper « hip-bloup ! ».",
+        "Les agents se réunissent une minute pour partager leurs idées : quand est-ce que ça arrive ?",
+        "Ils testent leur idée avec de nouvelles phrases.",
+        "Si ça bloque, Bubulix fait un compliment au hasard : « Jolie cravate ! » Hip-bloup !"
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 6,
+        "max": 9
+      },
+      "dynamism": "calme",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Observer, supposer et vérifier",
+        "Poser une question"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Exagérer le hoquet et les pieds qui dansent."
+      },
+      "materials": []
+    },
+    "m-reparer": {
+      "name": "Réparer",
+      "kind": "expression",
+      "narrativeFunction": "accompagner-pareil",
+      "summary": "Le groupe trouve comment réparer après une moquerie.",
+      "instructions": [
+        "Par deux ou trois, on cherche une façon de réparer : une phrase, un geste, une idée.",
+        "Chaque équipe vient la proposer à Monsieur Pareil (l'animateur).",
+        "Il dit honnêtement si ça lui fait du bien : « Pardon, c'est bien. Mais que ferez-vous la prochaine fois ? »",
+        "Pour finir, tout le monde fait hip-bloup avec lui."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 7
+      },
+      "dynamism": "calme",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Reconnaître une erreur",
+        "Trouver comment réparer"
+      ],
+      "safety": [],
+      "variants": {},
+      "materials": []
+    },
+    "m-code-ami": {
+      "name": "Chacun sa bizarrerie",
+      "kind": "expression",
+      "narrativeFunction": "accompagner-pareil",
+      "summary": "Chacun montre une petite bizarrerie, vraie ou inventée.",
+      "instructions": [
+        "L'animateur commence : « Moi, je parle à mes chaussettes. »",
+        "Chacun montre ou raconte une petite bizarrerie, vraie ou inventée. On n'a pas à dire si c'est vrai.",
+        "À chaque fois, le groupe répond : « Bizarre… et bienvenue ! »",
+        "On peut passer son tour.",
+        "En dernier, Monsieur Pareil fait hip-bloup, et le groupe lui répond aussi."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 7
+      },
+      "dynamism": "calme",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Oser se montrer",
+        "Accueillir sans se moquer"
+      ],
+      "safety": [
+        "Arrêter tout de suite une moquerie, en restant dans l'histoire."
+      ],
+      "variants": {},
+      "materials": []
+    },
+    "m-parade": {
+      "name": "La parade aux ordres fous",
+      "kind": "danse",
+      "narrativeFunction": "grand-defile",
+      "summary": "Un défilé dont le meneur change sans arrêt, avec des ordres de plus en plus fous.",
+      "instructions": [
+        "On défile en file ou par deux. Celui de devant invente la démarche, et tous le suivent.",
+        "À « Hip-bloup ! », le premier passe à la fin, et un nouveau meneur prend la suite.",
+        "L'animateur lance des ordres : « En crêpe ! », « En radar cassé ! », « En créature à deux ! ».",
+        "Les enfants lancent ensuite leurs propres ordres.",
+        "Pour finir, chacun reprend le geste de son nom de code du début."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Mener et suivre",
+        "Inventer et danser"
+      ],
+      "safety": [
+        "On marche ou on danse, on ne double pas."
+      ],
+      "variants": {
+        "noMaterial": "Faire le rythme avec les mains et les pieds."
+      },
+      "materials": [
+        "Musique (facultatif)"
+      ]
+    },
+    "m-moteurs": {
+      "name": "Éteindre les moteurs",
+      "kind": "relaxation",
+      "narrativeFunction": "retour-au-calme",
+      "summary": "On éteint le corps du vaisseau, partie par partie.",
+      "instructions": [
+        "Allongés ou assis, on serre très fort les pieds… et on les éteint : « Pchiiit ».",
+        "Pareil avec les jambes, le ventre, les mains, les épaules, le visage.",
+        "Quand tout est éteint, on écoute trois sons de la pièce.",
+        "On rallume doucement : les doigts, les orteils, puis les yeux."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 4,
+        "max": 6
+      },
+      "dynamism": "calme",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Se relâcher",
+        "Retrouver le calme"
+      ],
+      "safety": [
+        "Fermer les yeux n'est jamais obligatoire."
+      ],
+      "variants": {},
+      "materials": []
+    },
+    "m-rapport": {
+      "name": "Le rapport de mission",
+      "kind": "dessin",
+      "narrativeFunction": "morceau-de-roue",
+      "summary": "Le groupe remplit un morceau de roue avec dessins, noms de code et message secret.",
+      "instructions": [
+        "Au centre de la feuille, le groupe écrit ou dicte une phrase : « Bubulix a appris que… ».",
+        "Autour, chacun dessine sa bizarrerie ou sa créature, et signe de son nom de code.",
+        "Dans un coin, inventer un message codé pour le prochain groupe : dessins, syllabes mélangées ou écriture à l'envers.",
+        "Relire tous ensemble."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "calme",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Résumer ce qu'on a appris",
+        "Coopérer sur un même support"
+      ],
+      "safety": [],
+      "variants": {},
+      "materials": [
+        "1 ou 2 feuilles et des crayons"
+      ]
+    },
+    "m-double-zip": {
+      "name": "La salle piégée",
+      "kind": "observation",
+      "narrativeFunction": "zip",
+      "summary": "Trois détails de la salle ont changé.",
+      "instructions": [
+        "Les agents ont vingt secondes pour photographier la salle dans leur tête.",
+        "Ils se retournent ou ferment les yeux. L'animateur dit « Zip ! Zip ! Zip ! » et change trois détails.",
+        "Les agents enquêtent ensemble et montrent les trois changements.",
+        "Refaire une manche : deux agents piègent la salle à leur tour."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 4,
+        "max": 6
+      },
+      "dynamism": "modere",
+      "ages": [
+        "6-7"
+      ],
+      "objectives": [
+        "Observer et mémoriser",
+        "Partager ses indices"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Un seul changement."
+      },
+      "materials": []
+    },
+    "g-bulletin": {
+      "name": "Le bulletin de l'équipe",
+      "kind": "expression",
+      "narrativeFunction": "meteo",
+      "summary": "Chacun donne son état du jour en une phrase, façon bulletin météo.",
+      "instructions": [
+        "L'animateur commence : « Chez moi, nuageux ce matin, belle éclaircie depuis le goûter. »",
+        "Chacun donne son bulletin en une phrase. On peut dire « pas de bulletin » : c'est respecté.",
+        "Pour finir, répartir quatre rôles pour la mission : porte-parole, gardien du temps, observateur, archiviste.",
+        "Les rôles peuvent changer à chaque chapitre."
+      ],
+      "duration": {
+        "min": 4,
+        "recommended": 5,
+        "max": 8
+      },
+      "dynamism": "calme",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Parler de soi sans être forcé",
+        "Se répartir des responsabilités"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Donner seulement une note de 1 à 5 avec les doigts."
+      },
+      "materials": []
+    },
+    "g-contradictions": {
+      "name": "Le témoin peu fiable",
+      "kind": "enigme",
+      "narrativeFunction": "voyage",
+      "summary": "Trouver les contradictions du témoin, puis l'interroger.",
+      "instructions": [
+        "Par équipes de 3 ou 4, noter ou retenir tout ce qui cloche dans la déclaration.",
+        "Mettre en commun. Réponses : nuit et plein soleil ; tout seul et avec son cousin ; un panneau où rien n'est écrit ; laissé entrer, mais resté dehors.",
+        "Chaque équipe peut poser une question à Bubulix (l'animateur), qui essaie de s'en sortir en improvisant.",
+        "Demander : « À votre avis, est-ce qu'il ment, ou est-ce qu'il cache quelque chose ? »"
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 6,
+        "max": 9
+      },
+      "dynamism": "calme",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Écouter avec attention",
+        "Distinguer mentir et avoir honte"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Lire la déclaration phrase par phrase.",
+        "noMaterial": "Tout se fait à l'oral.",
+        "moreDynamic": "Une équipe invente à son tour une déclaration avec deux contradictions."
+      },
+      "materials": [
+        "Feuille et crayon (facultatif)"
+      ]
+    },
+    "g-critere": {
+      "name": "Le critère secret",
+      "kind": "enigme",
+      "narrativeFunction": "decouvrir-bloup",
+      "summary": "Un gardien applique une règle cachée : au groupe de la découvrir.",
+      "instructions": [
+        "L'animateur est le gardien. Chacun se présente : « Je m'appelle… et je voudrais entrer. »",
+        "Il répond seulement « oui » ou « non », selon un critère secret. Idées : avoir les bras croisés, dire bonjour, toucher son visage, regarder le sol, commencer par « euh ».",
+        "Ceux qui sont refusés retournent dans la file, observent et retentent autrement. Personne n'est éliminé.",
+        "Celui qui a compris ne le dit pas : il le prouve en entrant deux fois de suite, puis il aide les autres par un indice.",
+        "Manche 2 : nouveau critère. Manche 3 : deux enfants inventent le critère et jouent les gardiens.",
+        "À la fin de chaque manche, on révèle la règle et tout le monde entre."
+      ],
+      "duration": {
+        "min": 8,
+        "recommended": 10,
+        "max": 15
+      },
+      "dynamism": "modere",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Observer et raisonner",
+        "Vivre une règle arbitraire, puis en parler"
+      ],
+      "safety": [
+        "Si un enfant reste bloqué et le vit mal, le faire entrer aussitôt ou lui confier le rôle de gardien.",
+        "Vérifier en secret le critère choisi par les enfants avant leur manche."
+      ],
+      "variants": {
+        "simple": "Choisir un critère très visible, comme les bras croisés.",
+        "moreDynamic": "Faire deux files avec deux gardiens et deux critères différents."
+      },
+      "materials": []
+    },
+    "g-critere-parole": {
+      "name": "La phrase interdite",
+      "kind": "enigme",
+      "narrativeFunction": "decouvrir-bloup",
+      "summary": "Version assise : une façon de parler ouvre la porte, une autre la ferme.",
+      "instructions": [
+        "Assis en cercle, chacun dit ce qu'il emporte sur Bloup : « J'emporte un parapluie. »",
+        "Le gardien accepte ou refuse selon une règle cachée : l'objet commence par une voyelle, le mot contient un A, la phrase contient « s'il vous plaît »…",
+        "On continue jusqu'à ce que tout le monde ait compris, avec des indices de plus en plus clairs.",
+        "Deux enfants inventent ensuite leur règle."
+      ],
+      "duration": {
+        "min": 8,
+        "recommended": 10,
+        "max": 14
+      },
+      "dynamism": "calme",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Raisonner",
+        "Formuler une hypothèse"
+      ],
+      "safety": [],
+      "variants": {},
+      "materials": []
+    },
+    "g-un-mot": {
+      "name": "Un mot, pas plus",
+      "kind": "expression",
+      "narrativeFunction": "mettre-en-mots",
+      "summary": "Chacun dit en un mot ce qu'il a ressenti au moment du refus.",
+      "instructions": [
+        "En cercle, chacun dit un seul mot sur ce qu'il a ressenti quand il a été refusé, ou quand il a vu un autre l'être. On peut passer.",
+        "Demander ensuite : « Est-ce que c'était plus facile une fois la règle connue ? » et « Qu'est-ce que faisaient ceux qui étaient déjà entrés ? »",
+        "Ne pas chercher la bonne réponse, et ne pas demander d'exemple personnel. Si un enfant en donne un, l'écouter et le remercier.",
+        "L'archiviste garde trois mots : ils serviront à la fin."
+      ],
+      "duration": {
+        "min": 3,
+        "recommended": 5,
+        "max": 7
+      },
+      "dynamism": "calme",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Nommer ce qu'on ressent",
+        "Écouter sans juger"
+      ],
+      "safety": [
+        "Si un enfant évoque une vraie situation de rejet ou de harcèlement, ne pas la traiter devant le groupe : en reparler avec lui après la séance et prévenir l'équipe."
+      ],
+      "variants": {},
+      "materials": []
+    },
+    "g-cle": {
+      "name": "La clé invisible",
+      "kind": "adresse",
+      "narrativeFunction": "agir-face-au-marche",
+      "summary": "Un jeu de bluff : faire circuler un objet dans le dos du groupe.",
+      "instructions": [
+        "Le groupe est en cercle serré, debout ou assis, les mains dans le dos.",
+        "Une boule de papier, la clé, circule de main en main dans les dos. Ceux qui ne l'ont pas font semblant.",
+        "L'animateur, puis un enfant, joue Monsieur Pareil au centre. Il peut dire « Stop, montrez vos mains » à trois personnes.",
+        "Si la clé fait un tour complet sans être trouvée, le groupe gagne la manche.",
+        "Faire 3 ou 4 manches en changeant de gardien. Le groupe a trente secondes pour ajuster sa stratégie entre deux manches."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "modere",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Bluffer et coopérer",
+        "Ajuster une stratégie"
+      ],
+      "safety": [],
+      "variants": {
+        "moreDynamic": "Ajouter une deuxième clé dans l'autre sens."
+      },
+      "materials": [
+        "1 feuille en boule"
+      ]
+    },
+    "g-passage": {
+      "name": "Le marais",
+      "kind": "cooperation",
+      "narrativeFunction": "agir-face-au-marche",
+      "summary": "Tout le groupe traverse la salle avec trop peu d'appuis.",
+      "instructions": [
+        "Poser au sol des vêtements ou dessiner des appuis imaginaires : un peu moins que le nombre d'enfants. Une ligne de départ et une ligne d'arrivée.",
+        "On ne pose le pied que sur les appuis, et on peut les déplacer. Un appui que plus personne ne touche s'enfonce : l'animateur le retire.",
+        "Deux minutes pour préparer une stratégie, puis on se lance.",
+        "Si quelqu'un touche le marais, tout le groupe perd un appui mais continue.",
+        "C'est réussi quand la dernière personne est arrivée."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Planifier à plusieurs",
+        "N'oublier personne"
+      ],
+      "safety": [
+        "Pas de saut sur les appuis : on pose le pied doucement.",
+        "Sur un sol lisse, jouer avec des appuis imaginaires ou des marques au sol, car le tissu et le papier glissent."
+      ],
+      "variants": {
+        "simple": "Autant d'appuis que d'enfants.",
+        "noMaterial": "Utiliser les carreaux ou les lignes du sol."
+      },
+      "materials": [
+        "Vêtements ou marques au sol"
+      ]
+    },
+    "g-arguments": {
+      "name": "Trois arguments",
+      "kind": "theatre",
+      "narrativeFunction": "agir-face-au-marche",
+      "summary": "Le groupe prépare trois arguments face à un gardien coriace.",
+      "instructions": [
+        "Trois équipes préparent chacune un argument en deux minutes.",
+        "Un porte-parole par équipe le défend. L'animateur, en Monsieur Pareil, répond avec une objection : « Et si tout le monde faisait pareil ? », « Qui me garantit que ça se passera bien ? », « On a toujours fait comme ça. »",
+        "L'équipe a trente secondes pour répliquer.",
+        "Monsieur Pareil note de 1 à 10 à quel point il est ébranlé, et dit pourquoi. Il est plus sensible aux exemples qu'aux grandes phrases."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "calme",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Construire un argument",
+        "Répondre à une objection avec calme"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Les trois équipes préparent ensemble."
+      },
+      "materials": []
+    },
+    "g-sketchs": {
+      "name": "La scène qui fait changer d'avis",
+      "kind": "theatre",
+      "narrativeFunction": "convaincre-pareil",
+      "summary": "Des équipes créent et jouent une scène de deux minutes.",
+      "instructions": [
+        "Former des équipes de 3 ou 4. Chaque équipe reçoit un point de départ : un Bloup refusé pour une raison absurde ; un gardien obligé de se refuser lui-même ; une ville où tout le monde est exactement pareil.",
+        "Six minutes de préparation. On se met d'accord sur le début, le problème et la dernière phrase.",
+        "Un enfant qui ne veut pas jouer peut faire les bruitages, la voix off ou la mise en scène.",
+        "Chaque équipe joue deux minutes. Les autres disent ensuite un moment qui a marché.",
+        "Consigne : la scène peut être drôle, mais on ne caricature personne de réel."
+      ],
+      "duration": {
+        "min": 10,
+        "recommended": 14,
+        "max": 20
+      },
+      "dynamism": "modere",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Créer à plusieurs",
+        "Défendre une idée par le jeu",
+        "Être un public bienveillant"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Proposer une scène muette, avec un narrateur."
+      },
+      "materials": []
+    },
+    "g-debat-mouvant": {
+      "name": "Le débat mouvant",
+      "kind": "expression",
+      "narrativeFunction": "debattre",
+      "summary": "On se place dans la salle selon son avis, et on peut changer de côté.",
+      "instructions": [
+        "Un mur = d'accord, l'autre mur = pas d'accord. On peut se placer n'importe où entre les deux.",
+        "Lire une phrase, laisser chacun se placer, puis demander des arguments des deux côtés.",
+        "Phrase 1 : « Une règle peut être injuste même si on l'a faite pour protéger. »",
+        "Phrase 2 : « Quand on voit quelqu'un être mis de côté et qu'on ne dit rien, on est un peu responsable. »",
+        "Phrase 3 : « Monsieur Pareil mérite qu'on lui pardonne. »",
+        "Quiconque est touché par un argument se déplace. Changer d'avis est une force, pas une défaite."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "calme",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Se forger un avis",
+        "Écouter et changer d'avis"
+      ],
+      "safety": [],
+      "variants": {
+        "simple": "Deux phrases seulement.",
+        "moreDynamic": "Les enfants proposent une phrase à débattre."
+      },
+      "materials": []
+    },
+    "g-entrees": {
+      "name": "L'entrée la plus marquante",
+      "kind": "danse",
+      "narrativeFunction": "grand-defile",
+      "summary": "Chaque équipe invente une entrée de trente secondes, annoncée comme au spectacle.",
+      "instructions": [
+        "Par équipes, préparer en trois minutes une entrée de carnaval de trente secondes : démarche, rythme, pose finale.",
+        "Chacun choisit sa place : devant, au rythme (mains, pieds, table), au micro pour annoncer, ou à la mise en scène.",
+        "Le commentateur présente l'équipe comme une finale sportive.",
+        "Chaque équipe passe, et le public fait la bande-son.",
+        "Final commun : toutes les entrées en même temps, puis une pose générale au signal."
+      ],
+      "duration": {
+        "min": 6,
+        "recommended": 8,
+        "max": 12
+      },
+      "dynamism": "dynamique",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Créer un mouvement collectif",
+        "Trouver sa place"
+      ],
+      "safety": [
+        "Pas de portés ni d'acrobaties."
+      ],
+      "variants": {
+        "noMaterial": "Le public fait le rythme.",
+        "calmer": "Faire l'entrée au ralenti, comme un film."
+      },
+      "materials": [
+        "Musique (facultatif)"
+      ]
+    },
+    "g-loi": {
+      "name": "La loi du carnaval",
+      "kind": "dessin",
+      "narrativeFunction": "morceau-de-roue",
+      "summary": "Le groupe rédige sa règle et laisse un message aux suivants.",
+      "instructions": [
+        "L'archiviste relit les trois mots gardés après la frontière.",
+        "Le groupe rédige en une phrase la règle choisie, avec des mots simples et sans « il ne faut pas » si possible.",
+        "On l'écrit au centre de la feuille. Autour, chacun ajoute un dessin, un symbole ou sa signature.",
+        "Au dos, laisser une question au prochain groupe, par exemple : « Et vous, auriez-vous accepté le marché ? »"
+      ],
+      "duration": {
+        "min": 5,
+        "recommended": 7,
+        "max": 10
+      },
+      "dynamism": "calme",
+      "ages": [
+        "8-10"
+      ],
+      "objectives": [
+        "Formuler une règle claire",
+        "Transmettre à d'autres"
+      ],
+      "safety": [],
+      "variants": {},
+      "materials": [
+        "1 feuille et des crayons"
+      ]
+    }
+  },
+  "start": "choix-age",
+  "scenes": {
+    "choix-age": {
+      "type": "decision",
+      "chapter": "Avant de commencer",
+      "title": "Avec quel groupe jouez-vous ?",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "L'histoire est la même pour tous, mais les rôles, les jeux et le ton changent. Avec un groupe mélangé, prenez l'âge le plus représenté."
+        },
+        {
+          "kind": "note",
+          "text": "Si un jeu ne prend pas, « Remplacer cette activité » propose souvent celui d'un autre âge. Pour changer complètement de version : Menu, puis « Recommencer l'aventure »."
+        }
+      ],
+      "choicesLabel": "Quel âge ont les enfants ?",
+      "choices": [
+        {
+          "id": "petits",
+          "label": "3-5 ans : les amis de Bubulix",
+          "hint": "Bouger, imiter, faire semblant",
+          "to": "p-rituel"
+        },
+        {
+          "id": "moyens",
+          "label": "6-7 ans : les agents secrets",
+          "hint": "Codes, défis et humour",
+          "to": "m-rituel"
+        },
+        {
+          "id": "grands",
+          "label": "8-10 ans : l'équipe de crise",
+          "hint": "Bluff, stratégie et vrais dilemmes",
+          "to": "g-appel"
+        }
+      ]
+    },
+    "p-rituel": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "Le rituel d'entrée",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Les enfants sont assis en cercle."
+        },
+        {
+          "kind": "read",
+          "text": "On se frotte les mains très fort… on souffle dedans… et on dit tous ensemble : « Anima… ginaire ! » Ouvrez grand vos oreilles : l'aventure commence."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ! Bonjour les amis ! Aujourd'hui, je veux deviner comment vous allez. Montrez-moi votre tête !"
+        }
+      ],
+      "activity": "p-meteo",
+      "next": "p-message",
+      "alternatives": [
+        "m-noms-code"
+      ]
+    },
+    "p-message": {
+      "type": "dialogue",
+      "chapter": "Ouverture",
+      "title": "Bubulix a vu un carnaval",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Bubulix saute partout. Ses antennes frétillent. Il vient de voir quelque chose d'incroyable dans la ville des humains."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ! Des gens habillés en lion ! En crêpe ! En parapluie ! Et tout le monde était content ! Ça s'appelle un car… un carna… un carnabloup ?"
+        },
+        {
+          "kind": "note",
+          "text": "Laisser les enfants corriger : « Un carnaval ! » S'ils en ont déjà vu un, les laisser raconter un peu."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Un carnaval ! Chez moi, sur la planète Bloup, ça n'existe pas. Et notre Grande Roue est cassée, alors tout le monde est triste. On va leur en faire un ? Vous venez m'aider ?"
+        }
+      ],
+      "next": "p-voyage"
+    },
+    "p-voyage": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "Le vaisseau tout mou",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Aujourd'hui, le vaisseau de Bubulix est bizarre : il est tout mou, comme de la gelée ! Montez dedans… attention, ça tremblote."
+        }
+      ],
+      "activity": "p-vaisseau",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Splotch ! Le vaisseau se pose sur Bloup. La porte s'ouvre… Tout est gris. Les maisons sont grises, le ciel est gris, et même les fleurs sont grises."
+        }
+      ],
+      "next": "p-pareil"
+    },
+    "p-pareil": {
+      "type": "activite",
+      "chapter": "L'arrivée sur Bloup",
+      "title": "Tous pareils",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Dans la rue, les Bloups marchent. Un pas, un pas. Tête droite. Bras collés. Personne ne sourit. Ils marchent tous exactement pareil."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Chut… Ici, il faut marcher comme tout le monde. Venez, on essaie."
+        }
+      ],
+      "activity": "p-marche-pareil",
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup… C'est un peu ennuyeux, non ? Au carnaval, personne ne marchait pareil !"
+        },
+        {
+          "kind": "read",
+          "text": "Soudain, au bord de la route, on entend un tout petit bruit. Quelqu'un renifle."
+        }
+      ],
+      "next": "p-choix",
+      "alternatives": [
+        "m-chef-secret"
+      ]
+    },
+    "p-choix": {
+      "type": "decision",
+      "chapter": "Ceux du bord de la route",
+      "title": "Qui pleure au bord de la route ?",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Deux petits Bloups sont assis tout seuls. Boing ne sait pas marcher : il saute. Limou ne sait pas aller vite : elle glisse, tout, tout doucement."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Limou",
+          "text": "On n'a pas le droit de marcher sur la route… On ne marche pas comme les autres."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Oh… Je connais ça, c'est de la tristesse. Qui va-t-on chercher en premier ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "boing",
+          "label": "Boing, celui qui saute",
+          "hint": "Hop, hop, hop !",
+          "to": "p-boing"
+        },
+        {
+          "id": "limou",
+          "label": "Limou, celle qui glisse",
+          "hint": "Tout doucement…",
+          "to": "p-limou"
+        }
+      ]
+    },
+    "p-boing": {
+      "type": "activite",
+      "chapter": "Ceux du bord de la route",
+      "title": "Sauter avec Boing",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Boing est de l'autre côté d'une rivière de flaques. Pour le rejoindre, il faut faire comme lui."
+        }
+      ],
+      "activity": "p-sauts",
+      "alternatives": [
+        "p-glisse"
+      ],
+      "effects": [
+        {
+          "give": "boing"
+        }
+      ],
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Boing",
+          "text": "Hop ! Vous sautez comme moi ! D'habitude, je saute tout seul… Attendez, on va chercher Limou, c'est ma copine !"
+        },
+        {
+          "kind": "read",
+          "text": "Limou arrive en glissant. Elle est lente, alors tout le monde l'attend."
+        }
+      ],
+      "next": "p-marches"
+    },
+    "p-limou": {
+      "type": "activite",
+      "chapter": "Ceux du bord de la route",
+      "title": "Glisser avec Limou",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Limou est au bout d'un long chemin tout doux. Pour la rejoindre, il faut faire comme elle : aller très, très lentement."
+        }
+      ],
+      "activity": "p-glisse",
+      "alternatives": [
+        "p-sauts"
+      ],
+      "effects": [
+        {
+          "give": "limou"
+        }
+      ],
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Limou",
+          "text": "Oh… Vous m'avez attendue. D'habitude, personne ne m'attend. On va chercher Boing ? C'est mon copain !"
+        },
+        {
+          "kind": "read",
+          "text": "Boing arrive en trois bonds. Hop, hop, hop ! Il est tellement content qu'il saute sur place."
+        }
+      ],
+      "next": "p-marches"
+    },
+    "p-marches": {
+      "type": "activite",
+      "chapter": "Ceux du bord de la route",
+      "title": "La marche de chacun",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Boing",
+          "text": "Et vous, les enfants ? Vous avez une marche à vous ?",
+          "when": {
+            "has": "boing"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Limou",
+          "text": "Et vous, les enfants ? Vous avez une marche à vous ?",
+          "when": {
+            "has": "limou"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ! Moi, j'ai la marche de la nouille. Regardez ! Montrez-moi les vôtres, et je les essaierai toutes !"
+        }
+      ],
+      "activity": "p-demarches",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Et là, il se passe quelque chose de magique. À chaque marche inventée, un petit bout de Bloup retrouve sa couleur. Une fleur devient rouge. Une maison devient jaune. Le ciel devient bleu !"
+        }
+      ],
+      "next": "p-gardien"
+    },
+    "p-gardien": {
+      "type": "decision",
+      "chapter": "Monsieur Pareil",
+      "title": "Stop !",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Tout à coup, un grand Bloup tout gris se met au milieu de la route. Il a un sifflet, une cravate grise et des sourcils très froncés."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "STOP ! Je suis Monsieur Pareil. Ici, tout le monde marche pareil ! Vous, là, avec vos drôles de marches : au bord de la route !"
+        },
+        {
+          "kind": "note",
+          "text": "Voix grognonne et un peu ridicule, jamais effrayante."
+        },
+        {
+          "kind": "read",
+          "text": "Boing et Limou se cachent derrière vous."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup… Il n'a pas l'air content. Qu'est-ce qu'on fait ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "parler",
+          "label": "On lui explique ce que ça fait",
+          "hint": "Il ne sait peut-être pas que ça rend triste",
+          "to": "p-parler",
+          "effects": [
+            {
+              "set": "pareil-parler",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "montrer",
+          "label": "On lui montre comme c'est rigolo",
+          "hint": "On joue au miroir avec lui",
+          "to": "p-montrer",
+          "effects": [
+            {
+              "set": "pareil-montrer",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "inviter",
+          "label": "On l'invite à venir avec nous",
+          "hint": "Personne ne l'a peut-être jamais invité",
+          "to": "p-inviter",
+          "effects": [
+            {
+              "set": "pareil-inviter",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "p-parler": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "On lui explique",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous vous approchez de Monsieur Pareil. Bubulix lui dit : « On ne crie pas. On t'explique. »"
+        }
+      ],
+      "activity": "p-dire",
+      "alternatives": [
+        "p-miroir",
+        "p-invitation"
+      ],
+      "next": "p-secret"
+    },
+    "p-montrer": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "On lui montre",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Bubulix se plante devant Monsieur Pareil et fait une grimace. Monsieur Pareil fait la même, sans le faire exprès !"
+        }
+      ],
+      "activity": "p-miroir",
+      "alternatives": [
+        "p-dire",
+        "p-invitation"
+      ],
+      "next": "p-secret"
+    },
+    "p-inviter": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "On l'invite",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous tendez la main à Monsieur Pareil. Il la regarde comme si c'était un poisson."
+        }
+      ],
+      "activity": "p-invitation",
+      "alternatives": [
+        "p-dire",
+        "p-miroir"
+      ],
+      "next": "p-secret"
+    },
+    "p-secret": {
+      "type": "activite",
+      "chapter": "Le secret",
+      "title": "Le hoquet qui danse",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Monsieur Pareil devient tout rose. Et soudain… « Hip-bloup ! » Un drôle de hoquet sort de sa bouche, et ses pieds se mettent à danser tout seuls !"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Oh non, oh non ! Quand je suis content, je fais hip-bloup. Quand j'étais petit, on s'est moqué de moi. Alors j'ai décidé que tout le monde serait pareil. Comme ça, plus personne ne rirait de moi."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup… Il avait peur. Et si on faisait hip-bloup avec lui ? Avec lui, pas contre lui !"
+        }
+      ],
+      "activity": "p-hoquet",
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Hip-bloup ! Vous riez… mais vous riez avec moi. C'est beaucoup mieux. Pardon, Boing. Pardon, Limou. Je vous ai laissés tout seuls."
+        }
+      ],
+      "next": "p-defile"
+    },
+    "p-defile": {
+      "type": "activite",
+      "chapter": "Le grand carnaval",
+      "title": "Le tout premier carnaval de Bloup",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Monsieur Pareil enlève sa cravate grise et la met sur sa tête. Il prend son sifflet, et cette fois, il ne siffle pas « stop »."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Tuuut ! Que le carnaval… hip-bloup… COMMENCE !"
+        }
+      ],
+      "activity": "p-grand-defile",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Boing saute, Limou glisse, Monsieur Pareil fait hip-bloup. Toute la planète est en couleurs. Tout le monde est différent, et tout le monde est ensemble."
+        }
+      ],
+      "next": "p-calme",
+      "alternatives": [
+        "m-parade"
+      ]
+    },
+    "p-calme": {
+      "type": "activite",
+      "chapter": "Le grand carnaval",
+      "title": "Les confettis s'endorment",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "La fête est finie. Des confettis de toutes les couleurs flottent encore dans le ciel de Bloup. Ils sont fatigués. Ils tombent tout… doucement…"
+        }
+      ],
+      "activity": "p-confettis",
+      "next": "p-roue",
+      "alternatives": [
+        "m-moteurs"
+      ]
+    },
+    "p-roue": {
+      "type": "activite",
+      "chapter": "Le morceau de roue",
+      "title": "Un morceau se rallume",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Dans le ciel, quelque chose brille. C'est un morceau de la Grande Roue ! Il est encore tout blanc. Il attend que vous lui donniez ses couleurs."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ! J'ai appris quelque chose : on est tous différents, et c'est pour ça que c'est joli quand on est ensemble !"
+        }
+      ],
+      "activity": "p-dessin-roue",
+      "effects": [
+        {
+          "give": "morceau-roue"
+        }
+      ],
+      "after": [
+        {
+          "kind": "note",
+          "text": "Garder la feuille dans une pochette avec les autres morceaux de la roue. Noter au dos la date et la phrase des enfants pour le prochain groupe."
+        }
+      ],
+      "next": "p-zip"
+    },
+    "p-zip": {
+      "type": "activite",
+      "chapter": "Le morceau de roue",
+      "title": "Zip !",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Avant de partir… chut. Vous avez entendu ? « Zip ! » Quelqu'un est passé tout près de nous."
+        }
+      ],
+      "activity": "p-objet-zip",
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ? Quelqu'un nous suit… Mais qui ? On le découvrira une autre fois."
+        }
+      ],
+      "next": "p-fin",
+      "alternatives": [
+        "m-double-zip"
+      ]
+    },
+    "p-fin": {
+      "type": "conclusion",
+      "chapter": "Le morceau de roue",
+      "title": "Le carnaval des Bloups",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Depuis ce jour, sur la planète Bloup, il y a un carnaval. Boing saute, Limou glisse, et personne ne reste au bord de la route."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Et quand quelqu'un est triste, maintenant, je demande pourquoi. Hip-bloup !",
+          "when": {
+            "flag": "pareil-parler"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Et chaque matin, je fais une grimace dans mon miroir. Hip-bloup !",
+          "when": {
+            "flag": "pareil-montrer"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Et quand quelqu'un est tout seul, maintenant, je l'invite. Hip-bloup !",
+          "when": {
+            "flag": "pareil-inviter"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Merci les amis ! Grâce à vous, j'ai appris qu'on a le droit d'être différent. Bloup !"
+        },
+        {
+          "kind": "read",
+          "text": "Il est temps de rentrer. On se frotte les mains… on souffle dedans… et on dit tout doucement : « Anima… ginaire. » L'aventure est terminée."
+        }
+      ],
+      "ending": "Personne au bord de la route"
+    },
+    "m-rituel": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "Message ultra-secret",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Parler bas, comme si quelqu'un écoutait. Regarder derrière soi de temps en temps."
+        },
+        {
+          "kind": "read",
+          "text": "On se frotte les mains… on souffle dedans… et on chuchote : « Anima… ginaire ! » Bien. La porte est fermée ? Personne ne nous a suivis ? Alors écoutez."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup, agents ! Ici votre chef, Bubulix. Ce message s'autodétruira dans cinq secondes. Cinq, quatre, trois, douze… Bon, il ne s'autodétruit pas, je n'ai pas trouvé le bouton. Dites-moi vos noms de code !"
+        }
+      ],
+      "activity": "m-noms-code",
+      "next": "m-mission",
+      "alternatives": [
+        "p-meteo",
+        "g-bulletin"
+      ]
+    },
+    "m-mission": {
+      "type": "dialogue",
+      "chapter": "Ouverture",
+      "title": "La mission",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Voilà l'affaire. J'ai vu un carnaval chez les humains. Des gens déguisés en crêpe, agents. EN CRÊPE. J'ai voulu en faire un sur ma planète, mais c'est interdit."
+        },
+        {
+          "kind": "read",
+          "text": "Bubulix déplie un plan. Il le tient à l'envers."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Sur Bloup, tout le monde doit être pareil. Un certain Monsieur Pareil surveille les rues avec son Radar à Différences. Si quelqu'un est différent, le radar fait « POUET », et on l'envoie au bord de la route."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Votre mission : entrer sur Bloup, retrouver ceux qui ont été écartés et détraquer le radar. Des questions ? Non ? Moi, j'en ai plein."
+        }
+      ],
+      "next": "m-infiltration"
+    },
+    "m-infiltration": {
+      "type": "activite",
+      "chapter": "L'arrivée sur Bloup",
+      "title": "L'infiltration",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Le vaisseau se pose derrière une poubelle grise. Au bout de la rue, le radar tourne lentement la tête. Quand il regarde, il ne faut plus bouger un cil."
+        }
+      ],
+      "activity": "m-radar-soleil",
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Magnifique, agents ! Moi, j'ai été repéré quatre fois, mais je crois que le radar a eu pitié."
+        }
+      ],
+      "next": "m-pareils"
+    },
+    "m-pareils": {
+      "type": "activite",
+      "chapter": "L'arrivée sur Bloup",
+      "title": "Se fondre dans la foule",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Dans la grande rue, tous les Bloups font les mêmes gestes en même temps. Pour passer, il faut être parfaitement pareils. Mais il faut bien que quelqu'un donne le mouvement…"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Un agent dirige en secret, et tous les autres le copient. Moi, je teste. Si je ne trouve pas qui dirige, le radar ne trouvera pas non plus !"
+        }
+      ],
+      "activity": "m-chef-secret",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Le radar vous regarde. Il hésite. « …Pareils. Circulez. » Vous êtes passés !"
+        }
+      ],
+      "next": "m-ecartes",
+      "alternatives": [
+        "p-marche-pareil",
+        "g-critere"
+      ]
+    },
+    "m-ecartes": {
+      "type": "activite",
+      "chapter": "Ceux du bord de la route",
+      "title": "Les écartés",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Derrière un mur, vous trouvez trois Bloups cachés. Ils ont été écartés parce qu'ils ne parlent pas comme les autres. L'un parle avec les mains, un autre avec le dos, le dernier avec des bruits de casserole."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Ils veulent nous dire quelque chose d'important. Mais je ne comprends que le bloup standard. À vous, agents !"
+        }
+      ],
+      "activity": "m-messages",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Les trois Bloups sautent de joie : enfin quelqu'un qui cherche à les comprendre ! Pour vous remercier, chacun vous donne un morceau du mot de passe qui bloque le radar."
+        }
+      ],
+      "next": "m-mot"
+    },
+    "m-mot": {
+      "type": "enigme",
+      "chapter": "Ceux du bord de la route",
+      "title": "Le mot de passe",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Écrire en grand les trois syllabes sur trois feuilles : ZAR, RE, BI. Les poser dans le désordre."
+        },
+        {
+          "kind": "read",
+          "text": "Trois morceaux, un seul mot. Un mot que Monsieur Pareil déteste. Dans quel ordre faut-il les mettre ?"
+        }
+      ],
+      "activity": "m-syllabes",
+      "effects": [
+        {
+          "give": "mot-bizarre"
+        }
+      ],
+      "after": [
+        {
+          "kind": "read",
+          "text": "BI-ZAR-RE ! Le mot de passe, c'est BIZARRE !"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Ma grand-mère m'appelait comme ça. Je croyais que c'était mon prénom."
+        }
+      ],
+      "next": "m-plan"
+    },
+    "m-plan": {
+      "type": "decision",
+      "chapter": "Monsieur Pareil",
+      "title": "Détraquer le radar",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous voilà devant le radar. Il est énorme. Il clignote. Il renifle."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "J'ai deux plans, agents. Ils sont tous les deux nuls, mais il y en a peut-être un qui marche. Lequel ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "ensemble",
+          "label": "Le plan Monstres",
+          "hint": "On s'assemble pour former des créatures impossibles à classer",
+          "to": "m-plan-monstres",
+          "effects": [
+            {
+              "set": "plan-monstres",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "chaine",
+          "label": "Le plan Boule de neige",
+          "hint": "On enchaîne des gestes de plus en plus bizarres",
+          "to": "m-plan-chaine"
+        }
+      ]
+    },
+    "m-plan-monstres": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "Le plan Monstres",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Le radar vise une personne à la fois. Et si vous n'étiez plus une personne, mais une créature à dix pieds ?"
+        }
+      ],
+      "activity": "m-creatures",
+      "alternatives": [
+        "m-geste-chaine"
+      ],
+      "next": "m-radar-casse"
+    },
+    "m-plan-chaine": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "Le plan Boule de neige",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Le radar retient tout ce qu'il voit. Et si on lui en donnait trop ?"
+        }
+      ],
+      "activity": "m-geste-chaine",
+      "alternatives": [
+        "m-creatures"
+      ],
+      "next": "m-radar-casse"
+    },
+    "m-radar-casse": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "L'interrogatoire",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous criez le mot de passe : « BIZARRE ! » Le radar fait pouet, puis prout, puis plus rien. Une petite porte s'ouvre à l'arrière, et quelqu'un en sort, furieux, avec une cravate grise."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Mon radar ! Trente ans de travail ! Qui a fait ça ?!"
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Agents, regardez-le bien. Il cache quelque chose. Je le sens. Ou alors c'est mon sandwich."
+        },
+        {
+          "kind": "note",
+          "text": "Monsieur Pareil lâche un petit « hip-bloup ! » chaque fois qu'on lui dit quelque chose de gentil ou de drôle. Il fait semblant de rien. C'est aux enfants de comprendre pourquoi."
+        }
+      ],
+      "activity": "m-interrogatoire",
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "D'accord, d'accord ! Quand je suis content, je fais… hip-bloup. Et mes pieds dansent. À l'école, tout le monde se moquait de moi. Alors j'ai inventé une planète où tout le monde est pareil, pour que ça n'arrive plus."
+        },
+        {
+          "kind": "read",
+          "text": "Il baisse la tête. « Vous n'allez pas le répéter, hein ? »"
+        }
+      ],
+      "next": "m-secret"
+    },
+    "m-secret": {
+      "type": "decision",
+      "chapter": "Le secret",
+      "title": "Que faire de ce secret ?",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous avez trouvé le secret de Monsieur Pareil. Dehors, toute la planète attend de savoir pourquoi le radar est cassé."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Alors, agents ? On fait quoi d'un secret qui n'est pas à nous ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "crier",
+          "label": "On le dit à tout le monde",
+          "hint": "Comme ça, ils comprendront",
+          "to": "m-crier",
+          "effects": [
+            {
+              "set": "secret-crie",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "demander",
+          "label": "On demande d'abord à Monsieur Pareil",
+          "hint": "C'est son secret, c'est lui qui choisit",
+          "to": "m-demander"
+        }
+      ]
+    },
+    "m-crier": {
+      "type": "activite",
+      "chapter": "Le secret",
+      "title": "Oups",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Bubulix prend un mégaphone : « IL FAIT HIP-BLOUP QUAND IL EST CONTENT ! » Des Bloups éclatent de rire. Monsieur Pareil devient tout petit. C'est exactement comme à l'école."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup… On voulait bien faire, et on lui a fait mal. Comment on répare ?"
+        }
+      ],
+      "activity": "m-reparer",
+      "alternatives": [
+        "m-code-ami"
+      ],
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Vous avez réparé. C'est rare, quelqu'un qui répare. Bon… puisque tout le monde le sait… hip-bloup !"
+        }
+      ],
+      "next": "m-defile"
+    },
+    "m-demander": {
+      "type": "activite",
+      "chapter": "Le secret",
+      "title": "C'est lui qui choisit",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous vous approchez et vous lui posez la question tout bas."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Personne ne m'a jamais demandé mon avis là-dessus. Je veux bien le montrer… si je ne suis pas le seul à être bizarre."
+        }
+      ],
+      "activity": "m-code-ami",
+      "alternatives": [
+        "m-reparer"
+      ],
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Hip-bloup ! Oh. Personne ne se moque. Hip-bloup, hip-bloup !"
+        }
+      ],
+      "next": "m-defile"
+    },
+    "m-defile": {
+      "type": "activite",
+      "chapter": "Le grand carnaval",
+      "title": "Opération Carnaval",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Agents, j'annule le règlement ! Enfin, j'en garde une règle : ici, on rit ensemble, jamais de quelqu'un. Et maintenant… hip-bloup… CARNAVAL !"
+        },
+        {
+          "kind": "read",
+          "text": "Les écartés sortent de leur cachette. Toute la planète descend dans la rue. Et c'est vous qui ouvrez le défilé."
+        }
+      ],
+      "activity": "m-parade",
+      "after": [
+        {
+          "kind": "read",
+          "text": "La rue grise est devenue un fouillis de couleurs. Même le radar, au fond, fait un petit « pouet » en rythme."
+        }
+      ],
+      "next": "m-calme",
+      "alternatives": [
+        "p-grand-defile",
+        "g-entrees"
+      ]
+    },
+    "m-calme": {
+      "type": "activite",
+      "chapter": "Le grand carnaval",
+      "title": "Retour discret",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Mission accomplie. Mais un bon agent sait aussi disparaître sans bruit. Allongez-vous dans le vaisseau. On éteint les moteurs."
+        }
+      ],
+      "activity": "m-moteurs",
+      "next": "m-roue",
+      "alternatives": [
+        "p-confettis"
+      ]
+    },
+    "m-roue": {
+      "type": "activite",
+      "chapter": "Le morceau de roue",
+      "title": "La preuve de la mission",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Sur le tableau de bord, une lumière clignote. C'est un morceau de la Grande Roue de Bloup ! Il est vide : il attend votre rapport de mission."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup ! Notez ce que j'ai appris, sinon je vais l'oublier. J'ai déjà oublié où j'ai garé le vaisseau. Ah, on est dedans."
+        }
+      ],
+      "activity": "m-rapport",
+      "effects": [
+        {
+          "give": "morceau-roue"
+        }
+      ],
+      "after": [
+        {
+          "kind": "note",
+          "text": "Garder la feuille dans la pochette de la roue, avec le message secret pour le prochain groupe."
+        }
+      ],
+      "next": "m-zip",
+      "alternatives": [
+        "p-dessin-roue",
+        "g-loi"
+      ]
+    },
+    "m-zip": {
+      "type": "activite",
+      "chapter": "Le morceau de roue",
+      "title": "Zip !",
+      "minutes": 0,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "« Zip ! » Agents… il y a quelqu'un. Quelqu'un nous suit depuis le début de la mission."
+        }
+      ],
+      "activity": "m-double-zip",
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Il laisse des indices et il s'enfuit. Un espion ? Un fan ? Affaire à suivre, agents."
+        }
+      ],
+      "next": "m-fin",
+      "alternatives": [
+        "p-objet-zip"
+      ]
+    },
+    "m-fin": {
+      "type": "conclusion",
+      "chapter": "Le morceau de roue",
+      "title": "Mission accomplie",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Sur Bloup, le Radar à Différences sert maintenant de grille-pain.",
+          "when": {
+            "flag": "plan-monstres"
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Sur Bloup, le Radar à Différences sert maintenant de boîte à musique.",
+          "when": {
+            "not": {
+              "flag": "plan-monstres"
+            }
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Et Monsieur Pareil a accroché une pancarte au-dessus de sa porte : « Ici, on répare ce qu'on casse. »",
+          "when": {
+            "flag": "secret-crie"
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Et Monsieur Pareil a accroché une pancarte au-dessus de sa porte : « Ici, on demande avant de répéter. »",
+          "when": {
+            "not": {
+              "flag": "secret-crie"
+            }
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Beau travail, agents. J'ai appris qu'être bizarre, c'est juste être quelqu'un. Bloup !"
+        },
+        {
+          "kind": "read",
+          "text": "On se frotte les mains… on souffle dedans… et on chuchote : « Anima… ginaire. » Ce message ne s'autodétruira pas. L'aventure est terminée."
+        }
+      ],
+      "ending": "Bizarre et bienvenue"
+    },
+    "g-appel": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "Appel d'urgence",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Ton sérieux, presque comme un film. Ne pas en faire trop : à cet âge, c'est le sérieux qui accroche. Bubulix, lui, reste drôle malgré lui."
+        },
+        {
+          "kind": "read",
+          "text": "Équipe de crise, vous me recevez ? Une planète entière s'est arrêtée de tourner. Sa Grande Roue est cassée. On vous appelle parce que celui qui devait régler le problème est… comment dire… dépassé."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup. Je ne suis pas dépassé. Je suis juste très en retard sur la solution."
+        },
+        {
+          "kind": "read",
+          "text": "Avant d'accepter la mission, on fait le point sur l'état de l'équipe."
+        }
+      ],
+      "activity": "g-bulletin",
+      "next": "g-briefing",
+      "alternatives": [
+        "m-noms-code"
+      ]
+    },
+    "g-briefing": {
+      "type": "activite",
+      "chapter": "Ouverture",
+      "title": "Le témoin",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Votre seul témoin s'appelle Bubulix. Il vient de rentrer de sa planète. Le problème, c'est que son histoire ne tient pas debout."
+        },
+        {
+          "kind": "note",
+          "text": "Lire la déclaration une première fois sans rien expliquer, puis une deuxième fois. Elle contient quatre contradictions."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Je suis arrivé sur Bloup de nuit, en plein soleil. J'étais tout seul, et mon cousin peut le confirmer, il était à côté de moi. On a vu un grand panneau : « Carnaval interdit ». Il n'y avait rien d'écrit dessus. Le gardien m'a laissé entrer tout de suite, alors je suis resté dehors toute la journée."
+        }
+      ],
+      "activity": "g-contradictions",
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bon, d'accord. La vérité : ils ne m'ont pas laissé entrer. Sur ma propre planète. Je n'ai pas compris pourquoi, et j'avais honte de vous le dire."
+        }
+      ],
+      "next": "g-frontiere"
+    },
+    "g-frontiere": {
+      "type": "activite",
+      "chapter": "L'arrivée sur Bloup",
+      "title": "La frontière",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous arrivez sur Bloup. Une seule entrée. Devant, un homme en gris, impeccable, très poli. Il s'appelle Monsieur Pareil. Il laisse passer certaines personnes et en refuse d'autres. Il n'explique jamais pourquoi."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Bienvenue. Présentez-vous un par un. Vous, oui. Vous… non. Au suivant."
+        },
+        {
+          "kind": "note",
+          "text": "Le critère secret est toujours un geste ou une façon de parler. Jamais le physique, les vêtements, le prénom ou l'origine."
+        }
+      ],
+      "activity": "g-critere",
+      "alternatives": [
+        "g-critere-parole",
+        "m-chef-secret"
+      ],
+      "after": [
+        {
+          "kind": "read",
+          "text": "Vous avez trouvé la règle cachée. Mais maintenant que vous la connaissez, une question reste : pourquoi cette règle-là ?"
+        }
+      ],
+      "next": "g-ressenti"
+    },
+    "g-ressenti": {
+      "type": "activite",
+      "chapter": "L'arrivée sur Bloup",
+      "title": "Côté refusés",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "À côté de la porte, des dizaines de Bloups attendent. Certains sont là depuis des années. L'un d'eux vous demande : « Vous, quand il vous a dit non, ça vous a fait quoi ? »"
+        }
+      ],
+      "activity": "g-un-mot",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Le Bloup hoche la tête. « Le pire, ce n'est pas le non. C'est de ne pas savoir pourquoi. »"
+        }
+      ],
+      "next": "g-marche"
+    },
+    "g-marche": {
+      "type": "decision",
+      "chapter": "Monsieur Pareil",
+      "title": "Le marché",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Monsieur Pareil vous fait signe d'approcher. Il parle à voix basse."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Vous êtes malins. Je vous propose un marché. Vous, je vous laisse entrer. Tout de suite. Mais seulement vous. Eux restent dehors, et vous ne posez plus de questions."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup… Si on entre, on pourra peut-être les aider de l'intérieur. Mais si on entre, on les laisse. Je déteste les choix où je n'ai pas raison d'avance."
+        },
+        {
+          "kind": "note",
+          "text": "Laisser deux minutes de débat. Il n'y a pas de bonne réponse : les trois choix permettent de continuer. Le porte-parole annonce la décision."
+        }
+      ],
+      "choices": [
+        {
+          "id": "accepter",
+          "label": "On accepte, et on agit de l'intérieur",
+          "hint": "On entre, avec un plan en tête",
+          "to": "g-interieur",
+          "effects": [
+            {
+              "set": "marche-accepte",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "refuser",
+          "label": "On refuse et on reste avec eux",
+          "hint": "On entrera tous, ou personne",
+          "to": "g-dehors",
+          "effects": [
+            {
+              "set": "marche-refuse",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "negocier",
+          "label": "On négocie",
+          "hint": "On veut de meilleures conditions",
+          "to": "g-negocier"
+        }
+      ]
+    },
+    "g-interieur": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "De l'intérieur",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous passez la porte. Derrière vous, les Bloups refusés vous regardent partir. À l'intérieur, tout est surveillé. Il faut faire circuler la clé de la porte sans que Monsieur Pareil la voie."
+        }
+      ],
+      "activity": "g-cle",
+      "alternatives": [
+        "g-passage",
+        "g-arguments"
+      ],
+      "after": [
+        {
+          "kind": "read",
+          "text": "La clé tourne. La porte s'entrouvre. Dehors, quelqu'un murmure : « On croyait que vous nous aviez oubliés. »"
+        }
+      ],
+      "next": "g-scenes"
+    },
+    "g-dehors": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "Avec eux",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous vous asseyez à côté des refusés. Monsieur Pareil hausse les épaules. « Comme vous voudrez. » Alors un vieux Bloup vous montre un autre passage : un marais qu'on ne peut traverser que tous ensemble."
+        }
+      ],
+      "activity": "g-passage",
+      "alternatives": [
+        "g-cle",
+        "g-arguments"
+      ],
+      "after": [
+        {
+          "kind": "read",
+          "text": "Tout le monde est passé. Le vieux Bloup se retourne vers le marais. « Tout seul, je n'y serais jamais arrivé. »"
+        }
+      ],
+      "next": "g-scenes"
+    },
+    "g-negocier": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "Autour de la table",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Monsieur Pareil sort une chaise grise et croise les jambes. « Négocier ? Intéressant. Vous avez trois arguments. Pas un de plus. »"
+        }
+      ],
+      "activity": "g-arguments",
+      "alternatives": [
+        "g-cle",
+        "g-passage"
+      ],
+      "after": [
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Hm. J'ouvre la porte dix minutes. Montrez-moi pourquoi je devrais la laisser ouverte."
+        }
+      ],
+      "next": "g-scenes"
+    },
+    "g-scenes": {
+      "type": "activite",
+      "chapter": "Monsieur Pareil",
+      "title": "Deux minutes pour convaincre",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Vous êtes maintenant sur la grande place, face à Monsieur Pareil et à tous les Bloups.",
+          "when": {
+            "flag": "marche-accepte"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Vous m'avez bien eu, avec cette clé. Mais entrer ne suffit pas.",
+          "when": {
+            "flag": "marche-accepte"
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Vous arrivez sur la grande place, tous ensemble, couverts de boue. Monsieur Pareil n'en revient pas.",
+          "when": {
+            "flag": "marche-refuse"
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Vous êtes maintenant sur la grande place. La porte est ouverte, et le temps est compté.",
+          "when": {
+            "not": {
+              "any": [
+                {
+                  "flag": "marche-accepte"
+                },
+                {
+                  "flag": "marche-refuse"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Vous voulez que je change la règle ? Alors ne me faites pas la leçon. Montrez-moi."
+        }
+      ],
+      "activity": "g-sketchs",
+      "after": [
+        {
+          "kind": "note",
+          "text": "À la dernière scène, quand le groupe rit ou applaudit, laisser échapper un « hip-bloup ! » bien audible, puis faire comme si de rien n'était."
+        }
+      ],
+      "next": "g-secret"
+    },
+    "g-secret": {
+      "type": "narration",
+      "chapter": "Le secret",
+      "title": "Hip-bloup",
+      "minutes": 2,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Un silence. Tout le monde a entendu. Monsieur Pareil, l'homme le plus sérieux de la planète, vient de faire « hip-bloup »."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "…Oui. Quand je suis heureux, je fais ce bruit. Toute mon enfance, on a ri de moi à cause de ça. Tous les jours. Alors, quand je suis devenu gardien, j'ai écrit une règle : que personne ne dépasse, que personne ne soit différent. Pour que plus aucun enfant ne vive ce que j'ai vécu."
+        },
+        {
+          "kind": "read",
+          "text": "Il regarde les refusés, assis de l'autre côté de la porte."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "Je voulais protéger tout le monde. Et regardez ce que j'ai fait."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup… Donc la règle injuste, c'était une règle pour protéger. Je ne sais plus du tout quoi penser."
+        }
+      ],
+      "next": "g-debat"
+    },
+    "g-debat": {
+      "type": "activite",
+      "chapter": "Le secret",
+      "title": "Prendre position",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Les Bloups se tournent vers vous. Avant de décider quoi que ce soit, il faut savoir ce que vous pensez vraiment."
+        }
+      ],
+      "activity": "g-debat-mouvant",
+      "next": "g-vote"
+    },
+    "g-vote": {
+      "type": "decision",
+      "chapter": "Le secret",
+      "title": "Que devient la règle ?",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "La règle de Monsieur Pareil est affichée au milieu de la place : « Que tout le monde soit pareil. » C'est à vous de décider ce qu'elle devient."
+        },
+        {
+          "kind": "note",
+          "text": "Laisser chaque proposition être défendue une fois, puis voter. Un vote à bulletin secret prend une minute de plus et change souvent le résultat."
+        }
+      ],
+      "choices": [
+        {
+          "id": "supprimer",
+          "label": "On supprime la règle",
+          "hint": "Chacun fait comme il l'entend",
+          "to": "g-carnaval",
+          "effects": [
+            {
+              "set": "regle-supprimee",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "remplacer",
+          "label": "On la remplace",
+          "hint": "« On a le droit d'être différent, pas de se moquer »",
+          "to": "g-carnaval",
+          "effects": [
+            {
+              "set": "regle-remplacee",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "confier",
+          "label": "On la fait réécrire par les refusés, avec Monsieur Pareil",
+          "hint": "Ceux qui l'ont subie décident avec lui",
+          "to": "g-carnaval"
+        }
+      ]
+    },
+    "g-carnaval": {
+      "type": "activite",
+      "chapter": "Le grand carnaval",
+      "title": "Trente secondes de gloire",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "speaker": "Monsieur Pareil",
+          "text": "C'est décidé. Alors il ne me reste qu'une chose à faire, et je n'ai aucune idée de comment on s'y prend. Hip-bloup. Ouvrez le carnaval."
+        },
+        {
+          "kind": "read",
+          "text": "La porte s'ouvre en grand. Les refusés entrent les premiers."
+        }
+      ],
+      "activity": "g-entrees",
+      "after": [
+        {
+          "kind": "read",
+          "text": "Au-dessus de la place, quelque chose grince, tremble… et s'allume. Un morceau de la Grande Roue vient de se remettre en marche."
+        }
+      ],
+      "next": "g-roue",
+      "alternatives": [
+        "m-parade"
+      ]
+    },
+    "g-roue": {
+      "type": "activite",
+      "chapter": "Le morceau de roue",
+      "title": "L'archive",
+      "minutes": 1,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Le morceau de roue est vide. Pour qu'il tienne, il faut y inscrire ce que cette mission a changé."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Bloup. Moi, j'ai appris qu'on peut faire du mal avec une bonne intention. C'est très contrariant. Écrivez-le mieux que moi."
+        }
+      ],
+      "activity": "g-loi",
+      "effects": [
+        {
+          "give": "morceau-roue"
+        }
+      ],
+      "after": [
+        {
+          "kind": "note",
+          "text": "Garder la feuille dans la pochette de la roue. Elle resservira au grand conseil de juin."
+        }
+      ],
+      "next": "g-zip"
+    },
+    "g-zip": {
+      "type": "decision",
+      "chapter": "Le morceau de roue",
+      "title": "Zip.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Baisser la voix. Laisser un vrai silence avant de lire."
+        },
+        {
+          "kind": "read",
+          "text": "« Zip. » Quelqu'un vient de glisser un message sous la porte. L'écriture est nerveuse."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Message inconnu",
+          "text": "Beau travail. Je sais qui a cassé la Grande Roue. Je peux vous aider à trouver les autres morceaux. En échange, ne dites à personne que je vous ai écrit. Surtout pas à Bubulix. Signé : Z."
+        },
+        {
+          "kind": "read",
+          "text": "Bubulix arrive dans deux minutes. Que faites-vous du message ?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "garder",
+          "label": "On garde le secret pour l'instant",
+          "hint": "Z. pourrait nous être utile",
+          "to": "g-fin",
+          "effects": [
+            {
+              "set": "secret-z",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": "dire",
+          "label": "On montre le message à Bubulix",
+          "hint": "On ne cache rien à l'équipe",
+          "to": "g-fin"
+        }
+      ]
+    },
+    "g-fin": {
+      "type": "conclusion",
+      "chapter": "Le morceau de roue",
+      "title": "Mission suspendue",
+      "minutes": 3,
+      "blocks": [
+        {
+          "kind": "read",
+          "text": "Sur Bloup, le panneau de Monsieur Pareil est vide. Certains jours c'est la fête, d'autres jours c'est la pagaille. Les Bloups commencent à se dire qu'il leur faudra quand même quelques règles.",
+          "when": {
+            "flag": "regle-supprimee"
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Sur Bloup, le panneau dit maintenant : « On a le droit d'être différent, pas de se moquer. » Monsieur Pareil le recopie à la main pour chaque nouvel arrivant.",
+          "when": {
+            "flag": "regle-remplacee"
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Sur Bloup, les anciens refusés et Monsieur Pareil écrivent la nouvelle règle ensemble. Ils se disputent souvent. Mais cette fois, tout le monde est autour de la table.",
+          "when": {
+            "not": {
+              "any": [
+                {
+                  "flag": "regle-supprimee"
+                },
+                {
+                  "flag": "regle-remplacee"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Vous en faites, une tête. J'ai raté quelque chose ? …Non ? Bon. Bloup.",
+          "when": {
+            "flag": "secret-z"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Bubulix",
+          "text": "Z… Je connais quelqu'un dont le nom commence par Z. Mais non. Ce n'est pas possible. C'est mon ami.",
+          "when": {
+            "not": {
+              "flag": "secret-z"
+            }
+          }
+        },
+        {
+          "kind": "read",
+          "text": "Équipe de crise, la mission est suspendue. Pas terminée : suspendue. À la prochaine alerte."
+        },
+        {
+          "kind": "note",
+          "text": "Si le groupe aime le rituel, finir par « Anima… ginaire », dit une seule fois, à voix basse."
+        }
+      ],
+      "ending": "La porte est ouverte"
+    }
+  }
+}

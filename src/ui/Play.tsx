@@ -153,6 +153,7 @@ function ActivityCard({
                     }}
                   >
                     {adv.activities[id]?.name} · {DYNAMISM_LABEL[adv.activities[id]?.dynamism ?? 'calme']}
+                    {adv.ages.length > 1 && ` · ${adv.activities[id]?.ages.join(', ')} ans`}
                   </button>
                 </li>
               ))}
@@ -287,8 +288,8 @@ export function Play({ adv, settings, setSettings }: { adv: Adventure; settings:
         ))}
 
         {choices.length > 0 && (
-          <section className="choices" aria-label="Choix des enfants">
-            <p className="choices-label">Que décident les enfants ?</p>
+          <section className="choices" aria-label={scene.choicesLabel ?? 'Choix des enfants'}>
+            <p className="choices-label">{scene.choicesLabel ?? 'Que décident les enfants ?'}</p>
             {choices.map((c) => (
               <button key={c.id} className="choice" onClick={() => act((s) => choose(adv, s, c.id))}>
                 <span className="choice-label">{c.label}</span>

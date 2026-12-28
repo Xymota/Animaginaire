@@ -128,6 +128,8 @@ export const scene = z.strictObject({
   materials: z.array(z.string()).default([]),
   effects: z.array(effect).default([]),
   choices: z.array(choice).default([]),
+  /** Titre affiché au-dessus des choix (défaut : « Que décident les enfants ? »). */
+  choicesLabel: z.string().min(1).optional(),
   /** Suite conditionnelle : la première branche vraie l'emporte, sinon `next`. */
   branches: z.array(z.strictObject({ when: condition, to: id })).default([]),
   next: id.optional(),
